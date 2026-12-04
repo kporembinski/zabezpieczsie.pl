@@ -186,6 +186,15 @@
     "description": "Nieuprawniony dostęp do serwerów usługi do faktur. Wyciekły dane użytkowników i ich kontrahentów oraz faktury sprzed 2023 roku. Dane kart i certyfikaty KSeF nie wyciekły."
   },
   {
+    "company": "ENEL-MED",
+    "date": "2026-09-24",
+    "type": "wyciek_danych",
+    "source": "niebezpiecznik.pl",
+    "sourceUrl": "https://niebezpiecznik.pl/post/enel-med-informuje-o-kradziezy-danych-pacjentow/",
+    "verified": true,
+    "description": "Cyberatak na sieć placówek medycznych, atakujący pobrał dane pacjentów: imię i nazwisko, datę urodzenia, dane kontaktowe i dane dotyczące zdrowia. PESEL nie wyciekł."
+  },
+  {
     "company": "Zdrowit",
     "date": "2026-09-04",
     "type": "ransomware",
@@ -436,6 +445,24 @@
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
     "description": "W lipcu 2026 roku doszło do nieuprawnionego dostępu do zasobów testowej instancji systemów wydawnictwa WAM (wydawnictwowam.pl). Dane testowe, do których uzyskały dostęp osoby nieupoważnione, stanowią kilka procent danych produkcyjnych z okresu 09.2016 - 08.2021 i obejmują imiona, nazwiska, numery telefonów, adresy e-mail, kody pocztowe oraz nazwy kont zarejestrowane w systemie wydawnictwa. Potwierdzono, że baza danych klientów serwisu została opublikowana do pobrania na jednym z forów dla cyberprzestępców. Incydent objął około 60 tysięcy unikalnych rekordów."
+  },
+  {
+    "company": "Hotres",
+    "date": "2026-07",
+    "type": "wyciek_danych",
+    "source": "niebezpiecznik.pl",
+    "sourceUrl": "https://niebezpiecznik.pl/post/wyciek-danych-gosci-wielu-polskich-hoteli/",
+    "verified": true,
+    "description": "SQL injection w systemie rezerwacji używanym przez ponad 2000 obiektów noclegowych. Wyciekły imiona i nazwiska, e-maile, telefony, daty i kwoty pobytów. Goście dostają fałszywe prośby o dopłatę za rezerwację."
+  },
+  {
+    "company": "Lidl",
+    "date": "2026-07",
+    "type": "wyciek_danych",
+    "source": "niebezpiecznik.pl",
+    "sourceUrl": "https://niebezpiecznik.pl/post/lidl-informuje-o-wycieku-danych-czesci-klientow/",
+    "verified": true,
+    "description": "Incydent u dostawcy IT. Wyciekła część pliku z danymi klientów sklepu internetowego: imię i nazwisko, telefon, e-mail, data urodzenia i numer klienta. Hasła, adresy i dane płatnicze nie wyciekły."
   },
   {
     "company": "MakoLab",
@@ -1011,6 +1038,15 @@
     "group": "warlock",
     "description": "No description provided.",
     "discovered": "2025-11-06T07:47:07.274825+00:00"
+  },
+  {
+    "company": "NaWynos.elblag.pl",
+    "date": "2025-11",
+    "type": "wyciek_danych",
+    "source": "niebezpiecznik.pl",
+    "sourceUrl": "https://niebezpiecznik.pl/post/wyciekly-dane-osob-zamawiajacych-jedzenie-przez-internet/",
+    "verified": true,
+    "description": "Serwis zamawiania jedzenia udostępniał bez logowania dane zamówień od 2011 roku: adresy dostawy, telefony, kody do domofonów i czasem e-maile. Nie wiadomo, czy ktoś je pobrał. Lukę zablokowano."
   },
   {
     "company": "ANIA KRUK",
