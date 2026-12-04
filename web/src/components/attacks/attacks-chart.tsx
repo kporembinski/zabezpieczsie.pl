@@ -1,41 +1,61 @@
 import { component$, useSignal } from "@builder.io/qwik";
 import type { Attack, AttackType } from "~/types/Attack";
 
-// Stacked bar chart (monthly for the last two years, yearly for all data), rendered as plain HTML so it ships with the SSR
-// markup and needs no chart library on the client. Colours match the type
-// badges in attacks-table.tsx so a type looks the same in the chart and the list.
+// Stacked bar chart of entries over time, rendered as plain HTML so it ships
+// with the SSR markup and needs no chart library on the client. Colours match
+// the type badges in attacks-table.tsx so a type looks the same in both places.
+//
+// Ranges end at the newest entry rather than today, so the server and the
+// browser always compute the same buckets.
 
 const SERIES: { type: AttackType; label: string; barClass: string }[] = [
   { type: "ransomware", label: "Ransomware", barClass: "bg-error" },
   { type: "wyciek_danych", label: "Wyciek danych", barClass: "bg-warning" },
 ];
 
-type Range = "24m" | "all";
+type Range = "all" | "12m" | "6m" | "3m" | "1m";
+
+const RANGES: { value: Range; label: string; unit: string }[] = [
+  { value: "all", label: "Wszystkie lata", unit: "w każdym roku" },
+  { value: "12m", label: "Rok", unit: "w każdym miesiącu" },
+  { value: "6m", label: "Pół roku", unit: "w każdym miesiącu" },
+  { value: "3m", label: "3 miesiące", unit: "w każdym tygodniu" },
+  { value: "1m", label: "Miesiąc", unit: "w każdym dniu" },
+];
 
 type Bucket = {
   key: string;
-  label: string; // tooltip / aria label, e.g. "07.2026" or "2024"
-  axisLabel?: string; // shown under the bar; omitted for most months to avoid crowding
+  label: string; // tooltip / aria label
+  axisLabel?: string; // shown under the bar; skipped for some bars to avoid crowding
   counts: Record<AttackType, number>;
   total: number;
 };
 
-const MONTHS_IN_RECENT_RANGE = 24;
+const DAY_MS = 24 * 60 * 60 * 1000;
+const pad = (n: number) => String(n).padStart(2, "0");
 
-const nextMonth = (key: string): string => {
-  const [year, month] = key.split("-").map(Number);
-  return month === 12
-    ? `${year + 1}-01`
-    : `${year}-${String(month + 1).padStart(2, "0")}`;
+const parseDay = (date: string): number => {
+  const [year, month, day] = date.split("-").map(Number);
+  return Date.UTC(year, month - 1, day);
 };
 
-const monthsBack = (key: string, count: number): string => {
+const dayKey = (ms: number): string => {
+  const d = new Date(ms);
+  return `${d.getUTCFullYear()}-${pad(d.getUTCMonth() + 1)}-${pad(
+    d.getUTCDate()
+  )}`;
+};
+
+const dayLabel = (ms: number, withYear: boolean): string => {
+  const d = new Date(ms);
+  const base = `${pad(d.getUTCDate())}.${pad(d.getUTCMonth() + 1)}`;
+  return withYear ? `${base}.${d.getUTCFullYear()}` : base;
+};
+
+const monthKeyBack = (key: string, count: number): string => {
   const [year, month] = key.split("-").map(Number);
   const index = year * 12 + (month - 1) - count;
-  return `${Math.floor(index / 12)}-${String((index % 12) + 1).padStart(
-    2,
-    "0"
-  )}`;
+  return `${Math.floor(index / 12)}-${pad((index % 12) + 1)}`;
 };
 
 const emptyBucket = (
@@ -53,11 +73,12 @@ const emptyBucket = (
 const fill = (
   buckets: Bucket[],
   attacks: Attack[],
-  keyOf: (attack: Attack) => string
-) => {
+  keyOf: (attack: Attack) => string | null
+): Bucket[] => {
   const byKey = new Map(buckets.map((bucket) => [bucket.key, bucket]));
   for (const attack of attacks) {
-    const bucket = byKey.get(keyOf(attack));
+    const key = keyOf(attack);
+    const bucket = key === null ? undefined : byKey.get(key);
     if (!bucket) continue;
     bucket.counts[attack.type] += 1;
     bucket.total += 1;
@@ -65,36 +86,135 @@ const fill = (
   return buckets;
 };
 
-// The last 24 months up to the newest entry, empty months included, so the
-// time axis is continuous. A label every third month keeps the axis readable.
-const bucketRecentMonths = (attacks: Attack[], lastKey: string): Bucket[] => {
+const hasDay = (attack: Attack) => attack.date.length >= 10;
+
+const bucketYears = (
+  attacks: Attack[],
+  first: string,
+  last: string
+): Bucket[] => {
   const buckets: Bucket[] = [];
-  let key = monthsBack(lastKey, MONTHS_IN_RECENT_RANGE - 1);
-  for (let i = 0; i < MONTHS_IN_RECENT_RANGE; i++, key = nextMonth(key)) {
+  for (
+    let year = Number(first.slice(0, 4));
+    year <= Number(last.slice(0, 4));
+    year++
+  ) {
+    buckets.push(emptyBucket(String(year), String(year), String(year)));
+  }
+  return fill(buckets, attacks, (attack) => attack.date.slice(0, 4));
+};
+
+// The last `count` months up to the newest entry, empty months included.
+const bucketMonths = (
+  attacks: Attack[],
+  last: string,
+  count: number,
+  labelEvery: number
+): Bucket[] => {
+  const buckets: Bucket[] = [];
+  for (let i = count - 1; i >= 0; i--) {
+    const key = monthKeyBack(last.slice(0, 7), i);
     const [year, month] = key.split("-");
-    const label = `${month}.${year}`;
-    const showLabel = (MONTHS_IN_RECENT_RANGE - 1 - i) % 3 === 0;
     buckets.push(
       emptyBucket(
         key,
-        label,
-        showLabel ? `${month}.${year.slice(2)}` : undefined
+        `${month}.${year}`,
+        i % labelEvery === 0 ? `${month}.${year.slice(2)}` : undefined
       )
     );
   }
   return fill(buckets, attacks, (attack) => attack.date.slice(0, 7));
 };
 
-const bucketYears = (
+// Monday-based weeks; the newest entry's week is the last bar.
+const bucketWeeks = (
   attacks: Attack[],
-  firstYear: number,
-  lastYear: number
+  last: string,
+  count: number
 ): Bucket[] => {
+  const lastDay = parseDay(last);
+  const lastMonday =
+    lastDay - ((new Date(lastDay).getUTCDay() + 6) % 7) * DAY_MS;
+  const firstMonday = lastMonday - (count - 1) * 7 * DAY_MS;
   const buckets: Bucket[] = [];
-  for (let year = firstYear; year <= lastYear; year++) {
-    buckets.push(emptyBucket(String(year), String(year), String(year)));
+  for (let i = 0; i < count; i++) {
+    const monday = firstMonday + i * 7 * DAY_MS;
+    buckets.push(
+      emptyBucket(
+        dayKey(monday),
+        `Tydzień od ${dayLabel(monday, true)}`,
+        (count - 1 - i) % 2 === 0 ? dayLabel(monday, false) : undefined
+      )
+    );
   }
-  return fill(buckets, attacks, (attack) => attack.date.slice(0, 4));
+  return fill(buckets, attacks, (attack) => {
+    if (!hasDay(attack)) return null;
+    const day = parseDay(attack.date);
+    if (day < firstMonday) return null;
+    return dayKey(
+      firstMonday + Math.floor((day - firstMonday) / (7 * DAY_MS)) * 7 * DAY_MS
+    );
+  });
+};
+
+const bucketDays = (
+  attacks: Attack[],
+  last: string,
+  count: number
+): Bucket[] => {
+  const lastDay = parseDay(last);
+  const buckets: Bucket[] = [];
+  for (let i = count - 1; i >= 0; i--) {
+    const day = lastDay - i * DAY_MS;
+    buckets.push(
+      emptyBucket(
+        dayKey(day),
+        dayLabel(day, true),
+        i % 5 === 0 ? dayLabel(day, false) : undefined
+      )
+    );
+  }
+  return fill(buckets, attacks, (attack) =>
+    hasDay(attack) ? attack.date.slice(0, 10) : null
+  );
+};
+
+const buildBuckets = (
+  range: Range,
+  attacks: Attack[],
+  first: string,
+  last: string
+): Bucket[] => {
+  switch (range) {
+    case "all":
+      return bucketYears(attacks, first, last);
+    case "12m":
+      return bucketMonths(attacks, last, 12, 2);
+    case "6m":
+      return bucketMonths(attacks, last, 6, 1);
+    case "3m":
+      return bucketWeeks(attacks, last, 13);
+    case "1m":
+      return bucketDays(attacks, last, 30);
+  }
+};
+
+// Weekly and daily views cannot place entries that only have a month
+// (bezpiecznedane.gov.pl, some hand-added leaks); count the ones in range.
+const countMonthOnly = (attacks: Attack[], buckets: Bucket[]): number => {
+  const firstMonth = buckets[0].key.slice(0, 7);
+  return attacks.filter(
+    (attack) => !hasDay(attack) && attack.date.slice(0, 7) >= firstMonth
+  ).length;
+};
+
+const entryWord = (n: number): string => {
+  if (n === 1) return "wpis";
+  const lastTwo = n % 100;
+  const last = n % 10;
+  return last >= 2 && last <= 4 && (lastTwo < 12 || lastTwo > 14)
+    ? "wpisy"
+    : "wpisów";
 };
 
 const niceStep = (max: number): number => {
@@ -119,26 +239,22 @@ const describe = (bucket: Bucket): string =>
   } ${leakWord(bucket.counts.wyciek_danych)}`;
 
 export default component$((props: { attacks: Attack[] }) => {
-  const range = useSignal<Range>("24m");
+  const range = useSignal<Range>("12m");
   if (props.attacks.length === 0) return null;
 
+  // The newest entry may have month precision only (YYYY-MM); treat it as the
+  // first day of that month when anchoring the ranges.
   const dates = props.attacks.map((attack) => attack.date).sort();
   const first = dates[0];
-  const last = dates[dates.length - 1];
-  const buckets =
-    range.value === "24m"
-      ? bucketRecentMonths(props.attacks, last.slice(0, 7))
-      : bucketYears(
-          props.attacks,
-          Number(first.slice(0, 4)),
-          Number(last.slice(0, 4))
-        );
-  const rangeButtons: { value: Range; label: string }[] = [
-    { value: "24m", label: "Ostatnie 2 lata" },
-    { value: "all", label: "Wszystkie lata" },
-  ];
+  const newest = dates[dates.length - 1];
+  const last =
+    newest.length >= 10 ? newest.slice(0, 10) : `${newest.slice(0, 7)}-01`;
+  const buckets = buildBuckets(range.value, props.attacks, first, last);
+  const isFine = range.value === "3m" || range.value === "1m";
+  const hiddenCount = isFine ? countMonthOnly(props.attacks, buckets) : 0;
+  const currentRange = RANGES.find((r) => r.value === range.value) ?? RANGES[0];
 
-  const maxTotal = Math.max(...buckets.map((bucket) => bucket.total));
+  const maxTotal = Math.max(1, ...buckets.map((bucket) => bucket.total));
   const step = niceStep(maxTotal);
   const axisMax = Math.ceil(maxTotal / step) * step;
   const ticks: number[] = [];
@@ -149,8 +265,7 @@ export default component$((props: { attacks: Attack[] }) => {
       <figcaption class="mb-3">
         <h2 class="text-xl font-bold">Ataki i wycieki w czasie</h2>
         <p class="text-sm opacity-70">
-          Liczba wpisów z poniższej listy{" "}
-          {range.value === "24m" ? "w każdym miesiącu" : "w każdym roku"}.
+          Liczba wpisów z poniższej listy {currentRange.unit}.
         </p>
       </figcaption>
 
@@ -165,8 +280,8 @@ export default component$((props: { attacks: Attack[] }) => {
             </span>
           ))}
         </div>
-        <div class="join">
-          {rangeButtons.map((button) => (
+        <div class="join flex-wrap">
+          {RANGES.map((button) => (
             <button
               key={button.value}
               class={`btn btn-xs join-item ${
@@ -221,9 +336,7 @@ export default component$((props: { attacks: Attack[] }) => {
               ))}
               <ul
                 class="absolute inset-0 flex items-end gap-[2px]"
-                aria-label={`Liczba ataków i wycieków w kolejnych ${
-                  range.value === "24m" ? "miesiącach" : "latach"
-                }`}
+                aria-label={`Liczba ataków i wycieków ${currentRange.unit}`}
               >
                 {buckets.map((bucket, index) => (
                   <li
@@ -284,6 +397,10 @@ export default component$((props: { attacks: Attack[] }) => {
         Wykres pokazuje tylko incydenty z naszej listy, a nie pełną statystykę
         dla Polski. Część wycieków dodajemy ręcznie na podstawie artykułów, więc
         ostatnie miesiące mogą być opisane pełniej niż wcześniejsze.
+        {hiddenCount > 0 &&
+          ` W tym widoku pomijamy ${hiddenCount} ${entryWord(
+            hiddenCount
+          )}, dla których znamy tylko miesiąc.`}
       </p>
     </figure>
   );
