@@ -207,6 +207,15 @@
     "description": "W firmie Qbusoft, która odpowiada za oprogramowanie Medyc doszło do nieuprawnionego dostępu do bazy danych systemu, z którego korzystają przychodnie lekarskie i gabinety. Fakt przełamania zabezpieczeń firmy jest potwierdzony, służby nie stwierdziły jak dotąd upublicznienia tych danych, jednak z uwagi na dobro obywateli – prewencyjnie przekazujemy informację, czyje numery PESEL znalazły się w wycieku. O zakresie danych informują pacjentów dotknięte incydentem placówki, natomiast w serwisie bezpieczedane.gov.pl istnieje jedynie możliwość sprawdzenia czy PESEL użytkownika znalazł się w wycieku. Ze względu na charakter danych przechowywanych w systemach Medyc rekomendujemy poniższe działania."
   },
   {
+    "company": "FELG Dent",
+    "date": "2026-09",
+    "type": "wyciek_danych",
+    "source": "niebezpiecznik.pl",
+    "sourceUrl": "https://niebezpiecznik.pl/post/kolejny-wyciek-danych-tym-razem-2-500-000-pacjentow/",
+    "verified": true,
+    "description": "Włamanie do oprogramowania gabinetów stomatologicznych. Grupa Horus twierdzi, że ma dane 2,4 mln pacjentów (PESEL, adres, telefon), recepty i dokumentację wizyt. Firma potwierdziła incydent i szantaż, mówi o ok. 10% danych."
+  },
+  {
     "company": "LOG Systems",
     "date": "2026-08-21",
     "type": "ransomware",
