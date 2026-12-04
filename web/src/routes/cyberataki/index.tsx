@@ -2,6 +2,7 @@ import { component$ } from "@builder.io/qwik";
 import { routeLoader$ } from "@builder.io/qwik-city";
 import type { DocumentHead } from "@builder.io/qwik-city";
 
+import AttacksChart from "~/components/attacks/attacks-chart";
 import AttacksTable from "~/components/attacks/attacks-table";
 import type { Attack } from "~/types/Attack";
 import attacksData from "~/data/attacks.json";
@@ -34,6 +35,7 @@ export default component$(() => {
             firm i artykułów — źródło jest podane przy każdym wpisie.
           </span>
         </div>
+        <AttacksChart attacks={attacks.value} />
         <AttacksTable attacks={attacks.value} />
       </div>
     </main>
