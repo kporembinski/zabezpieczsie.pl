@@ -1,5 +1,41 @@
 [
   {
+    "company": "BIURO RACHUNKOWE RACHEXPERT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "date": "2026-11-25",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/QklVUk8gUkFDSFVOS09XRSBSQUNIRVhQRVJUIFNQw5PFgUtBIFogT0dSQU5JQ1pPTsSEIE9EUE9XSUVEWklBTE5PxZpDScSEQHNwYWNlYmVhcnM",
+    "verified": false,
+    "sector": "Professional Services",
+    "group": "spacebears",
+    "description": "Wrocław accounting firm. Provides full bookkeeping and simplified accounting (ryczałt, KPiR) for companies and sole traders, payroll and HR, VAT, JPK, PIT and CIT returns, and files reports with the tax office and ZUS under client powers of…",
+    "discovered": "2026-11-25T02:44:43.562091+00:00"
+  },
+  {
+    "company": "Cykoria",
+    "date": "2026-11-16",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/Q3lrb3JpYUB0aGVnZW50bGVtZW4",
+    "verified": false,
+    "sector": "Technology",
+    "group": "thegentlemen",
+    "description": "cykoria.pl Cykoria S.A. is a Polish food ingredients manufacturer founded in 1996 in Wąpielsk, specializing in instant chicory, dietary fibers including inulin and oligofructose, vegetable powders and custom food blends. With approximately 300 to…",
+    "discovered": "2026-11-17T16:54:28.405030+00:00"
+  },
+  {
+    "company": "Grupa ABS",
+    "date": "2026-11-09",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/R3J1cGEgQUJTQFBhbnplcg",
+    "verified": false,
+    "sector": "Other",
+    "group": "Panzer",
+    "description": "Grupa ABS is a company that operates in the Environmental Services industry. It employs 6-10 people and has $1M-$5M of revenue. The company is headquartered in Czestochowa, Silesian Voivodeship, Poland. Results : 895002 Files Encrypted with 30GBs of…",
+    "discovered": "2026-11-09T00:55:15.649045+00:00"
+  },
+  {
     "company": "nowaszkola.com",
     "date": "2026-10-15",
     "type": "ransomware",
@@ -36,6 +72,15 @@
     "discovered": "2026-09-05T18:30:11.287716+00:00"
   },
   {
+    "company": "MEDYC",
+    "date": "2026-09",
+    "type": "wyciek_danych",
+    "source": "bezpiecznedane.gov.pl",
+    "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
+    "verified": true,
+    "description": "W firmie Qbusoft, która odpowiada za oprogramowanie Medyc doszło do nieuprawnionego dostępu do bazy danych systemu, z którego korzystają przychodnie lekarskie i gabinety. Fakt przełamania zabezpieczeń firmy jest potwierdzony, służby nie stwierdziły jak dotąd upublicznienia tych danych, jednak z uwagi na dobro obywateli – prewencyjnie przekazujemy informację, czyje numery PESEL znalazły się w wycieku. O zakresie danych informują pacjentów dotknięte incydentem placówki, natomiast w serwisie bezpieczedane.gov.pl istnieje jedynie możliwość sprawdzenia czy PESEL użytkownika znalazł się w wycieku. Ze względu na charakter danych przechowywanych w systemach Medyc rekomendujemy poniższe działania."
+  },
+  {
     "company": "LOG Systems",
     "date": "2026-08-21",
     "type": "ransomware",
@@ -69,7 +114,7 @@
     "sector": "Not Found",
     "group": "Majinahanashi",
     "description": "Eticod is a family-run, prominent label printing house based in Katowice, Poland, founded in 1994. It specializes in self-adhesive labels, barcodes, thermal transfer ribbons, and advanced packaging...",
-    "discovered": "2026-10-10T20:42:10.140390+00:00"
+    "discovered": "2026-08-12T14:45:13.228674+00:00"
   },
   {
     "company": "Ponti",
@@ -555,6 +600,18 @@
     "group": "incransom",
     "description": "Estra Automotive is an international automotive supplier that develops and manufactures thermal management components and systems for vehicles. The company focuses on products such as HVAC systems, heat exchangers, and engine cooling solutions used…",
     "discovered": "2026-03-10T01:23:37.191238+00:00"
+  },
+  {
+    "company": "Lucky Union Foods",
+    "date": "2026-03-05",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/THVja3kgVW5pb24gRm9vZHNAcWlsaW4",
+    "verified": false,
+    "sector": "Agriculture and Food Production",
+    "group": "qilin",
+    "description": "N/A",
+    "discovered": "2026-03-05T00:00:00+00:00"
   },
   {
     "company": "Towarzystwo Opieki nad Ociemniałymi",
@@ -1561,6 +1618,18 @@
     "group": "lockbit3",
     "description": "The Medicus Diagnostic and Therapy Center has 19 specialized clinics where patients can receive professional advice from doctors.specialists, and thereby take care of the health of yourself and your loved ones.",
     "discovered": "2024-02-09T14:40:57.073465+00:00"
+  },
+  {
+    "company": "Tbr Kowalczyk",
+    "date": "2024-03-06",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/VGJyIEtvd2FsY3p5a0BwbGF5",
+    "verified": false,
+    "sector": "Manufacturing",
+    "group": "play",
+    "description": "Poland",
+    "discovered": "2024-03-27T14:57:43.300082+00:00"
   },
   {
     "company": "grupatopex.com",
