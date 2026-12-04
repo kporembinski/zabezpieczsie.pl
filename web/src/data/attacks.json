@@ -114,6 +114,15 @@
     "description": "Klienci płacący kartą w dniach 12–19.11 mogli stracić numer karty, datę ważności i CVV, a także dane osobowe, adres, numer rachunku, e-mail, telefon i historię zamówień. Sklep zaleca zastrzeżenie karty."
   },
   {
+    "company": "Autopay",
+    "date": "2026-11-11",
+    "type": "wyciek_danych",
+    "source": "eska.pl",
+    "sourceUrl": "https://www.eska.pl/news/biznes/cyberatak-na-operatora-platnosci-autopay-zagrozone-nawet-kody-cvv-z-kart-aa-rPmd-LUT4-XjXu.html",
+    "verified": true,
+    "description": "Atak na infrastrukturę operatora płatności, według firmy wspierany przez AI. Wyciekły e-maile, adresy IP, telefony i dane kart z numerem, datą ważności i CVV, co firma potwierdziła w mailach do klientów. Banki zastrzegały karty."
+  },
+  {
     "company": "Grupa ABS",
     "date": "2026-11-09",
     "type": "ransomware",
@@ -166,6 +175,15 @@
     "group": "m3rx",
     "description": "+48 124200150 , NTENSE Group is a Polish software development and IT consulting company founded in 2006. The company specializes in delivering highly customizable digital transformation enterprise software designed to optimize operational…",
     "discovered": "2026-09-29T20:30:19.592696+00:00"
+  },
+  {
+    "company": "Fakturownia",
+    "date": "2026-09-27",
+    "type": "wyciek_danych",
+    "source": "fakturownia.pl",
+    "sourceUrl": "https://fakturownia.pl/incydent",
+    "verified": true,
+    "description": "Nieuprawniony dostęp do serwerów usługi do faktur. Wyciekły dane użytkowników i ich kontrahentów oraz faktury sprzed 2023 roku. Dane kart i certyfikaty KSeF nie wyciekły."
   },
   {
     "company": "Zdrowit",
