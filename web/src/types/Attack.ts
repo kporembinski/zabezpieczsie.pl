@@ -1,6 +1,7 @@
 export type AttackType = 'ransomware' | 'wyciek_danych';
 
-export type AttackSource = 'ransomware.live' | 'bezpiecznedane.gov.pl' | 'haveibeenpwned.com';
+// Scraped sources, plus the domain of a news article or company notice for leaks added by hand.
+export type AttackSource = 'ransomware.live' | 'bezpiecznedane.gov.pl' | 'haveibeenpwned.com' | (string & {});
 
 export interface Attack {
   company: string;

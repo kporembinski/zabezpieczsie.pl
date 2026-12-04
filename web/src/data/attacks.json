@@ -1,5 +1,23 @@
 [
   {
+    "company": "tatromaniak.pl",
+    "date": "2026-12-03",
+    "type": "wyciek_danych",
+    "source": "x.com/sekurak",
+    "sourceUrl": "https://x.com/sekurak",
+    "verified": true,
+    "description": "Błąd w dodatku do oprogramowania sklepu wykorzystany w masowym ataku. Wyciekły dane klientów, historia zamówień, NIP przy zakupach firmowych i zaszyfrowane hasła. Dane kart nie wyciekły."
+  },
+  {
+    "company": "Proassist",
+    "date": "2026-11-27",
+    "type": "wyciek_danych",
+    "source": "alertmedyczny.pl",
+    "sourceUrl": "https://alertmedyczny.pl/dreryk-mednote-healthicate-proassist-czarna-seria-incydentow-w-ochronie-zdrowia/",
+    "verified": true,
+    "description": "Wyciekły PESEL i numery PWZ lekarzy i personelu, dane logowania, certyfikaty P1 i ZUS oraz dane dostępowe placówek do eWUŚ. Według firmy dane pacjentów nie wyciekły."
+  },
+  {
     "company": "BIURO RACHUNKOWE RACHEXPERT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
     "date": "2026-11-25",
     "type": "ransomware",
@@ -10,6 +28,60 @@
     "group": "spacebears",
     "description": "Wrocław accounting firm. Provides full bookkeeping and simplified accounting (ryczałt, KPiR) for companies and sole traders, payroll and HR, VAT, JPK, PIT and CIT returns, and files reports with the tax office and ZUS under client powers of…",
     "discovered": "2026-11-25T02:44:43.562091+00:00"
+  },
+  {
+    "company": "Deichmann",
+    "date": "2026-11-24",
+    "type": "wyciek_danych",
+    "source": "superbiz.se.pl",
+    "sourceUrl": "https://superbiz.se.pl/wiadomosci/nieupowaznione-osoby-uzyskaly-dostep-do-danych-klientow-sklepu-internetowego-deichmann-aa-4wuJ-dfcg-DXLW.html",
+    "verified": true,
+    "description": "Luka w sklepie online dała dostęp do imion i nazwisk, adresów, faktur, e-maili, telefonów i metod płatności części klientów. Hasła i numery kart nie wyciekły."
+  },
+  {
+    "company": "Wildcamp",
+    "date": "2026-11-24",
+    "type": "wyciek_danych",
+    "source": "onetech.pl",
+    "sourceUrl": "https://onetech.pl/wycieki-danych-polska-listopad-2026/",
+    "verified": true,
+    "description": "Włamanie do sklepu internetowego z dostępem administracyjnym. Atakujący mógł przeglądać dane klientów i zamówienia, sklep nie potwierdził skopiowania bazy."
+  },
+  {
+    "company": "Hattrick",
+    "date": "2026-11-23",
+    "type": "wyciek_danych",
+    "source": "sekurak.pl",
+    "sourceUrl": "https://sekurak.pl/przeglad-wyciekow-incydentow-bezpieczenstwa-z-ostatnich-10-dni-nie-jest-dobrze/",
+    "verified": true,
+    "description": "Włamanie na serwery gry online. Wyciekły loginy, adresy e-mail i zaszyfrowane hasła. Wszystkich graczy wylogowano."
+  },
+  {
+    "company": "drEryk",
+    "date": "2026-11-23",
+    "type": "wyciek_danych",
+    "source": "dreryk.pl",
+    "sourceUrl": "https://dreryk.pl/2026/11/25/informacja-dot-bezpieczenstwa/",
+    "verified": true,
+    "description": "Atak na serwer modułu eRejestracji w drEryk Gabinet. Wyciekły dane 195 placówek (IP, nazwa, NIP, REGON) i około 80 tys. numerów PESEL pacjentów. Według firmy dane medyczne nie wyciekły."
+  },
+  {
+    "company": "medNote",
+    "date": "2026-11-23",
+    "type": "wyciek_danych",
+    "source": "rynekzdrowia.pl",
+    "sourceUrl": "https://www.rynekzdrowia.pl/Finanse-i-zarzadzanie/Kolejny-cyberatak-na-dane-pacjentow-System-dla-lekarzy-zostal-wylaczony,291747,1.html",
+    "verified": true,
+    "description": "Atak na system dokumentacji medycznej dla małych i średnich praktyk lekarskich. Wyciekły imiona, nazwiska i PESEL pacjentów oraz dane o stanie zdrowia z e-dokumentów wysłanych do P1."
+  },
+  {
+    "company": "Homla",
+    "date": "2026-11-23",
+    "type": "wyciek_danych",
+    "source": "onetech.pl",
+    "sourceUrl": "https://onetech.pl/wycieki-danych-polska-listopad-2026/",
+    "verified": true,
+    "description": "Atakujący wszedł przez środowisko zewnętrznego dostawcy i skopiował dane klientów: imię i nazwisko, e-mail, telefon, adres dostawy, historię zakupów i dane z reklamacji. Zawiadomienie wysłała spółka N2H."
   },
   {
     "company": "Cykoria",
@@ -24,6 +96,24 @@
     "discovered": "2026-11-17T16:54:28.405030+00:00"
   },
   {
+    "company": "muno.pl, ftb.pl, rytmy.pl",
+    "date": "2026-11-14",
+    "type": "wyciek_danych",
+    "source": "onetech.pl",
+    "sourceUrl": "https://onetech.pl/wycieki-danych-polska-listopad-2026/",
+    "verified": true,
+    "description": "Włamanie u wspólnego dostawcy IT sklepów muno.pl, ftb.pl, rytmy.pl i ml.muno.pl. Atakujący miał dostęp do baz danych serwisów, firma nie wyklucza ich skopiowania."
+  },
+  {
+    "company": "smartSPOT",
+    "date": "2026-11-12",
+    "type": "wyciek_danych",
+    "source": "digitalnexus.pl",
+    "sourceUrl": "https://digitalnexus.pl/polska/wyciek-w-smartspot-sklep-ostrzega-klientow-placacych-karta-w-listopadzie/",
+    "verified": true,
+    "description": "Klienci płacący kartą w dniach 12–19.11 mogli stracić numer karty, datę ważności i CVV, a także dane osobowe, adres, numer rachunku, e-mail, telefon i historię zamówień. Sklep zaleca zastrzeżenie karty."
+  },
+  {
     "company": "Grupa ABS",
     "date": "2026-11-09",
     "type": "ransomware",
@@ -34,6 +124,24 @@
     "group": "Panzer",
     "description": "Grupa ABS is a company that operates in the Environmental Services industry. It employs 6-10 people and has $1M-$5M of revenue. The company is headquartered in Czestochowa, Silesian Voivodeship, Poland. Results : 895002 Files Encrypted with 30GBs of…",
     "discovered": "2026-11-09T00:55:15.649045+00:00"
+  },
+  {
+    "company": "Livespace",
+    "date": "2026-10-29",
+    "type": "wyciek_danych",
+    "source": "sekurak.pl",
+    "sourceUrl": "https://sekurak.pl/wyciek-z-aplikacji-livespace-crm-czesc-hasel-przechowywanych-bylo-w-formie-jawnej/",
+    "verified": true,
+    "description": "Podatność w systemie rejestracji polskiego CRM pozwoliła odczytać dane uwierzytelniające, część haseł była zapisana jawnym tekstem. Atakujący uzyskał dostęp do aktywnych kont w 228 kontach firmowych."
+  },
+  {
+    "company": "Belmeb",
+    "date": "2026-10-25",
+    "type": "wyciek_danych",
+    "source": "sekurak.pl",
+    "sourceUrl": "https://sekurak.pl/przeglad-wyciekow-incydentow-bezpieczenstwa-z-ostatnich-10-dni-nie-jest-dobrze/",
+    "verified": true,
+    "description": "W dniach 25–26.10 atakujący wykorzystał lukę w zewnętrznym module sklepu z meblami i pobrał dane kont klientów i zamówień: imię i nazwisko, e-mail, telefon, adres dostawy oraz zahashowane hasła."
   },
   {
     "company": "nowaszkola.com",

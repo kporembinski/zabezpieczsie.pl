@@ -30,7 +30,8 @@ export default component$(() => {
             Wpisy oznaczone jako „niepotwierdzone” pochodzą z deklaracji grup
             ransomware na ich własnych stronach — nie są zweryfikowane przez
             ofiarę ani stronę trzecią. Wpisy z bezpiecznedane.gov.pl (NASK/CERT)
-            są oficjalne.
+            są oficjalne. Pozostałe wycieki opisujemy na podstawie komunikatów
+            firm i artykułów — źródło jest podane przy każdym wpisie.
           </span>
         </div>
         <AttacksTable attacks={attacks.value} />
