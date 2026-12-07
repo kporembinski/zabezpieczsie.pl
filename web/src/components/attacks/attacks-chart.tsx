@@ -239,7 +239,7 @@ const describe = (bucket: Bucket): string =>
   } ${leakWord(bucket.counts.wyciek_danych)}`;
 
 export default component$((props: { attacks: Attack[] }) => {
-  const range = useSignal<Range>("12m");
+  const range = useSignal<Range>("all");
   if (props.attacks.length === 0) return null;
 
   // The newest entry may have month precision only (YYYY-MM); treat it as the
