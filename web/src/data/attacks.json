@@ -9,6 +9,15 @@
     "description": "Błąd w dodatku do oprogramowania sklepu wykorzystany w masowym ataku. Wyciekły dane klientów, historia zamówień, NIP przy zakupach firmowych i zaszyfrowane hasła. Dane kart nie wyciekły."
   },
   {
+    "company": "JYSK",
+    "date": "2026-12-02",
+    "type": "wyciek_danych",
+    "source": "jysk.pl",
+    "sourceUrl": "https://jysk.pl",
+    "verified": true,
+    "description": "Atak na część sklepu internetowego dla klientów biznesowych (B2B). Pobrano dane klientów i osób kontaktowych: imię i nazwisko, e-mail, telefon oraz kopie faktur. Ryzyko fałszywych wezwań do zapłaty i podmienionych numerów kont podszywających się pod JYSK."
+  },
+  {
     "company": "Proassist",
     "date": "2026-11-27",
     "type": "wyciek_danych",
