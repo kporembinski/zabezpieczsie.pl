@@ -27,6 +27,15 @@
     "description": "Wyciekły PESEL i numery PWZ lekarzy i personelu, dane logowania, certyfikaty P1 i ZUS oraz dane dostępowe placówek do eWUŚ. Według firmy dane pacjentów nie wyciekły."
   },
   {
+    "company": "Urząd Transportu Kolejowego (UTK)",
+    "date": "2026-11-26",
+    "type": "wyciek_danych",
+    "source": "utk.gov.pl",
+    "sourceUrl": "https://utk.gov.pl/pl/aktualnosci/23694,Informacja-o-incydencie-bezpieczenstwa-w-UTK.html",
+    "verified": true,
+    "description": "Nieuprawniony dostęp do systemów urzędu. Pobrano pliki z danymi użytkowników systemu Kolejowe e-Bezpieczeństwo (KeB), część korespondencji e-mail, listę użytkowników poczty UTK oraz dane maszynistów z licencjami z 2016 r. (imię i nazwisko, PESEL, nr licencji). Warto zastrzec PESEL i uważać na podejrzane wiadomości."
+  },
+  {
     "company": "BIURO RACHUNKOWE RACHEXPERT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
     "date": "2026-11-25",
     "type": "ransomware",
