@@ -45,6 +45,18 @@
     "description": "Automatyczny atak na wewnętrzny panel administracyjny dostawcy oprogramowania do call center, przejęte techniczne konto administratora. Wykradziono podstawowe dane firm współpracujących z Thulium (klientów B2B). Według firmy dane klientów tych firm nie wyciekły."
   },
   {
+    "company": "ACORD",
+    "date": "2026-12-02",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/QUNPUkRAdGhlZ2VudGxlbWVu",
+    "verified": false,
+    "sector": "Professional Services",
+    "group": "thegentlemen",
+    "description": "acord.pl \"Acord\" Sp. z o.o. (acord.pl) — Polish manufacturer and exporter of wooden garden structures based in Ściechówek 60, Lubiszyn (Lubuskie voivodeship), registered May 23, 2003 (KRS 0000162370, NIP 5992310337, capital 50,000 PLN, owner Jacek…",
+    "discovered": "2026-12-04T19:30:45.237687+00:00"
+  },
+  {
     "company": "iParts.pl",
     "date": "2026-12-01",
     "type": "wyciek_danych",
@@ -235,6 +247,18 @@
     "group": "incransom",
     "description": "/",
     "discovered": "2026-10-15T22:03:22.348956+00:00"
+  },
+  {
+    "company": "HollywoodHair.pl",
+    "date": "2026-10-08",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/SG9sbHl3b29kSGFpci5wbEBTb3ZjYWxp",
+    "verified": false,
+    "sector": "Retail & E-Commerce",
+    "group": "Sovcali",
+    "description": "List of data packages ready for public release If the wallet is not charged by the end of the countdown, this entire database will be put up for public sale: Customer identity table (408 pages): Includes full names, emails, valid European numbers,…",
+    "discovered": "2026-12-10T16:28:29.531483+00:00"
   },
   {
     "company": "intense.pl",
