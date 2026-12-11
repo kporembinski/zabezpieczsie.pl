@@ -1,5 +1,23 @@
 [
   {
+    "company": "KFC / Pizza Hut (AmRest, dostawy Stuart Polska)",
+    "date": "2026-12-06",
+    "type": "wyciek_danych",
+    "source": "sekurak.pl",
+    "sourceUrl": "https://sekurak.pl/wyciek-danych-z-kfc-pizza-hut/",
+    "verified": true,
+    "description": "Nieuprawniony dostęp do baz danych firmy Stuart, która dowozi zamówienia z restauracji KFC i Pizza Hut. Dane klientów skopiowano na zewnętrzny serwer. Dotyczy zamówień z dostawą od 5 grudnia 2025 r. do 6 grudnia 2026 r.: imię lub nazwisko, adres dostawy, e-mail i numer telefonu. Uważaj na SMS-y i maile podszywające się pod kuriera lub restaurację."
+  },
+  {
+    "company": "Certum (Asseco)",
+    "date": "2026-12-03",
+    "type": "wyciek_danych",
+    "source": "sekurak.pl",
+    "sourceUrl": "https://sekurak.pl/cyberatak-na-certum-zapewniajacej-m-in-uslugi-potwierdzajacej-tozsamosc-w-internecie/",
+    "verified": true,
+    "description": "Wielowektorowy atak z użyciem AI na systemy usług zaufania Certum, w tym system wnioskowania o wydanie i odnowienie podpisu elektronicznego (3–6 grudnia 2026 r.). Dotyczy mniej niż 0,1% użytkowników, którzy dostali indywidualne powiadomienia. Według firmy certyfikaty, podpisy elektroniczne i warstwa kryptograficzna są bezpieczne."
+  },
+  {
     "company": "tatromaniak.pl",
     "date": "2026-12-03",
     "type": "wyciek_danych",
@@ -16,6 +34,33 @@
     "sourceUrl": "https://jysk.pl",
     "verified": true,
     "description": "Atak na część sklepu internetowego dla klientów biznesowych (B2B). Pobrano dane klientów i osób kontaktowych: imię i nazwisko, e-mail, telefon oraz kopie faktur. Ryzyko fałszywych wezwań do zapłaty i podmienionych numerów kont podszywających się pod JYSK."
+  },
+  {
+    "company": "Thulium",
+    "date": "2026-12-02",
+    "type": "wyciek_danych",
+    "source": "x.com/sekurak",
+    "sourceUrl": "https://x.com/Sekurak/status/2128208325955449024",
+    "verified": true,
+    "description": "Automatyczny atak na wewnętrzny panel administracyjny dostawcy oprogramowania do call center, przejęte techniczne konto administratora. Wykradziono podstawowe dane firm współpracujących z Thulium (klientów B2B). Według firmy dane klientów tych firm nie wyciekły."
+  },
+  {
+    "company": "iParts.pl",
+    "date": "2026-12-01",
+    "type": "wyciek_danych",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/dane-sklepu-motoryzacyjnego-zagrozone-iparts-informuje-o-cyberataku",
+    "verified": true,
+    "description": "Nieuprawniony dostęp do API sklepu z częściami samochodowymi i aplikacji mobilnej Ucando. Dotyczy archiwalnej bazy danych klientów: dane osobowe i kontaktowe, m.in. e-maile i numery telefonów. Według firmy hasła i dane płatnicze nie wyciekły. Uważaj na phishing podszywający się pod sklep."
+  },
+  {
+    "company": "Narodowy Instytut Zdrowia Publicznego PZH-PIB",
+    "date": "2026-11-30",
+    "type": "wyciek_danych",
+    "source": "pzh.gov.pl",
+    "sourceUrl": "https://www.pzh.gov.pl/komunikat-w-sprawie-incydentu-cyberbezpieczenstwa/",
+    "verified": true,
+    "description": "Incydent cyberbezpieczeństwa w infrastrukturze IT instytutu. Zgłoszony do CBZC i UODO, odłączono integracje z systemami zewnętrznych instytucji. Zakres danych, których dotyczy incydent, jest wciąż analizowany."
   },
   {
     "company": "Proassist",
@@ -48,13 +93,13 @@
     "discovered": "2026-11-25T02:44:43.562091+00:00"
   },
   {
-    "company": "Deichmann",
+    "company": "Deichmann / Snipes / VanHaren",
     "date": "2026-11-24",
     "type": "wyciek_danych",
     "source": "superbiz.se.pl",
     "sourceUrl": "https://superbiz.se.pl/wiadomosci/nieupowaznione-osoby-uzyskaly-dostep-do-danych-klientow-sklepu-internetowego-deichmann-aa-4wuJ-dfcg-DXLW.html",
     "verified": true,
-    "description": "Luka w sklepie online dała dostęp do imion i nazwisk, adresów, faktur, e-maili, telefonów i metod płatności części klientów. Hasła i numery kart nie wyciekły."
+    "description": "Luka w sklepach online Deichmann, Snipes i VanHaren dała dostęp do imion i nazwisk, adresów, faktur, e-maili, telefonów i metod płatności części klientów. Hasła i numery kart nie wyciekły. Oszuści mogą powoływać się na prawdziwe zamówienie, żeby wyłudzić zapłatę."
   },
   {
     "company": "Wildcamp",
@@ -64,6 +109,15 @@
     "sourceUrl": "https://onetech.pl/wycieki-danych-polska-listopad-2026/",
     "verified": true,
     "description": "Włamanie do sklepu internetowego z dostępem administracyjnym. Atakujący mógł przeglądać dane klientów i zamówienia, sklep nie potwierdził skopiowania bazy."
+  },
+  {
+    "company": "CenterMed (Healthicate)",
+    "date": "2026-11-24",
+    "type": "wyciek_danych",
+    "source": "x.com/sekurak",
+    "sourceUrl": "https://x.com/Sekurak/status/2126753701607932223",
+    "verified": true,
+    "description": "Nieuprawniony dostęp do infrastruktury firmy Healthicate, która obsługuje telefonicznie pacjentów CenterMed. Mogły wyciec nagrania rozmów: numer telefonu, imię i nazwisko, PESEL i informacje o zdrowiu. Warto zastrzec PESEL i uważać na telefony podszywające się pod przychodnię."
   },
   {
     "company": "Hattrick",
