@@ -18,6 +18,15 @@
     "description": "Nieuprawniony dostęp do kont klientów na wizzair.com. Wyciekły adresy e-mail i hashe haseł. Według linii dane kart płatniczych nie wyciekły. Zmień hasło do konta Wizz Air (i wszędzie tam, gdzie używasz tego samego) i uważaj na podejrzane maile."
   },
   {
+    "company": "Forum GG (Gadu-Gadu, Fintecom)",
+    "date": "2026-12-10",
+    "type": "wyciek_danych",
+    "source": "spidersweb.pl",
+    "sourceUrl": "https://spidersweb.pl/2026/12/gadu-gadu-wyciek-danych-hasla-hash-forum-gg.html",
+    "verified": true,
+    "description": "Podejrzenie wycieku adresów e-mail i haseł (w postaci hashy) użytkowników starego Forum GG. Konta na forum zostały prewencyjnie zablokowane, odblokowanie wymaga ustawienia nowego hasła. Jeśli używałeś tego hasła gdzie indziej, zmień je. Uważaj na maile z linkiem „odblokuj konto GG” – prawdziwy komunikat nie zawiera linku do resetu hasła."
+  },
+  {
     "company": "KFC / Pizza Hut (AmRest, dostawy Stuart Polska)",
     "date": "2026-12-06",
     "type": "wyciek_danych",
