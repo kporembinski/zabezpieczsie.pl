@@ -1,5 +1,23 @@
 [
   {
+    "company": "Ryanair (operator płatności APEXX)",
+    "date": "2026-12-11",
+    "type": "wyciek_danych",
+    "source": "pasazer.com",
+    "sourceUrl": "https://www.pasazer.com/news/471370/ryanair,potwierdza,wyciek,danych,500,tys,pasazerow,ujawniono,numery,rezerwacji.html",
+    "verified": true,
+    "description": "Włamanie do zewnętrznego operatora płatności APEXX, z którego korzystał Ryanair. Wyciekły dane ok. 500 tys. pasażerów: imiona i nazwiska, dane kontaktowe i numery rezerwacji. Według linii dane kart i paszportów nie wyciekły. Uważaj na maile, SMS-y i telefony powołujące się na Twoją rezerwację."
+  },
+  {
+    "company": "Wizz Air",
+    "date": "2026-12-10",
+    "type": "wyciek_danych",
+    "source": "pasazer.com",
+    "sourceUrl": "https://www.pasazer.com/news/471373/hakerzy,zaatakowali,wizz,air,linia,apeluje,do,pasazerow,o,zmiane,hasel.html",
+    "verified": true,
+    "description": "Nieuprawniony dostęp do kont klientów na wizzair.com. Wyciekły adresy e-mail i hashe haseł. Według linii dane kart płatniczych nie wyciekły. Zmień hasło do konta Wizz Air (i wszędzie tam, gdzie używasz tego samego) i uważaj na podejrzane maile."
+  },
+  {
     "company": "KFC / Pizza Hut (AmRest, dostawy Stuart Polska)",
     "date": "2026-12-06",
     "type": "wyciek_danych",
