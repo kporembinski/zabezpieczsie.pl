@@ -9,6 +9,16 @@
     "description": "Włamanie do zewnętrznego operatora płatności APEXX, z którego korzystał Ryanair. Wyciekły dane ok. 500 tys. pasażerów: imiona i nazwiska, dane kontaktowe i numery rezerwacji. Według linii dane kart i paszportów nie wyciekły. Uważaj na maile, SMS-y i telefony powołujące się na Twoją rezerwację."
   },
   {
+    "company": "KKG Legal (Kubas Kos Gałkowski i Wspólnicy)",
+    "date": "2026-12-11",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2131719075248181470",
+    "verified": true,
+    "group": "Anubis",
+    "description": "Grupa ransomware Anubis wykradła z kancelarii dane klientów i dokumentację prowadzonych spraw, w tym skany dokumentów tożsamości. Fragmenty danych już opublikowano. Według kancelarii jej własna infrastruktura nie została naruszona, a zakres danych jest weryfikowany. Prawdopodobnie ma to związek z wcześniejszym włamaniem do hostingu dhosting.pl. Jeśli jesteś klientem kancelarii, uważaj na próby podszywania się i rozważ zastrzeżenie dowodu osobistego oraz PESEL."
+  },
+  {
     "company": "Wizz Air",
     "date": "2026-12-10",
     "type": "wyciek_danych",
@@ -25,6 +35,15 @@
     "sourceUrl": "https://spidersweb.pl/2026/12/gadu-gadu-wyciek-danych-hasla-hash-forum-gg.html",
     "verified": true,
     "description": "Podejrzenie wycieku adresów e-mail i haseł (w postaci hashy) użytkowników starego Forum GG. Konta na forum zostały prewencyjnie zablokowane, odblokowanie wymaga ustawienia nowego hasła. Jeśli używałeś tego hasła gdzie indziej, zmień je. Uważaj na maile z linkiem „odblokuj konto GG” – prawdziwy komunikat nie zawiera linku do resetu hasła."
+  },
+  {
+    "company": "Las Odkrywców (lasodkrywcow.pl)",
+    "date": "2026-12-09",
+    "type": "wyciek_danych",
+    "source": "lasodkrywcow.pl",
+    "sourceUrl": "https://lasodkrywcow.pl",
+    "verified": true,
+    "description": "Błąd w oprogramowaniu do sprzedaży biletów od zewnętrznego wykonawcy: dane z zamówień zapisywały się w niezabezpieczonym pliku, który był pobierany. Mogły wyciec imię i nazwisko, e-mail, telefon, dane zamówienia, dane do faktury (adres, NIP) oraz dane z biletów sezonowych. Numery kart i hasła nie wyciekły. Uważaj na wiadomości o dopłatach do biletów lub zwrotach i nie podawaj nikomu kodów BLIK."
   },
   {
     "company": "KFC / Pizza Hut (AmRest, dostawy Stuart Polska)",
