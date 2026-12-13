@@ -1,5 +1,14 @@
 [
   {
+    "company": "PLL LOT (zewnętrzny dostawca systemu reklamacji)",
+    "date": "2026-12-12",
+    "type": "wyciek_danych",
+    "source": "businessinsider.com.pl",
+    "sourceUrl": "https://businessinsider.com.pl/technologie/nowe-technologie/cyberatak-na-lot-hakerzy-wykradli-dane-narodowego-przewoznik/nef7ztm",
+    "verified": true,
+    "description": "Cyberatak na zewnętrzną firmę obsługującą systemy reklamacyjne LOT-u. Sprawcy zalogowali się danymi przejętymi u tego dostawcy i pobrali część danych, zanim zablokowano dostęp. Nie wiadomo jeszcze, jakie dane wyciekły ani ilu osób dotyczy incydent. Zgłoszono go do UODO. Jeśli składałeś reklamację w LOT, uważaj na wiadomości o odszkodowaniach i zwrotach."
+  },
+  {
     "company": "Ryanair (operator płatności APEXX)",
     "date": "2026-12-11",
     "type": "wyciek_danych",
