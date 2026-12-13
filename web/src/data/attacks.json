@@ -55,6 +55,15 @@
     "description": "Błąd w oprogramowaniu do sprzedaży biletów od zewnętrznego wykonawcy: dane z zamówień zapisywały się w niezabezpieczonym pliku, który był pobierany. Mogły wyciec imię i nazwisko, e-mail, telefon, dane zamówienia, dane do faktury (adres, NIP) oraz dane z biletów sezonowych. Numery kart i hasła nie wyciekły. Uważaj na wiadomości o dopłatach do biletów lub zwrotach i nie podawaj nikomu kodów BLIK."
   },
   {
+    "company": "Douglas",
+    "date": "2026-12-09",
+    "type": "wyciek_danych",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2132096356269383873",
+    "verified": true,
+    "description": "Nieuprawniony dostęp do platformy z danymi klientów sieci perfumerii. Mogły wyciec imię i nazwisko, dane kontaktowe i inne informacje z profilu klienta. Firma twierdzi, że dane płatnicze i hasła są bezpieczne, ale Niebezpiecznik podaje, że hasła też wyciekły. Jeśli masz konto w Douglas, zmień hasło (i wszędzie tam, gdzie używasz tego samego) i uważaj na maile podszywające się pod sklep."
+  },
+  {
     "company": "KFC / Pizza Hut (AmRest, dostawy Stuart Polska)",
     "date": "2026-12-06",
     "type": "wyciek_danych",
