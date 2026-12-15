@@ -1,5 +1,14 @@
 [
   {
+    "company": "Vienna Life TU na Życie",
+    "date": "2026-12-15",
+    "type": "wyciek_danych",
+    "source": "money.pl",
+    "sourceUrl": "https://www.money.pl/biznes/cyberatak-na-vienna-life-wyciekly-numery-pesel-i-dowodow-osobistych-klientow-7361996140750880a.html",
+    "verified": true,
+    "description": "Cyberatak na systemy ubezpieczyciela (podejrzaną aktywność wykryto 5 grudnia, atak potwierdzono 8 grudnia). Mogły wyciec imię i nazwisko, PESEL, data urodzenia, numer dowodu osobistego, telefon i e-mail. Zakres danych jest różny dla różnych osób i wciąż ustalany. Firma wyłączyła portal Vienna Life Online i zgłosiła incydent do UODO i CSIRT KNF. Jeśli jesteś klientem Vienna Life, zastrzeż PESEL (w mObywatelu) i dowód osobisty, sprawdź, czy nikt nie wziął na Ciebie kredytu, i uważaj na podejrzane maile, SMS-y i telefony."
+  },
+  {
     "company": "PLL LOT (zewnętrzny dostawca systemu reklamacji)",
     "date": "2026-12-12",
     "type": "wyciek_danych",
