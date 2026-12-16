@@ -1,5 +1,14 @@
 [
   {
+    "company": "Action S.A.",
+    "date": "2026-12-16",
+    "type": "wyciek_danych",
+    "source": "action.pl",
+    "sourceUrl": "https://www.action.pl/",
+    "verified": true,
+    "description": "Nieznany sprawca uzyskał dostęp do części systemów dystrybutora IT. Mógł zobaczyć imiona, nazwiska i adresy e-mail, a firma nie wyklucza, że skopiował je poza jej sieć. Action odciął mu dostęp i zmienia dane logowania. Jeśli masz konto w Action, od razu zmień hasło, a jeśli to samo hasło masz gdzie indziej, zmień je też tam. Uważaj na nietypowe maile, SMS-y i telefony z prośbą o dane, hasła lub płatności i nie otwieraj podejrzanych linków ani załączników."
+  },
+  {
     "company": "Vienna Life TU na Życie",
     "date": "2026-12-15",
     "type": "wyciek_danych",
