@@ -1,5 +1,14 @@
 [
   {
+    "company": "Lampy.pl",
+    "date": "2026-12-16",
+    "type": "wyciek_danych",
+    "source": "yotpo.com",
+    "sourceUrl": "https://www.yotpo.com/blog/notice-of-security-incident",
+    "verified": true,
+    "description": "Sklep Lampy.pl poinformował klientów o incydencie u swojego dostawcy usług – firmy Yotpo (opinie i programy lojalnościowe dla sklepów internetowych). Według Yotpo ktoś nieuprawniony dostał się do jej wewnętrznego systemu i pobrał z niego dane o zamówieniach złożonych w sklepach korzystających z tej usługi. Mogły wyciec imiona i nazwiska, adresy e-mail, numery telefonów, adresy rozliczeniowe i dostawy oraz informacje o zamówieniach i produktach. Jeśli robiłeś zakupy w Lampy.pl, spodziewaj się fałszywych maili i SMS-ów o „Twoim zamówieniu” – mogą zawierać prawdziwe szczegóły zakupu, żeby wyglądać wiarygodnie. Nie klikaj w linki, nie otwieraj załączników i nie dopłacaj do przesyłek; w razie wątpliwości sprawdź zamówienie, wchodząc na stronę sklepu samodzielnie."
+  },
+  {
     "company": "cyberFolks",
     "date": "2026-12-16",
     "type": "wyciek_danych",
