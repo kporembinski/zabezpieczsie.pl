@@ -1,5 +1,14 @@
 [
   {
+    "company": "cyberFolks",
+    "date": "2026-12-16",
+    "type": "wyciek_danych",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-z-uzyciem-ai-na-polskiego-hostingodawce-incydent-w-cyberfolks",
+    "verified": true,
+    "description": "W nocy z 12 na 13 grudnia 2026 r. włamano się na jeden z serwerów hostingowych cyberFolks przez lukę w popularnym oprogramowaniu open-source z dodatkami, używanym przez klientów. Według firmy atak był wspierany przez AI. Atakujący mieli dostęp do plików i danych na kontach klientów, przeszukiwali skrzynki pocztowe pod kątem kodów i voucherów (np. do gier) i przygotowali zrzuty części baz danych – kradzieży nie potwierdzono, ale w kilku przypadkach próbowano kopiować dane. Serwer odtworzono z kopii zapasowej, a klientów, których to dotyczy, powiadomiono e-mailem. Jeśli masz usługi w cyberFolks, sprawdź pocztę od firmy, zmień hasła do skrzynek, FTP, baz danych i paneli stron, zaktualizuj CMS i wtyczki oraz unieważnij kody i vouchery trzymane w mailach."
+  },
+  {
     "company": "Sklepmuzyczny.pl",
     "date": "2026-12-16",
     "type": "wyciek_danych",
