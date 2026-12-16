@@ -1,5 +1,14 @@
 [
   {
+    "company": "Sklepmuzyczny.pl",
+    "date": "2026-12-16",
+    "type": "wyciek_danych",
+    "source": "sklepmuzyczny.pl",
+    "sourceUrl": "https://www.sklepmuzyczny.pl",
+    "verified": true,
+    "description": "23 listopada 2026 r. sklep wykrył, że ktoś nieuprawniony dostał się do części systemu z danymi klientów. Mogły wyciec imiona i nazwiska, adresy, adresy e-mail i numery telefonów. Hasła były szyfrowane, ale sklep nie wyklucza prób ich odtworzenia. Sprawę zgłoszono do Prezesa UODO. Jeśli masz konto w Sklepmuzyczny.pl, zmień hasło, a jeśli to samo hasło masz gdzie indziej, zmień je też tam. Spodziewaj się więcej spamu i fałszywych wiadomości podszywających się pod sklep, kuriera lub bank – nie klikaj w podejrzane linki i nie podawaj danych ani kodów."
+  },
+  {
     "company": "Action S.A.",
     "date": "2026-12-16",
     "type": "wyciek_danych",
