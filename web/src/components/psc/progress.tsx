@@ -16,9 +16,9 @@ export default component$(() => {
   // All checklist data, from store
   const checklists = useContext(ChecklistContext);
   // Completed items, from local storage
-  const [checkedItems] = useLocalStorage('PSC_PROGRESS', {});
+  const [checkedItems] = useLocalStorage<Record<string, boolean>>('PSC_PROGRESS', {});
   // Ignored items, from local storage
-  const [ignoredItems] = useLocalStorage('PSC_IGNORED', {});
+  const [ignoredItems] = useLocalStorage<Record<string, boolean>>('PSC_IGNORED', {});
   // Local storage for closing and ignoring the welcome dialog
   const [ignoreDialog, setIgnoreDialog] = useLocalStorage('PSC_CLOSE_WELCOME', false);
   // Store to hold calculated progress results
@@ -36,7 +36,7 @@ export default component$(() => {
    * and returns the percentage of completion
    */
   const calculateProgress = $((sections: Sections): { completed: number, outOf: number } => {
-    if (!checkedItems.value || !sections.length) {
+    if (!sections.length) {
       return { completed: 0, outOf: 0 };
     }
     let totalItems = sections.reduce((total: number, section: Section) => total + section.checklist.length, 0);
@@ -133,7 +133,7 @@ export default component$(() => {
       calculateProgress(sections)
         .then((progress) => {
           const { completed, outOf } = progress;
-          const percent = Math.round((completed / outOf) * 100)
+          const percent = outOf > 0 ? Math.round((completed / outOf) * 100) : 0
           drawProgress(percent, `#${priority}-container`, color)
         })
     });
@@ -162,7 +162,7 @@ export default component$(() => {
   useOnWindow('load', $(async () => {
     sectionCompletion.value = await Promise.all(checklists.value.map(section => {
       return calculateProgress([section]).then(
-        (progress) => Math.round(progress.completed / progress.outOf * 100)
+        (progress) => progress.outOf > 0 ? Math.round(progress.completed / progress.outOf * 100) : 0
       );
     }));
   }));

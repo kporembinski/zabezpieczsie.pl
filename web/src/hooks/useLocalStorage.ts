@@ -1,7 +1,7 @@
 import { $, type QRL, useOnWindow, useStore } from "@builder.io/qwik";
 
-export function useLocalStorage(key: string, initialState: any): [any, QRL<(value: any) => void>]  {
-  const store = useStore({ value: initialState });
+export function useLocalStorage<T>(key: string, initialState: T): [{ value: T }, QRL<(value: T) => void>] {
+  const store = useStore<{ value: T }>({ value: initialState });
 
   useOnWindow('load', $(() => {
     try {
@@ -9,14 +9,15 @@ export function useLocalStorage(key: string, initialState: any): [any, QRL<(valu
       if (!item) {
         window.localStorage.setItem(key, JSON.stringify(initialState));
       }
-      store.value = item ? JSON.parse(item) : initialState;
+      const parsed = item ? (JSON.parse(item) as T | null) : null;
+      store.value = parsed ?? initialState;
     } catch (error) {
       console.log(error);
       store.value = initialState;
     }
   }));
 
-  const setValue$ = $((value: any) => {
+  const setValue$ = $((value: T) => {
     try {
       store.value = value;
       if (typeof window !== "undefined") {

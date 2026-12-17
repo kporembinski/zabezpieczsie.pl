@@ -12,8 +12,8 @@ export default component$((props: { sections: Section[] }) => {
   const done =  useSignal<number[]>();
 
   // Get the IDs of completed and ignore items from local storage
-  const [checked] = useLocalStorage('PSC_PROGRESS', {});
-  const [ignored] = useLocalStorage('PSC_IGNORED', {});
+  const [checked] = useLocalStorage<Record<string, boolean>>('PSC_PROGRESS', {});
+  const [ignored] = useLocalStorage<Record<string, boolean>>('PSC_IGNORED', {});
 
   /**
    * Get the percentage of completion for a given section

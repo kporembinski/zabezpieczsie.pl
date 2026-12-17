@@ -10,8 +10,8 @@ import styles from './psc.module.css';
 
 export default component$((props: { section: Section }) => {
 
-  const [completed, setCompleted] = useLocalStorage('PSC_PROGRESS', {});
-  const [ignored, setIgnored] = useLocalStorage('PSC_IGNORED', {});
+  const [completed, setCompleted] = useLocalStorage<Record<string, boolean>>('PSC_PROGRESS', {});
+  const [ignored, setIgnored] = useLocalStorage<Record<string, boolean>>('PSC_IGNORED', {});
 
   const showFilters = useSignal(false);
   const { stage } = useCSSTransition(showFilters, { timeout: 300 });
