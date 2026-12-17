@@ -328,6 +328,15 @@
     "discovered": "2026-11-09T00:55:15.649045+00:00"
   },
   {
+    "company": "POLREGIO",
+    "date": "2026-11",
+    "type": "wyciek_danych",
+    "source": "bezpiecznedane.gov.pl",
+    "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
+    "verified": true,
+    "description": "W listopadzie 2026 roku doszło do nieuprawnionego dostępu do bazy danych kont użytkowników serwisu bilety.polregio.pl, w którym pasażerowie kupują bilety kolejowe POLREGIO. Dane, do których uzyskały dostęp osoby nieupoważnione, obejmują adresy e-mail oraz skróty haseł. Nie stwierdzono dostępu do danych dotyczących zakupionych biletów i realizowanych podróży. Potwierdzono pobranie danych z bazy serwisu, jednak do grudnia 2026 r. nie potwierdzono ich publikacji w internecie. Nie można wykluczyć, że dane te zostaną w przyszłości wykorzystane w próbach wyłudzenia informacji wrażliwych. Incydent objął część kont serwisu – około 5 750 użytkowników."
+  },
+  {
     "company": "Livespace",
     "date": "2026-10-29",
     "type": "wyciek_danych",
