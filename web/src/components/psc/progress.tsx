@@ -329,7 +329,7 @@ export default component$(() => {
       <div class="rounded-box bg-front shadow-md w-96 p-4">
         <h3 class="text-primary text-2xl">Podnieś poziom</h3>
         <p class="text-sm opacity-80 mb-2">Chcesz pogłębić temat? Sprawdź moje szkolenia.</p>
-        <div class="flex gap-2">
+        <div class="flex flex-wrap gap-2">
           <a
             href="https://szkolenia.kamilporembinski.pl/"
             target="_blank" rel="noopener noreferrer"
@@ -338,6 +338,10 @@ export default component$(() => {
             href="https://kamilporembinski.pl/szkolenia-i-konsultacje/"
             target="_blank" rel="noopener noreferrer"
             class="btn btn-outline btn-xs">Szkolenie dla firm</a>
+          <a
+            href="https://jestesokazja.pl/"
+            target="_blank" rel="noopener noreferrer"
+            class="btn btn-xs border-0 bg-[#0E7F0E] text-white hover:bg-[#0C710C]">Kup książkę</a>
         </div>
       </div>
     </div>
