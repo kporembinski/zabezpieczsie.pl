@@ -3,7 +3,7 @@ import { useCSSTransition } from "qwik-transition";
 
 import Icon from "~/components/core/icon";
 import type { Priority, Section, Checklist } from '../../types/PSC';
-import { marked } from "marked";
+import { parseMarkdown } from "~/utils/markdown";
 import { useLocalStorage } from "~/hooks/useLocalStorage";
 import styles from './psc.module.css';
 
@@ -46,10 +46,6 @@ export default component$((props: { section: Section }) => {
 
   const generateId = (title: string) => {
     return title.toLowerCase().replace(/ /g, '-');
-  };
-
-  const parseMarkdown = (text: string | undefined): string => {
-    return marked.parse(text || '', { async: false }) as string || '';
   };
 
   const isIgnored = (pointId: string) => {

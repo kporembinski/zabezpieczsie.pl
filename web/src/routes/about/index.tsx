@@ -3,7 +3,7 @@ import type { DocumentHead } from "@builder.io/qwik-city";
 
 import Icon from "~/components/core/icon";
 import { projects, socials, intro, contributing, license } from './about-content';
-import { marked } from "marked";
+import { parseMarkdown } from "~/utils/markdown";
 
 export default component$(() => {
 
@@ -15,10 +15,6 @@ export default component$(() => {
     contributions: number;
     name: string;
   }
-
-  const parseMarkdown = (text: string | undefined): string => {
-    return marked.parse(text || '', { async: false }) as string || '';
-  };
 
   const contributorsResource = useResource$<Contributor[]>(async () => {
     const url = 'https://api.github.com/repos/kporembinski/zabezpieczsie.pl/contributors?per_page=100';

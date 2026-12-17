@@ -1,6 +1,6 @@
 import { component$, useContext } from '@builder.io/qwik';
 import { useLocation } from '@builder.io/qwik-city';
-import { marked } from 'marked';
+import { parseMarkdown } from '~/utils/markdown';
 
 import Icon from '~/components/core/icon';
 import { ChecklistContext } from '~/store/checklist-context';
@@ -16,10 +16,6 @@ export default component$(() => {
 
   const section: Section | undefined = (checklists.value)
     .find((item: Section) => item.slug === slug);
-
-  const parseMarkdown = (text: string | undefined): string => {
-    return marked.parse(text || '', { async: false }) as string || '';
-  };
   
   return (
     <div class="md:my-8 md:px-16 sm:px-2 rounded-md">
