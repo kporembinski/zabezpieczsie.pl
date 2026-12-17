@@ -1,5 +1,15 @@
 [
   {
+    "company": "Booking.com (dostawca weryfikacji tożsamości)",
+    "date": "2026-12-16",
+    "type": "wyciek_danych",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/bookingcom-ostrzega-przed-wyciekiem-selfie-i-danych-z-paszportow",
+    "verified": true,
+    "sector": "Technology",
+    "description": "Od 16 grudnia 2026 r. Booking.com powiadamia część użytkowników o wycieku danych z systemów zewnętrznego dostawcy usług weryfikacji tożsamości. Booking.com nie podał jego nazwy, a jego własne systemy według firmy nie zostały naruszone. Mogły wyciec dane z dokumentów tożsamości (paszportów i dowodów osobistych), zdjęcia przesłane przy weryfikacji, w tym selfie, oraz wyniki weryfikacji. Nie wiadomo, ilu osób to dotyczy ani czy wśród nich są Polacy. Francuski serwis Cyberattaque.org wiąże sprawę z izraelską firmą AU10TIX, która 5 grudnia potwierdziła włamanie wykryte 25 listopada (z tego samego powodu Saxo Bank ostrzegał swoich klientów), ale nie zostało to publicznie potwierdzone. Numeru dokumentu ani twarzy nie zmienisz jak hasła, więc jeśli weryfikowałeś tożsamość w Booking.com, sprawdź powiadomienie wyłącznie w aplikacji lub na koncie Booking.com, a nie przez link z maila. Spodziewaj się wiadomości z prośbą o „ponowną weryfikację tożsamości”, ponowne przesłanie dokumentu lub dopłatę – nie klikaj i niczego nie wysyłaj. Zastrzeż dowód osobisty w mObywatelu lub w banku (System DOKUMENTY ZASTRZEŻONE), zastrzeż PESEL, obserwuj BIK pod kątem wniosków kredytowych na Twoje dane, a w razie użycia dokumentu przez oszustów zgłoś sprawę na policję."
+  },
+  {
     "company": "Axpo Polska",
     "date": "2026-12-17",
     "type": "wyciek_danych",
