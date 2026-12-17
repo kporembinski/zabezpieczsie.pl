@@ -20,7 +20,7 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "ZabezpieczSie.pl",
+  title: "ZabezpieczSie.pl – checklista bezpieczeństwa cyfrowego",
   meta: [
     {
       name: "description",

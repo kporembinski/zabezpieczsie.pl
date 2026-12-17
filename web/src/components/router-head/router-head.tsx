@@ -2,15 +2,35 @@ import { useDocumentHead, useLocation } from "@builder.io/qwik-city";
 
 import { component$ } from "@builder.io/qwik";
 
+const SITE_URL = "https://www.zabezpieczsie.pl";
+const DEFAULT_TITLE =
+  "ZabezpieczSie.pl - Kompletna lista kontrolna bezpieczeństwa osobistego, która zapewni bezpieczeństwo Twojego cyfrowego życia";
+const DEFAULT_DESCRIPTION =
+  "Kompletna lista kontrolna bezpieczeństwa osobistego, która zapewni bezpieczeństwo Twojego cyfrowego życia";
+const DEFAULT_OG_IMAGE = "/og/og-zabezpieczsie.png";
+const DEFAULT_OG_IMAGE_ALT =
+  "Zabezpiecz się. Punkt po punkcie. Darmowa checklista bezpieczeństwa cyfrowego na zabezpieczsie.pl";
+
 export const RouterHead = component$(() => {
   const head = useDocumentHead();
   const loc = useLocation();
 
+  const title = head.title || DEFAULT_TITLE;
+  const description =
+    head.meta.find((m) => m.name === "description")?.content ||
+    DEFAULT_DESCRIPTION;
+  const ogImage = new URL(
+    (head.frontmatter.ogImage as string | undefined) ?? DEFAULT_OG_IMAGE,
+    SITE_URL,
+  ).href;
+  const ogImageAlt =
+    (head.frontmatter.ogImageAlt as string | undefined) ?? DEFAULT_OG_IMAGE_ALT;
+
   return (
     <>
       {/* Basics */}
-      <title>{head.title || 'ZabezpieczSie.pl - Kompletna lista kontrolna bezpieczeństwa osobistego, która zapewni bezpieczeństwo Twojego cyfrowego życia'}</title>
-      <meta name="description" content="Kompletna lista kontrolna bezpieczeństwa osobistego, która zapewni bezpieczeństwo Twojego cyfrowego życia" />
+      <title>{title}</title>
+      <meta name="description" content={description} />
       
       {/* Site config */}
       <link rel="canonical" href={loc.url.href} />
@@ -26,19 +46,27 @@ export const RouterHead = component$(() => {
 
       {/* Open Graph / Facebook */}
       <meta property="og:type" content="website" />
+      <meta property="og:site_name" content="ZabezpieczSie.pl" />
+      <meta property="og:locale" content="pl_PL" />
       <meta property="og:url" content={loc.url.href} />
-      <meta property="og:title" content="ZabezpieczSie.pl - Kompletna lista kontrolna bezpieczeństwa osobistego, która zapewni bezpieczeństwo Twojego cyfrowego życia" />
-      <meta property="og:description" content="Kompletna lista kontrolna bezpieczeństwa osobistego, która zapewni bezpieczeństwo Twojego cyfrowego życia" />
-      <meta property="og:image" content="/banner.png" />
+      <meta property="og:title" content={title} />
+      <meta property="og:description" content={description} />
+      <meta property="og:image" content={ogImage} />
+      <meta property="og:image:type" content="image/png" />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:alt" content={ogImageAlt} />
 
       {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:url" content={loc.url.href} />
-      <meta name="twitter:title" content="ZabezpieczSie.pl - Kompletna lista kontrolna bezpieczeństwa osobistego, która zapewni bezpieczeństwo Twojego cyfrowego życia" />
-      <meta name="twitter:description" content="Kompletna lista kontrolna bezpieczeństwa osobistego, która zapewni bezpieczeństwo Twojego cyfrowego życia" />
-      <meta name="twitter:image" content="/banner.png" />
+      <meta name="twitter:title" content={title} />
+      <meta name="twitter:description" content={description} />
+      <meta name="twitter:image" content={ogImage} />
+      <meta name="twitter:image:alt" content={ogImageAlt} />
 
-      {head.meta.map((m) => (
+      {/* description is rendered above; skip it here to avoid a duplicate tag */}
+      {head.meta.filter((m) => m.name !== "description").map((m) => (
         <meta key={m.key} {...m} />
       ))}
 

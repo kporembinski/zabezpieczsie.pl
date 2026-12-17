@@ -44,6 +44,11 @@ export default component$(() => {
 
 export const head: DocumentHead = {
   title: "Cyberataki na polskie firmy | ZabezpieczSie.pl",
+  frontmatter: {
+    ogImage: "/og/og-zabezpieczsie-cyberataki.png",
+    ogImageAlt:
+      "Cyberataki na polskie firmy. Tu i teraz. Ransomware i wycieki danych dzień po dniu na zabezpieczsie.pl/cyberataki",
+  },
   meta: [
     {
       name: "description",
