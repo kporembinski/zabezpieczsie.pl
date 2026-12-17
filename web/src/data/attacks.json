@@ -1,5 +1,15 @@
 [
   {
+    "company": "Comarch (BI Point)",
+    "date": "2026-12-07",
+    "type": "wyciek_danych",
+    "source": "bipoint.comarch.pl",
+    "sourceUrl": "https://bipoint.comarch.pl",
+    "verified": true,
+    "sector": "Technology",
+    "description": "Comarch powiadamia część klientów o incydencie w chmurowej platformie analitycznej Comarch BI Point, z której korzystają firmy na Comarch ERP (m.in. Optima). 7 grudnia 2026 r. wykryto i zatrzymano nieuprawniony dostęp – intruz działał w tabelach z danymi o kontrahentach, sprzedaży i zakupach. Comarch nie potwierdził, że dane zostały pobrane, ale nie może tego wykluczyć; serwis jest wyłączony („Usługa jest tymczasowo wyłączona”). Zagrożone obszary to: kontrahenci (nazwa, NIP, e-mail, telefon, adres, opiekun), sprzedaż według kontrahenta, dokumenty sprzedaży (numer, wartość, data, produkt) oraz księgowość – księga handlowa, rejestry VAT, należności, płatności, deklaracje, środki trwałe i magazyn. To idealny materiał do oszustw „na fakturę”: przestępca zna Twoich klientów i dostawców, numery i kwoty faktur. Jeśli Twoja firma używała BI Point, uprzedź księgowość i kontrahentów, że każdą prośbę o zmianę numeru rachunku, „korektę” faktury czy pilną płatność trzeba potwierdzić telefonicznie, na znany wcześniej numer. Sprawdzaj rachunki na Białej liście VAT przed przelewem, zmień hasła do BI Point i powiązanych kont Comarch, a jeśli w danych były informacje o osobach fizycznych (np. jednoosobowych firmach), oceń z IOD obowiązek zgłoszenia do UODO."
+  },
+  {
     "company": "Ministerstwo Finansów i Gospodarki (dane.biznes.gov.pl)",
     "date": "2026-12-17",
     "type": "wyciek_danych",
