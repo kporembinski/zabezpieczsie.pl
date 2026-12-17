@@ -11,6 +11,13 @@ export default extendConfig(baseConfig, () => {
       },
       outDir: ".vercel/output/functions/_qwik-city.func",
     },
-    plugins: [vercelEdgeAdapter()],
+    plugins: [
+      vercelEdgeAdapter({
+        ssg: {
+          include: ["/*"],
+          origin: "https://www.zabezpieczsie.pl",
+        },
+      }),
+    ],
   };
 });
