@@ -1,5 +1,14 @@
 [
   {
+    "company": "Hotres",
+    "date": "2026-12-16",
+    "type": "wyciek_danych",
+    "source": "hotres.pl",
+    "sourceUrl": "https://hotres.pl",
+    "verified": true,
+    "description": "Drugi w tym roku incydent w systemie rezerwacji Hotres, z którego korzystają tysiące polskich hoteli i pensjonatów. 16 grudnia 2026 r. w godz. 5:57–12:22 automatyczny atak z setek tysięcy adresów IP masowo zgadywał numery rezerwacji i kody dostępu do stron z podglądem rezerwacji w serwisie booking.hotres.pl – części rezerwacji trafił. Atakujący mógł zobaczyć imię i nazwisko gościa, e-mail, telefon, termin pobytu, liczbę osób, rodzaj pokoju, kwotę i status płatności oraz uwagi do rezerwacji. Pełnych danych kart i haseł tam nie było. Hotres nie widzi oznak włamania do baz danych ani serwerów, zablokował atak i ustala, których obiektów to dotyczy. Jeśli nocowałeś lub masz zarezerwowany pobyt w obiekcie z rezerwacją przez Hotres, spodziewaj się wiarygodnych wiadomości (WhatsApp, SMS, e-mail) „od hotelu” z prawdziwymi szczegółami pobytu i prośbą o dopłatę, „weryfikację karty” lub płatność przez link. Nie klikaj, nie płać i nie podawaj danych karty – zadzwoń do hotelu na numer z jego oficjalnej strony. Jeśli już zapłaciłeś, od razu dzwoń do banku i zgłoś sprawę na policję; podejrzane SMS-y przesyłaj na 8080."
+  },
+  {
     "company": "Lampy.pl",
     "date": "2026-12-16",
     "type": "wyciek_danych",
