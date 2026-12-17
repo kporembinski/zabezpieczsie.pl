@@ -1,5 +1,15 @@
 [
   {
+    "company": "Paymove",
+    "date": "2026-12-11",
+    "type": "wyciek_danych",
+    "source": "paymove.io",
+    "sourceUrl": "https://paymove.io",
+    "verified": true,
+    "sector": "Financial Services",
+    "description": "11 grudnia 2026 r. operator płatności Paymove potwierdził nieautoryzowany dostęp do danych płatników w sklepach i usługach (m.in. parkingowych) obsługiwanych przez jego rozwiązania. Wyciekły: adres e-mail, kwota, nazwa sklepu lub lokalizacja parkingu, numer zamówienia, a przy parkowaniu także numer rejestracyjny pojazdu. Dane kart (numer, CVV, data ważności, PIN) nie zostały naruszone – Paymove ich nie przechowuje, więc nie trzeba zastrzegać karty. Firma zablokowała dostęp, wymieniła klucze i hasła, zgłosiła sprawę do CSIRT KNF, UODO i CBZC i powiadamia poszkodowanych e-mailem – jej wiadomości przychodzą tylko z domeny paymove.io i nie zawierają linków ani załączników. Spodziewaj się fałszywych SMS-ów i maili „od Paymove”, sklepu lub zarządcy parkingu z prawdziwymi danymi transakcji albo Twojego auta, np. o karze za parkowanie, dopłacie czy przedłużeniu postoju. Paymove nigdy nie wysyła wiadomości o karach – nie klikaj, a status płatności sprawdzaj tylko w e-mailowym potwierdzeniu lub na paymove.io, wpisując adres ręcznie. Połączenie numeru rejestracyjnego z lokalizacją parkingu może zdradzić, gdzie pracujesz lub mieszkasz – zwracaj uwagę na swoje auto. Jeśli podałeś dane karty na podejrzanej stronie, od razu dzwoń do banku; podejrzane SMS-y przesyłaj na 8080."
+  },
+  {
     "company": "Comarch (BI Point)",
     "date": "2026-12-07",
     "type": "wyciek_danych",
