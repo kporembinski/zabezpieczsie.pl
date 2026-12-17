@@ -1,5 +1,15 @@
 [
   {
+    "company": "TAURON Sprzedaż / TAURON Sprzedaż GZE",
+    "date": "2026-12-17",
+    "type": "wyciek_danych",
+    "source": "media.tauron.pl",
+    "sourceUrl": "https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze",
+    "verified": true,
+    "sector": "Energy",
+    "description": "17 grudnia 2026 r. TAURON Sprzedaż i TAURON Sprzedaż GZE poinformowały o incydencie cyberbezpieczeństwa, który może dotyczyć danych, w tym danych osobowych klientów. Według dotychczasowych ustaleń mogło dojść do nieuprawnionego pozyskania danych osobowych znacznej części bazy klientów – spółka nie podała jeszcze, jakie dokładnie dane wyciekły ani ilu osób to dotyczy. Wprowadzono dodatkowe zabezpieczenia i ograniczono dostęp do części funkcji systemów (niektóre serwisy obsługi klienta mogą być czasowo niedostępne), a incydent zgłoszono do CSIRT i UODO. Klienci, których dane faktycznie wyciekły, mają zostać o tym powiadomieni. Jeśli jesteś klientem Taurona, spodziewaj się wiarygodnych SMS-ów i maili „od Taurona” – o niedopłacie, „groźbie odcięcia prądu”, zwrocie nadpłaty czy konieczności „aktualizacji danych” w eBOK – a także telefonów od fałszywych konsultantów. Nie klikaj w linki i nie podawaj danych logowania ani karty; płać wyłącznie na numer konta z faktury i sprawdzaj informacje na oficjalnej stronie tauron.pl. Zmień hasło do eBOK (i wszędzie tam, gdzie używałeś tego samego), rozważ zastrzeżenie numeru PESEL w aplikacji mObywatel, a podejrzane SMS-y przesyłaj na 8080."
+  },
+  {
     "company": "ORLEN",
     "date": "2026-12-17",
     "type": "ransomware",
