@@ -1,5 +1,15 @@
 [
   {
+    "company": "Ministerstwo Finansów i Gospodarki (dane.biznes.gov.pl)",
+    "date": "2026-12-17",
+    "type": "wyciek_danych",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-dane-z-rzadowego-systemu-danebiznesgovpl",
+    "verified": true,
+    "sector": "Government & Defense",
+    "description": "17 grudnia 2026 r. Minister Finansów i Gospodarki, administrator danych w Hurtowni Danych rządowego serwisu dane.biznes.gov.pl, zaczął wysyłać komunikaty o naruszeniu ochrony danych osobowych: osoby nieuprawnione uzyskały część powiadomień wysyłanych przez system Hurtowni Danych. Mogły w nich być imiona i nazwiska, numery PESEL, adresy e-mail oraz tokeny dostępu do Hurtowni Danych. Nie podano, ile osób to dotyczy ani jak doszło do wycieku. Osoby, których sprawa dotyczy, mają dostać wiadomość z komunikatem – i właśnie dlatego spodziewaj się też fałszywych maili „z ministerstwa” lub „z biznes.gov.pl” z prośbą o zalogowanie się, „odnowienie tokenu” czy zapłatę. Nie klikaj w linki z takich wiadomości, wchodź na dane.biznes.gov.pl wpisując adres ręcznie. Jeśli korzystasz z Hurtowni Danych, unieważnij i wygeneruj na nowo swoje tokeny dostępu. Zastrzeż PESEL w aplikacji mObywatel, obserwuj BIK pod kątem wniosków kredytowych na Twoje dane, a podejrzane SMS-y przesyłaj na 8080."
+  },
+  {
     "company": "Booking.com (dostawca weryfikacji tożsamości)",
     "date": "2026-12-16",
     "type": "wyciek_danych",
