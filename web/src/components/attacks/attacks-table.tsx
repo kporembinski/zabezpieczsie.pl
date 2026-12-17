@@ -47,7 +47,7 @@ const groupByMonth = (attacks: Attack[]): Group[] => {
   const groups: Group[] = [];
   for (const attack of attacks) {
     const label = formatMonthLabel(attack.date);
-    const last = groups[groups.length - 1];
+    const last = groups.at(-1);
     if (last && last.label === label) {
       last.items.push(attack);
     } else {
