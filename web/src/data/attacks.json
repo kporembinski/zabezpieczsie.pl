@@ -1,5 +1,15 @@
 [
   {
+    "company": "Axpo Polska",
+    "date": "2026-12-17",
+    "type": "wyciek_danych",
+    "source": "axpo.com",
+    "sourceUrl": "https://www.axpo.com/pl/pl.html",
+    "verified": true,
+    "sector": "Energy",
+    "description": "Kolejna w grudniu 2026 r. spółka energetyczna z incydentem: Axpo Polska – od 25 lat na polskim rynku, jeden z największych niezależnych odbiorców zielonej energii i sprzedawca prądu i gazu dla biznesu – potwierdziła, że padła ofiarą cyberataku, który dotknął kilka spółek grupy Axpo w różnych krajach. Firma powiadomiła właściwe organy i wyjaśnia okoliczności; dostawy energii elektrycznej i gazu odbywają się bez zakłóceń. Nie podano, czy wyciekły dane klientów. Prewencyjnie Axpo Polska usunęła linki do płatności z wysyłanych e-maili z rozliczeniami, które dotąd były ich standardowym elementem. Jeśli Twoja firma jest klientem Axpo, każdy e-mail „od Axpo” z linkiem do zapłaty traktuj jako oszustwo. Nie klikaj, płać wyłącznie na numer rachunku z faktury lub umowy, a każdą prośbę o zmianę numeru konta czy pilną dopłatę potwierdzaj telefonicznie u swojego opiekuna, na numer, który już znasz. Uprzedź o tym dział księgowości."
+  },
+  {
     "company": "TAURON Sprzedaż / TAURON Sprzedaż GZE",
     "date": "2026-12-17",
     "type": "wyciek_danych",
