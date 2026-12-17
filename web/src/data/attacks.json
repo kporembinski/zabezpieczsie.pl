@@ -1,5 +1,15 @@
 [
   {
+    "company": "ORLEN",
+    "date": "2026-12-17",
+    "type": "ransomware",
+    "source": "dobreprogramy.pl",
+    "sourceUrl": "https://www.dobreprogramy.pl/problemy-na-stacjach-orlenu-pojawily-sie-informacje-o-cyberataku,7362597118777600a",
+    "verified": true,
+    "sector": "Energy",
+    "description": "17 grudnia 2026 r. ORLEN oficjalnie potwierdził cyberatak na swoją infrastrukturę IT. Według nieoficjalnych ustaleń Radia ZET był to atak ransomware, a punktem wejścia miały być serwery jednego z mniejszych ośrodków spółki, poza centralą. Część systemów wewnętrznych odizolowano, rafinerię w Płocku odłączono od pozostałych systemów (pracuje w trybie wyspowym), a ORLEN wstrzymał handel gazem na Towarowej Giełdzie Energii. Produkcja paliw i zakłady energetyczne działają, ale na stacjach mogą wystąpić problemy z płatnościami kartą. Rzecznik spółki wskazał na prawdopodobny wschodni kierunek ataku; oficjalnej atrybucji ani informacji o wycieku danych klientów na razie nie ma, zwołano rządowy zespół kryzysowy. Spodziewaj się fałszywych SMS-ów i maili „od ORLENU” – o zwrocie pieniędzy za nieudaną transakcję, punktach VITAY czy konieczności „weryfikacji karty” lub aplikacji ORLEN Pay. Nie klikaj w linki i nie podawaj danych karty; informacji szukaj wyłącznie na oficjalnej stronie i w aplikacji ORLENU. Jeśli płatność na stacji została obciążona podwójnie, zgłoś to w swoim banku. Podejrzane SMS-y przesyłaj na 8080."
+  },
+  {
     "company": "Hotres",
     "date": "2026-12-16",
     "type": "wyciek_danych",
