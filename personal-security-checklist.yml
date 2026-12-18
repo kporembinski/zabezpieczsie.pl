@@ -171,12 +171,12 @@
     details: >-
       Jeśli wprowadzisz informacje na stronie internetowej bez protokołu HTTPS, dane te są przesyłane bez szyfrowania i mogą być odczytane przez każdego, kto je przechwyci. Nie wprowadzaj żadnych danych na stronach internetowych bez protokołu HTTPS, ale nie daj się zwieść zielonej kłódce, która daje fałszywe poczucie bezpieczeństwa. Posiadanie certyfikatu SSL przez stronę internetową nie oznacza, że jest ona legalna lub godna zaufania, gdyż każda strona w tym fałszywa - posiada certyfikat SSL.
 
-  - point: Użyj DNS-over-HTTPS
+  - point: Użyj szyfrowanego DNS
     priority: Start
     details: >-
-      Tradycyjny DNS wysyła żądania w postaci zwykłego tekstu, który każdy może zobaczyć. Umożliwia to podsłuchiwanie i manipulowanie danymi DNS poprzez ataki typu „man-in-the-middle”. Natomiast DNS-over-HTTPS wykonuje rozpoznawanie DNS za pośrednictwem protokołu HTTPS, co oznacza, że dane między użytkownikiem a serwerem rozpoznającym DNS są szyfrowane. Popularną opcją jest CloudFlare 1.1.1.1 lub porównanie dostawców — można ją łatwo włączyć w przeglądarce. Należy pamiętać, że DoH ma swoje własne problemy, głównie uniemożliwiające filtrowanie treści internetowych.
+      Tradycyjny DNS wysyła żądania w postaci zwykłego tekstu, który każdy może zobaczyć. Umożliwia to podsłuchiwanie i manipulowanie danymi DNS poprzez ataki typu „man-in-the-middle”. DNS-over-HTTPS (DoH) i DNS-over-TLS (DoT) szyfrują ruch między Tobą a serwerem DNS – oba sprawdzają się tak samo dobrze. Popularne opcje to [Cloudflare 1.1.1.1](https://one.one.one.one), [Quad9](https://quad9.net) i [AdGuard DNS](https://adguard-dns.io) – w przeglądarce włączysz to w kilka sekund. Należy pamiętać, że DoH ma swoje własne problemy, głównie uniemożliwiające filtrowanie treści internetowych.
 
-  - point: Kontenery wielosesyjne
+  - point: Rozdzielaj swoje przeglądanie
     priority: Start
     details: >-
       Rozdzielenie jest bardzo ważne, aby oddzielić różne aspekty przeglądania stron internetowych. Na przykład korzystanie z różnych profili do pracy, ogólnego przeglądania stron, mediów społecznościowych, zakupów online itp. zmniejszy liczbę powiązań, które brokerzy danych mogą przypisać do Ciebie. Jedną z opcji jest skorzystanie z Firefox Containers, które zostało zaprojektowane właśnie w tym celu. Alternatywnie możesz używać różnych przeglądarek do różnych zadań (Brave, Firefox, Tor itp.).
@@ -199,7 +199,7 @@
   - point: Blokuj pliki cookie stron trzecich
     priority: Start
     details: >-
-      Pliki cookie stron trzecich umieszczane na Twoim urządzeniu przez witrynę internetową inną niż ta, którą odwiedzasz. Stanowi to zagrożenie dla prywatności, ponieważ podmiot trzeci może gromadzić dane z bieżącej sesji. W tym przewodniku wyjaśniono, jak wyłączyć pliki cookie stron trzecich, a tutaj możesz sprawdzić, czy to zadziałało.
+      Pliki cookie stron trzecich są umieszczane na Twoim urządzeniu przez witrynę internetową inną niż ta, którą odwiedzasz. Stanowi to zagrożenie dla prywatności, ponieważ podmiot trzeci może gromadzić dane z bieżącej sesji. Firefox, Safari i Brave blokują je domyślnie. W Chrome i Edge wyłączysz je w ustawieniach prywatności przeglądarki.
 
   - point: Blokuj trackery stron trzecich
     priority: Start
@@ -229,7 +229,7 @@
   - point: Wyłącz powiadomienia
     priority: Plus
     details: >-
-      Powiadomienia push przeglądarki są popularną metodą stosowaną przez przestępców, aby zachęcić użytkowników do kliknięcia w link, ponieważ łatwo jest sfałszować źródło. Należy mieć tego świadomość.
+      Powiadomienia push przeglądarki są popularną metodą stosowaną przez przestępców, aby zachęcić użytkowników do kliknięcia w link, ponieważ łatwo jest sfałszować źródło. Wyłącz je w ustawieniach przeglądarki albo zezwalaj na nie tylko stronom, którym ufasz.
 
   - point: Wyłącz automatyczne pobieranie
     priority: Plus
@@ -274,7 +274,7 @@
   - point: Wyłącz WebRTC
     priority: Plus
     details: >-
-      WebRTC umożliwia wysokiej jakości komunikację audio/wideo oraz wymianę plików peer-to-peer bezpośrednio z poziomu przeglądarki. Może to jednak stanowić zagrożenie dla prywatności. Aby dowiedzieć się więcej, zapoznaj się z tym przewodnikiem.
+      WebRTC umożliwia wysokiej jakości komunikację audio/wideo oraz wymianę plików peer-to-peer bezpośrednio z poziomu przeglądarki. Może jednak ujawnić Twój prawdziwy adres IP, nawet gdy korzystasz z proxy lub niektórych VPN-ów. [Sprawdź tutaj, czy to Cię dotyczy](https://browserleaks.com/webrtc).
 
   - point: Fałszywy HTML5 Canvas Sig
     priority: Plus
@@ -627,11 +627,6 @@
     details: >-
       Narzędzia takie jak Fawkes mogą być używane do bardzo subtelnej, niewielkiej zmiany struktury twarzy na zdjęciach w sposób niewidoczny dla ludzi, ale uniemożliwiający systemom rozpoznawania twarzy rozpoznanie danej twarzy.
 
-  - point: Rozważ spoofing GPS w pobliżu domu
-    priority: Pro
-    details: >-
-      Nawet jeśli sam nigdy nie korzystasz z mediów społecznościowych, zawsze znajdą się osoby, które nie są tak ostrożne i mogą ujawnić Twoją lokalizację.
-
   - point: Rozważ fałszywe informacje
     priority: Pro
     details: >-
@@ -685,7 +680,7 @@
   - point: Ochrona przed wyciekami DNS
     priority: Plus
     details: >-
-      Podczas korzystania z VPN niezwykle ważne jest, aby używać wyłącznie serwera DNS dostawcy VPN lub bezpiecznej usługi.
+      Gdy korzystasz z VPN, zapytania DNS muszą iść przez tunel VPN, a nie do Twojego dostawcy internetu. Większość dobrych aplikacji VPN robi to domyślnie, ale warto to sprawdzić [testem wycieku DNS](https://www.dnsleaktest.com).
 
   - point: Użyj bezpiecznego protokołu VPN
     priority: Plus
@@ -695,7 +690,7 @@
   - point: Bezpieczny DNS
     priority: Plus
     details: >-
-      Użyj DNS-over-HTTPS, który wykonuje rozpoznawanie DNS za pośrednictwem protokołu HTTPS, szyfrując dane między Tobą a Twoim serwerem rozpoznającym DNS.
+      Ustaw szyfrowany DNS (DNS-over-HTTPS lub DNS-over-TLS) na całym urządzeniu albo na routerze, a nie tylko w przeglądarce – wtedy chroni ruch wszystkich aplikacji. Na Androidzie to opcja „Prywatny DNS”, na iPhonie i komputerze – profil lub ustawienia sieci. Adresy popularnych serwerów znajdziesz na [tej liście dostawców](https://adguard-dns.io/kb/general/dns-providers/).
 
   - point: Unikaj darmowego routera od dostawcy usług internetowych.
     priority: Plus
@@ -722,10 +717,10 @@
     details: >-
       Identyfikatory SSID sieci WiFi są skanowane, rejestrowane, a następnie publikowane na różnych stronach internetowych, co dla niektórych stanowi poważny problem związany z prywatnością.
 
-  - point: Ukryj swój identyfikator SSID
+  - point: Nie licz na ukrywanie SSID
     priority: Plus
     details: >-
-      Identyfikator zestawu usług routera to po prostu nazwa sieci. Jeśli nie jest widoczna, może być mniej narażona na nadużycia.
+      Ukryta sieć zniknie z listy sieci w telefonie sąsiada, ale nie przed kimś, kto jej szuka. Router dalej nadaje sygnał, narzędzia do skanowania WiFi (wardriving) widzą sieć od razu, a jej nazwę poznają, gdy tylko podłączy się do niej jakiekolwiek urządzenie. Jest też koszt: Twój telefon i laptop muszą cały czas „wołać” nazwę ukrytej sieci, także w kawiarni czy na lotnisku – każdy, kto nasłuchuje, pozna nazwę Twojej domowej sieci. Lepiej nadać sieci nazwę, która nic o Tobie nie mówi, i zabezpieczyć ją silnym hasłem z WPA3 lub WPA2.
 
   - point: Wyłącz WPS
     priority: Plus
@@ -741,11 +736,6 @@
     priority: Plus
     details: >-
       Nie udzielaj gościom dostępu do swojej głównej sieci WiFi, ponieważ umożliwia im to interakcję z innymi urządzeniami w sieci.
-
-  - point: Zmień domyślny adres IP routera
-    priority: Plus
-    details: >-
-      Zmiana domyślnego adresu IP panelu administracyjnego routera utrudni działanie złośliwych skryptów atakujących lokalne adresy IP.
 
   - point: Wyłącz nieużywane procesy i usługi na routerze
     priority: Plus
@@ -1156,7 +1146,7 @@
   - point: Ogranicz ryzyko związane z Alexą/Google Home
     priority: Plus
     details: >-
-      Rozważ alternatywne rozwiązania skupiające się na prywatności, takie jak [Mycroft](https://mycroft-ai.gitbook.io/mark-ii) lub skorzystaj z Project Alias, aby zapobiec bezczynnemu nasłuchiwaniu przez asystentów aktywowanych głosem.
+      Skorzystaj z Project Alias, aby zapobiec bezczynnemu nasłuchiwaniu przez asystentów aktywowanych głosem, albo wyciszaj mikrofon, gdy z nich nie korzystasz.
 
   - point: Ściśle monitoruj swoją sieć domową
     priority: Plus
@@ -1173,12 +1163,15 @@
     details: >-
       Należy rozważyć kwestie prywatności wszystkich członków gospodarstwa domowego i dostosować ustawienia urządzeń pod kątem bezpieczeństwa i prywatności, np. wyłączając urządzenia w określonych godzinach.
 
+  - point: Unikaj zbędnych urządzeń smart
+    priority: Pro
+    details: >-
+      Każde urządzenie podłączone do internetu to kolejna furtka dla atakujących i kolejne źródło danych o Tobie. Jeśli coś nie musi być „smart” – czajnik, żarówka, odkurzacz – zwykła wersja jest bezpieczniejszym wyborem.
+
   color: red
   softwareLinks:
   - title: Kalliope
     url: https://kalliope-project.github.io/
-  - title: Mycroft
-    url: https://mycroft-ai.gitbook.io/mark-ii
 
 - title: Finanse
   slug: finanse
@@ -1211,9 +1204,9 @@
   - point: Korzystaj z kryptowalut w transakcjach internetowych
     priority: Plus
     details: >-
-      Wybierz kryptowaluty nastawione na prywatność, takie jak Monero do transakcji online, aby zachować anonimowość. Korzystaj z kryptowalut w sposób rozsądny, aby zapewnić sobie prywatność.
+      Większość kryptowalut, w tym Bitcoin, zapisuje każdą transakcję w publicznym rejestrze, a giełdy wiążą zakupy z Twoją tożsamością – to nie jest anonimowa gotówka. Kryptowaluty nastawione na prywatność, takie jak Monero, rozwiązują ten problem, ale są trudniejsze w obsłudze.
 
-  - point: Przechowuj kryptowaluty w bezpieczny sposó
+  - point: Przechowuj kryptowaluty w bezpieczny sposób
     priority: Pro
     details: >-
       Bezpiecznie przechowuj kryptowaluty, korzystając z generowania portfeli offline i portfeli sprzętowych.
@@ -1444,5 +1437,10 @@
     priority: Pro
     details: >-
       Unikaj udostępniania DNA serwisom internetowym zajmującym się dziedzictwem kulturowym i zachowaj ostrożność przy pozostawianiu śladów DNA.
+
+  - point: Zabierz w podróż przenośną blokadę drzwi
+    priority: Plus
+    details: >-
+      Do pokoju hotelowego czy wynajętego mieszkania klucze mogą mieć też inne osoby. Przenośna blokada drzwi albo alarm drzwiowy kosztują niewiele, a sprawiają, że nikt nie wejdzie niezauważony.
 
   color: lime
