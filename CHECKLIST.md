@@ -24,10 +24,11 @@ Większość zgłoszonych naruszeń bezpieczeństwa danych wynika z używania s�
 **Unikaj odblokowywania twarzą** | Pro | Większość telefonów i laptopów oferuje funkcję uwierzytelniania za pomocą rozpoznawania twarzy, wykorzystując aparat do porównania zdjęcia twarzy użytkownika z zapisanym skrótem. Może to być bardzo wygodne, ale istnieje wiele sposobów na oszukanie tego systemu i uzyskanie dostępu do urządzenia za pomocą zdjęć cyfrowych i rekonstrukcji z nagrań z kamer. W przeciwieństwie do hasła, w Internecie prawdopodobnie znajdują się zdjęcia twarzy użytkownika oraz nagrania z kamer monitoringu.
 **Uważaj na keyloggery** | Pro | Keylogger sprzętowy to fizyczne urządzenie podłączane między klawiaturą a portem USB, które przechwytuje wszystkie naciśnięcia klawiszy, a czasem przekazuje dane do zdalnego serwera. Dzięki temu haker ma dostęp do wszystkich wpisanych danych, w tym haseł. Najlepszym sposobem na zapewnienie sobie ochrony jest sprawdzenie połączenia USB po pozostawieniu komputera bez nadzoru. Keyloggery mogą być również umieszczone wewnątrz obudowy klawiatury, dlatego należy sprawdzić, czy nie ma śladów manipulacji przy obudowie, a także rozważyć zabranie do pracy własnej klawiatury. Dane wpisane na klawiaturze wirtualnej, wklejone ze schowka lub automatycznie wypełnione przez menedżera haseł nie mogą zostać przechwycone przez keylogger sprzętowy.
 **Rozważ zakup klucza U2F** | Pro | Klucz bezpieczeństwa U2F/FIDO2 to urządzenie USB (lub NFC), które podłącza się podczas logowania do serwisu internetowego w celu weryfikacji tożsamości zamiast wprowadzania jednorazowego hasła (OTP) z urządzenia uwierzytelniającego. Przykładami takich kluczy są [Yubico](https://www.x-kom.pl/p/683066-klucz-sprzetowy-yubico-yubikey-5-nfc.html?sm=zRk3mSEc). Zapewniają one szereg korzyści związanych z bezpieczeństwem. Ponieważ przeglądarka komunikuje się bezpośrednio z urządzeniem, nie można jej oszukać co do tego, który host żąda uwierzytelnienia, ponieważ sprawdzany jest certyfikat TLS. Ten post stanowi dobre wyjaśnienie bezpieczeństwa korzystania z tokenów FIDO U2F. Oczywiście ważne jest, aby przechowywać fizyczny klucz w bezpiecznym miejscu lub mieć go przy sobie. Niektóre konta internetowe pozwalają na włączenie kilku metod 2FA.
+**Korzystaj z Passkeys (kluczy dostępu)** | Pro | Passkeys (klucze dostępu) to nowoczesny standard uwierzytelniania oparty na FIDO2/WebAuthn, który pozwala logować się bez hasła. Zamiast hasła używana jest para kluczy kryptograficznych — klucz prywatny nigdy nie opuszcza Twojego urządzenia, a serwis przechowuje jedynie klucz publiczny. Dzięki temu Passkeys są odporne na phishing (nie da się ich wyłudzić na fałszywej stronie, bo są powiązane z konkretną domeną), na wycieki baz danych oraz na ataki polegające na przechwyceniu haseł. Logowanie potwierdzasz w naturalny sposób — odciskiem palca, skanem twarzy lub kodem PIN urządzenia. Passkeys mogą być synchronizowane między urządzeniami przez menedżera (np. Apple iCloud Keychain, Google Password Manager, Bitwarden czy 1Password) albo przechowywane na kluczu sprzętowym U2F/FIDO2 dla maksymalnego bezpieczeństwa. Coraz więcej serwisów (m.in. Google, Apple, Microsoft, GitHub) wspiera Passkeys — warto włączyć je wszędzie tam, gdzie są dostępne.
 **Rozważ użycie menedżera haseł offline** | Pro | Aby zwiększyć bezpieczeństwo, zaszyfrowany menedżer haseł offline zapewni Ci pełną kontrolę nad Twoimi danymi. Popularnym wyborem jest [KeePassXC](https://keepassxc.org/), który oferuje wiele wtyczek i rozgałęzień społecznościowych zapewniających dodatkową kompatybilność i funkcjonalność. Wadą jest to, że dla niektórych może być nieco mniej wygodny, a tworzenie kopii zapasowych i bezpieczne przechowywanie danych zależy od użytkownika.
 **Rozważ użycie unikalnych nazw użytkowników** | Pro | Używanie różnych haseł dla każdego konta to dobry pierwszy krok, ale jeśli do logowania używasz również unikalnej nazwy użytkownika, adresu e-mail lub numeru telefonu, znacznie utrudnisz osobom nieuprawnionym uzyskanie dostępu do Twoich kont. Najłatwiejszą metodą w przypadku wielu adresów e-mail jest użycie automatycznie generowanych aliasów do anonimowego przekazywania poczty. Dzięki temu wiadomości wysłane na adres [dowolny adres]@twojadomena.com będą trafiać do Twojej skrzynki odbiorczej, co pozwoli Ci używać innego adresu e-mail dla każdego konta. Nazwy użytkownika są łatwiejsze, ponieważ można je generować, przechowywać i automatycznie wypełniać za pomocą menedżera haseł. Wirtualne numery telefonów można generować za pośrednictwem dostawcy usług VOIP.
 
-### Recommended Software
+### Polecane oprogramowanie
 - [Menedżer haseł Bitwarden](https://bitwarden.com/)
 - [Yubico YubiKey 5 NFC](https://www.x-kom.pl/p/683066-klucz-sprzetowy-yubico-yubikey-5-nfc.html?sm=zRk3mSEc)
 - [Yubico YubiKey 5C NFC](https://www.x-kom.pl/p/683070-klucz-sprzetowy-yubico-yubikey-5c-nfc.html?sm=yawAiyd7)
@@ -37,7 +38,7 @@ Większość zgłoszonych naruszeń bezpieczeństwa danych wynika z używania s�
 
 Większość stron internetowych korzysta z jakiejś formy śledzenia, często w celu uzyskania wglądu w zachowania i preferencje użytkowników. Dane te mogą być niezwykle szczegółowe, a zatem niezwykle cenne dla korporacji, rządów i złodziei własności intelektualnej. Naruszenia bezpieczeństwa danych i wycieki są powszechne, a deanonimizacja aktywności użytkowników w sieci jest często banalnym zadaniem. Istnieją dwie podstawowe metody śledzenia: stanowa (oparta na plikach cookie) i bezstanowa (oparta na odciskach palców). Pliki cookie to małe fragmenty informacji przechowywane w przeglądarce z unikalnym identyfikatorem, który służy do identyfikacji użytkownika. Odciski palców przeglądarki to bardzo dokładny sposób identyfikacji i śledzenia użytkowników w Internecie. Gromadzone informacje są dość obszerne i często obejmują szczegóły przeglądarki, system operacyjny, rozdzielczość ekranu, obsługiwane czcionki, wtyczki, strefę czasową, preferencje językowe i czcionkowe, a nawet konfigurację sprzętu. W tej sekcji opisano kroki, które można podjąć, aby lepiej chronić się przed zagrożeniami, zminimalizować śledzenie w Internecie i poprawić prywatność.
 
-**Security** | **Priority** | **Details and Hints**
+**Porada** | **Poziom** | **Szczegóły**
 --- | --- | ---
 **Blokuj reklamy** | Start | Korzystanie z programu blokującego reklamy może pomóc w poprawie prywatności poprzez blokowanie modułów śledzących stosowanych w reklamach np. poprzez wtyczki takie jak: [uBlock Origin](https://ublockorigin.com/), [AdGuard](https://adguard.com/). Gdy na stronie internetowej wyświetlane są reklamy stron trzecich, mają one możliwość śledzenia użytkownika, gromadzenia danych osobowych o nim i jego zwyczajach, które następnie mogą być sprzedawane lub wykorzystywane do wyświetlania bardziej ukierunkowanych reklam, a niektóre reklamy są po prostu złośliwe lub fałszywe. Blokowanie reklam sprawia również, że strony ładują się szybciej, zużywają mniej danych i zapewniają mniej zagmatwane wrażenia.
 **Zweryfikuj autentyczność strony** | Start | Może to zabrzmieć banalnie, ale podczas logowania się na dowolne konta internetowe należy dokładnie sprawdzić, czy adres URL jest poprawny. Zapisanie często odwiedzanych stron w zakładkach to dobry sposób na zapewnienie łatwego dostępu do adresu URL. Podczas odwiedzania nowych stron internetowych należy zwracać uwagę na typowe oznaki, które mogą świadczyć o ich niebezpieczeństwie: ostrzeżenia przeglądarki, przekierowania, spam i wyskakujące okienka. Można również sprawdzić stronę internetową za pomocą narzędzia, takiego jak: [Virus Total](https://www.virustotal.com), [IsLegitSite](https://www.islegitsite.com), [Google Safe Browsing Status](https://transparencyreport.google.com/safe-browsing/search), jeśli nie masz pewności.
@@ -47,18 +48,18 @@ Większość stron internetowych korzysta z jakiejś formy śledzenia, często w
 **Usuń niepotrzebne dodatki przeglądarki** | Start | Rozszerzenia mogą widzieć, rejestrować lub modyfikować wszystko, co robisz w przeglądarce, a niektóre niewinnie wyglądające aplikacje przeglądarkowe mają złośliwe zamiary. Witryny internetowe mogą zobaczyć, jakie rozszerzenia masz zainstalowane, i mogą wykorzystać tę informację do ulepszenia Twojego odcisku palca, aby dokładniej Cię identyfikować/śledzić. Zarówno sklep internetowy Firefox, jak i Chrome pozwalają sprawdzić, jakich uprawnień/praw dostępu wymaga rozszerzenie przed jego zainstalowaniem. Sprawdź recenzje. Instaluj tylko te rozszerzenia, które naprawdę potrzebujesz, i usuń te, których nie używasz od dłuższego czasu.
 **Aktualizuj przeglądarkę** | Start | Luki w zabezpieczeniach przeglądarek są stale wykrywane i usuwane, dlatego ważne jest, aby aktualizować przeglądarkę, aby uniknąć ataków typu zero-day. [Tutaj możesz sprawdzić, której wersji przeglądarki używasz](https://www.whatismybrowser.com/), lub postępować zgodnie z instrukcjami zawartymi w tym przewodniku, aby zaktualizować przeglądarkę. Niektóre przeglądarki automatycznie aktualizują się do najnowszej stabilnej wersji.
 **Sprawdź, czy jest HTTPS** | Start | Jeśli wprowadzisz informacje na stronie internetowej bez protokołu HTTPS, dane te są przesyłane bez szyfrowania i mogą być odczytane przez każdego, kto je przechwyci. Nie wprowadzaj żadnych danych na stronach internetowych bez protokołu HTTPS, ale nie daj się zwieść zielonej kłódce, która daje fałszywe poczucie bezpieczeństwa. Posiadanie certyfikatu SSL przez stronę internetową nie oznacza, że jest ona legalna lub godna zaufania, gdyż każda strona w tym fałszywa - posiada certyfikat SSL.
-**Użyj DNS-over-HTTPS** | Start | Tradycyjny DNS wysyła żądania w postaci zwykłego tekstu, który każdy może zobaczyć. Umożliwia to podsłuchiwanie i manipulowanie danymi DNS poprzez ataki typu „man-in-the-middle”. Natomiast DNS-over-HTTPS wykonuje rozpoznawanie DNS za pośrednictwem protokołu HTTPS, co oznacza, że dane między użytkownikiem a serwerem rozpoznającym DNS są szyfrowane. Popularną opcją jest CloudFlare 1.1.1.1 lub porównanie dostawców — można ją łatwo włączyć w przeglądarce. Należy pamiętać, że DoH ma swoje własne problemy, głównie uniemożliwiające filtrowanie treści internetowych.
-**Kontenery wielosesyjne** | Start | Rozdzielenie jest bardzo ważne, aby oddzielić różne aspekty przeglądania stron internetowych. Na przykład korzystanie z różnych profili do pracy, ogólnego przeglądania stron, mediów społecznościowych, zakupów online itp. zmniejszy liczbę powiązań, które brokerzy danych mogą przypisać do Ciebie. Jedną z opcji jest skorzystanie z Firefox Containers, które zostało zaprojektowane właśnie w tym celu. Alternatywnie możesz używać różnych przeglądarek do różnych zadań (Brave, Firefox, Tor itp.).
+**Użyj szyfrowanego DNS** | Start | Tradycyjny DNS wysyła żądania w postaci zwykłego tekstu, który każdy może zobaczyć. Umożliwia to podsłuchiwanie i manipulowanie danymi DNS poprzez ataki typu „man-in-the-middle”. DNS-over-HTTPS (DoH) i DNS-over-TLS (DoT) szyfrują ruch między Tobą a serwerem DNS – oba sprawdzają się tak samo dobrze. Popularne opcje to [Cloudflare 1.1.1.1](https://one.one.one.one), [Quad9](https://quad9.net) i [AdGuard DNS](https://adguard-dns.io) – w przeglądarce włączysz to w kilka sekund. Należy pamiętać, że DoH ma swoje własne problemy, głównie uniemożliwiające filtrowanie treści internetowych.
+**Rozdzielaj swoje przeglądanie** | Start | Rozdzielenie jest bardzo ważne, aby oddzielić różne aspekty przeglądania stron internetowych. Na przykład korzystanie z różnych profili do pracy, ogólnego przeglądania stron, mediów społecznościowych, zakupów online itp. zmniejszy liczbę powiązań, które brokerzy danych mogą przypisać do Ciebie. Jedną z opcji jest skorzystanie z Firefox Containers, które zostało zaprojektowane właśnie w tym celu. Alternatywnie możesz używać różnych przeglądarek do różnych zadań (Brave, Firefox, Tor itp.).
 **Użyj trybu incognito** | Start | Korzystając z komputera innej osoby, upewnij się, że korzystasz z trybu prywatnego/incognito. Zapobiegnie to zapisywaniu historii przeglądarki, plików cookie i niektórych danych, ale nie jest to rozwiązanie niezawodne – nadal możesz być śledzony.
 **Zapoznaj się z odciskami palców przeglądarki** | Start | Browser Fingerprinting to niezwykle dokładna metoda śledzenia, w której strona internetowa identyfikuje użytkownika na podstawie informacji o jego urządzeniu. Możesz sprawdzić swój odcisk palca na stronie [amiunique.org](https://amiunique.org/fingerprint). Celem jest, aby być jak najmniej unikalnym.
 **Zarządzaj plikami cookie** | Start | Regularne czyszczenie plików cookie to jeden ze sposobów, które możesz zastosować, aby ograniczyć śledzenie Twojej aktywności przez strony internetowe. Pliki cookie mogą również przechowywać token sesji, który w przypadku przechwycenia umożliwiłby komuś dostęp do Twoich kont bez podawania danych uwierzytelniających. Aby ograniczyć to ryzyko, należy często usuwać pliki cookie.
-**Blokuj pliki cookie stron trzecich** | Start | Pliki cookie stron trzecich umieszczane na Twoim urządzeniu przez witrynę internetową inną niż ta, którą odwiedzasz. Stanowi to zagrożenie dla prywatności, ponieważ podmiot trzeci może gromadzić dane z bieżącej sesji. W tym przewodniku wyjaśniono, jak wyłączyć pliki cookie stron trzecich, a tutaj możesz sprawdzić, czy to zadziałało.
+**Blokuj pliki cookie stron trzecich** | Start | Pliki cookie stron trzecich są umieszczane na Twoim urządzeniu przez witrynę internetową inną niż ta, którą odwiedzasz. Stanowi to zagrożenie dla prywatności, ponieważ podmiot trzeci może gromadzić dane z bieżącej sesji. Firefox, Safari i Brave blokują je domyślnie. W Chrome i Edge wyłączysz je w ustawieniach prywatności przeglądarki.
 **Blokuj trackery stron trzecich** | Start | Blokowanie trackerów pomoże powstrzymać strony internetowe, reklamodawców, narzędzia analityczne i inne podmioty przed śledzeniem użytkownika w tle. Privacy Badger, DuckDuckGo Privacy Essentials, uBlock Origin i uMatrix (zaawansowane) to bardzo skuteczne, otwarte oprogramowanie do blokowania trackerów, dostępne dla wszystkich głównych przeglądarek.
 **Uważaj na przekierowania** | Plus | Niektóre przekierowania są nieszkodliwe, ale inne, takie jak przekierowania niezweryfikowane, są wykorzystywane w atakach phishingowych, co może sprawiać, że złośliwy link wydaje się wiarygodny. Jeśli nie masz pewności co do adresu URL przekierowania, możesz sprawdzić, dokąd prowadzi, za pomocą narzędzia takiego jak RedirectDetective.
 **Nie loguj się do przeglądarki** | Plus | Wiele przeglądarek umożliwia zalogowanie się w celu synchronizacji historii, zakładek i innych danych przeglądania między urządzeniami. Jednakże nie tylko umożliwia to dalsze gromadzenie danych, ale także zwiększa powierzchnię ataku, zapewniając złośliwym podmiotom kolejną drogę do uzyskania dostępu do danych osobowych.
 **Zablokuj usługi prognozowania** | Plus | Niektóre przeglądarki umożliwiają korzystanie z usług przewidywania, dzięki którym otrzymujesz wyniki wyszukiwania w czasie rzeczywistym lub automatyczne uzupełnianie adresów URL. Jeśli ta funkcja jest włączona, dane są wysyłane do Google (lub domyślnej wyszukiwarki) przy każdym naciśnięciu klawisza, a nie tylko po naciśnięciu klawisza Enter.
 **Unikaj tłumaczenia stron internetowych** | Plus | Podczas odwiedzania strony internetowej napisanej w obcym języku może pojawić się monit o zainstalowanie rozszerzenia Google Translate. Należy pamiętać, że Google gromadzi wszystkie dane (w tym pola wprowadzania danych) wraz ze szczegółowymi informacjami o bieżącym użytkowniku. Zamiast tego należy skorzystać z usługi tłumaczeniowej, która nie jest powiązana z przeglądarką.
-**Wyłącz powiadomienia** | Plus | Powiadomienia push przeglądarki są popularną metodą stosowaną przez przestępców, aby zachęcić użytkowników do kliknięcia w link, ponieważ łatwo jest sfałszować źródło. Należy mieć tego świadomość.
+**Wyłącz powiadomienia** | Plus | Powiadomienia push przeglądarki są popularną metodą stosowaną przez przestępców, aby zachęcić użytkowników do kliknięcia w link, ponieważ łatwo jest sfałszować źródło. Wyłącz je w ustawieniach przeglądarki albo zezwalaj na nie tylko stronom, którym ufasz.
 **Wyłącz automatyczne pobieranie** | Plus | Pobieranie plików podczas przeglądania stron internetowych to popularna metoda wprowadzania szkodliwych plików na urządzenie użytkownika. Można temu zapobiec, wyłączając automatyczne pobieranie plików i zachowując ostrożność w przypadku stron internetowych, które nieoczekiwanie wyświetlają monity o pobranie plików.
 **Zablokuj dostęp do czujników** | Plus | Strony mobilne mogą korzystać z czujników urządzenia bez pytania o zgodę. Jeśli raz udzielisz przeglądarce tych uprawnień, wszystkie strony internetowe będą mogły korzystać z tych funkcji bez pytania o zgodę i bez powiadomienia.
 **Nie zezwalaj na lokalizację** | Plus | Usługi lokalizacyjne umożliwiają witrynom internetowym uzyskanie informacji o Twojej fizycznej lokalizacji w celu poprawy jakości obsługi. Funkcję tę należy wyłączyć w ustawieniach. Należy pamiętać, że istnieją również inne metody określania przybliżonej lokalizacji użytkownika.
@@ -67,7 +68,7 @@ Większość stron internetowych korzysta z jakiejś formy śledzenia, często w
 **Wyłącz autouzupełnianie przeglądarki** | Plus | Wyłącz autouzupełnianie dla wszelkich poufnych lub osobistych danych. Ta funkcja może być szkodliwa, jeśli Twoja przeglądarka zostanie w jakikolwiek sposób naruszona. Zamiast tego rozważ użycie funkcji Notatki w menedżerze haseł.
 **Ochrona przed atakiem typu Exfil** | Plus | Atak CSS Exfiltrate to metoda, w której dane uwierzytelniające i inne poufne informacje mogą zostać przechwycone za pomocą samego CSS. Możesz zapewnić sobie ochronę, korzystając z wtyczki CSS Exfil Protection.
 **Wyłącz ActiveX** | Plus | ActiveX to rozszerzenie przeglądarki API wbudowane w przeglądarkę Microsoft IE i domyślnie włączone. Nie jest już powszechnie używane, ale ponieważ zapewnia wtyczkom szerokie uprawnienia dostępu i może być niebezpieczne, należy je wyłączyć.
-**Wyłącz WebRTC** | Plus | WebRTC umożliwia wysokiej jakości komunikację audio/wideo oraz wymianę plików peer-to-peer bezpośrednio z poziomu przeglądarki. Może to jednak stanowić zagrożenie dla prywatności. Aby dowiedzieć się więcej, zapoznaj się z tym przewodnikiem.
+**Wyłącz WebRTC** | Plus | WebRTC umożliwia wysokiej jakości komunikację audio/wideo oraz wymianę plików peer-to-peer bezpośrednio z poziomu przeglądarki. Może jednak ujawnić Twój prawdziwy adres IP, nawet gdy korzystasz z proxy lub niektórych VPN-ów. [Sprawdź tutaj, czy to Cię dotyczy](https://browserleaks.com/webrtc).
 **Fałszywy HTML5 Canvas Sig** | Plus | Canvas Fingerprinting pozwala stronom internetowym bardzo dokładnie identyfikować i śledzić użytkowników. Możesz użyć rozszerzenia Canvas-Fingerprint-Blocker, aby sfałszować swój odcisk palca, lub skorzystać z przeglądarki Tor.
 **Fałszywy User Agent** | Plus | User agent informuje stronę internetową o tym, jakiego urządzenia, przeglądarki i wersji używasz. Okresowa zmiana user agenta to niewielki krok, który możesz podjąć, aby stać się mniej unikalnym.
 **Zignoruj DNT** | Plus | Włączenie funkcji „Nie śledź” ma bardzo ograniczony wpływ, ponieważ wiele stron internetowych nie respektuje ani nie stosuje się do niej. Ponieważ jest ona rzadko używana, może również dodać coś do Twojego podpisu, czyniąc Cię bardziej wyjątkowym.
@@ -79,7 +80,7 @@ Większość stron internetowych korzysta z jakiejś formy śledzenia, często w
 **Użyj przeglądarki Tor** | Pro | Wiele nowoczesnych aplikacji internetowych jest opartych na JavaScript, więc wyłączenie go znacznie pogorszy komfort przeglądania stron. Jeśli jednak naprawdę chcesz się zaangażować, to znacznie zmniejszy to powierzchnię ataku.
 **Wyłącz JavaScript** | Pro | Many modern web apps are JavaScript-based, so disabling it will greatly decrease your browsing experience. But if you really want to go all out, then it will really reduce your attack surface.
 
-### Recommended Software
+### Polecane oprogramowanie
 - [Tor Browser](https://www.torproject.org/download/)
 - [LibreWolf](https://librewolf.net/)
 
@@ -88,7 +89,7 @@ Większość stron internetowych korzysta z jakiejś formy śledzenia, często w
 
 Prawie 50 lat od wysłania pierwszej wiadomości e-mail, nadal stanowi ona ważną część naszego codziennego życia i tak będzie w najbliższej przyszłości. Biorąc pod uwagę, jak bardzo jej ufamy, zaskakujące jest to, jak bardzo ta infrastruktura jest niebezpieczna. Oszustwa związane z pocztą elektroniczną stają się coraz częstsze i bez podjęcia podstawowych środków ostrożności możesz być narażony na ryzyko. Jeśli haker uzyska dostęp do Twoich wiadomości e-mail, może to stanowić furtkę do przejęcia innych kont (poprzez resetowanie haseł), dlatego bezpieczeństwo poczty elektronicznej ma kluczowe znaczenie dla Twojego bezpieczeństwa cyfrowego. Duże firmy oferujące „bezpłatne” usługi poczty elektronicznej nie cieszą się dobrą reputacją, jeśli chodzi o poszanowanie prywatności użytkowników: Gmail został przyłapany na udzielaniu stronom trzecim pełnego dostępu do wiadomości e-mail użytkowników, a także śledzeniu wszystkich Twoich zakupów. Yahoo również zostało przyłapane na skanowaniu wiadomości e-mail w czasie rzeczywistym dla amerykańskich agencji wywiadowczych. Reklamodawcy otrzymali dostęp do wiadomości użytkowników Yahoo i AOL w celu „identyfikacji i segmentacji potencjalnych klientów poprzez wychwytywanie kontekstowych sygnałów zakupowych i poprzednich zakupów”.
 
-**Security** | **Priority** | **Details and Hints**
+**Porada** | **Poziom** | **Szczegóły**
 --- | --- | ---
 **Posiadaj więcej niż jeden adres e-mail** | Start | Rozważ użycie innego adresu e-mail do komunikacji o znaczeniu krytycznym dla bezpieczeństwa, oddzielając ją od zwykłych wiadomości, takich jak biuletyny. Takie rozdzielenie może zmniejszyć szkody spowodowane naruszeniem bezpieczeństwa danych, a także ułatwić odzyskanie zainfekowanego konta.
 **Zachowaj prywatność adresu e-mail** | Start | Nie udostępniaj publicznie swojego głównego adresu e-mail, ponieważ adresy pocztowe są często punktem wyjścia dla większości ataków phishingowych.
@@ -112,7 +113,7 @@ Prawie 50 lat od wysłania pierwszej wiadomości e-mail, nadal stanowi ona ważn
 **Zapobieganie atakom DDoS i atakom brute force** | Pro | W przypadku samodzielnie hostowanych serwerów pocztowych (w szczególności SMTP) należy ograniczyć całkowitą liczbę jednoczesnych połączeń oraz maksymalną szybkość połączeń, aby zmniejszyć wpływ prób ataków botów.
 **Utrzymanie czarnej listy adresów IP** | Pro | W przypadku samodzielnie hostowanych serwerów pocztowych można poprawić filtry antyspamowe i wzmocnić zabezpieczenia poprzez utrzymywanie aktualnej lokalnej czarnej listy adresów IP oraz listy adresów URI blokowanych w czasie rzeczywistym w celu odfiltrowania złośliwych hiperłączy.
 
-### Recommended Software
+### Polecane oprogramowanie
 - [Dostawcy bezpiecznej poczty elektronicznej](https://www.privacytools.io/privacy-email)
 - [Ukryj mój adres email i iCloud+](https://support.apple.com/pl-pl/guide/icloud/mme38e1602db/icloud)
 
@@ -121,7 +122,7 @@ Prawie 50 lat od wysłania pierwszej wiadomości e-mail, nadal stanowi ona ważn
 
 Komunikacja cyfrowa nigdy nie była łatwiejsza – ale też nigdy nie była tak łatwa do podsłuchania. Czaty, wideorozmowy, przesyłanie plików – wszystko to może zostać przechwycone, jeśli korzystamy z nieodpowiednich narzędzi lub zaniedbujemy podstawowe zasady bezpieczeństwa. Popularne komunikatory różnią się diametralnie pod względem prywatności i ochrony danych – niektóre szyfrują wiadomości „od końca do końca” (end-to-end), inne przechowują je na serwerach, które mogą zostać zhakowane lub poddane kontroli. W tej sekcji przyglądamy się, jak działają komunikatory, co naprawdę oznacza szyfrowanie, gdzie kończy się bezpieczeństwo a zaczyna wygoda, i dlaczego to, że coś jest „zielone” albo „popularne”, nie znaczy jeszcze, że bezpieczne. Podpowiemy, jakich aplikacji unikać, jak chronić swoje rozmowy i dlaczego nie warto dzielić się tajemnicami na czacie służbowym.
 
-**Security** | **Priority** | **Details and Hints**
+**Porada** | **Poziom** | **Szczegóły**
 --- | --- | ---
 **Korzystaj wyłącznie z komunikatorów z pełnym szyfrowaniem typu end-to-end.** | Start | Szyfrowanie typu end-to-end to system komunikacji, w którym wiadomości są szyfrowane na urządzeniu użytkownika i nie są odszyfrowywane, dopóki nie dotrą do adresata. Dzięki temu żadna osoba przechwytująca ruch sieciowy nie może odczytać treści wiadomości, podobnie jak żadna osoba mająca dostęp do centralnych serwerów, na których przechowywane są dane.
 **Korzystaj wyłącznie z platform komunikacyjnych typu open source.** | Start | Jeśli kod jest otwarty, może być niezależnie sprawdzany i kontrolowany przez każdą osobę posiadającą odpowiednie kwalifikacje, aby upewnić się, że nie ma żadnych tylnych drzwi, luk w zabezpieczeniach ani innych problemów związanych z bezpieczeństwem.
@@ -143,7 +144,7 @@ Komunikacja cyfrowa nigdy nie była łatwiejsza – ale też nigdy nie była tak
 **Upewnij się, że funkcja Forward Secrecy jest obsługiwana.** | Pro | Wybierz platformę, która wdraża forward secrecy. W tym przypadku Twoja aplikacja generuje nowy klucz szyfrujący dla każdej wiadomości.
 **Rozważ platformę zdecentralizowaną** | Pro | Jeśli wszystkie dane przepływają przez centralnego dostawcę, musisz mu powierzyć swoje dane i metadane. Nie możesz sprawdzić, czy system działa autentycznie, bez tylnych drzwi.
 
-### Recommended Software
+### Polecane oprogramowanie
 - [Prywatne komunikatory](https://www.privacytools.io/privacy-messaging)
 
 
@@ -152,7 +153,7 @@ Komunikacja cyfrowa nigdy nie była łatwiejsza – ale też nigdy nie była tak
 Społeczności internetowe istnieją od momentu powstania internetu i dają ludziom na całym świecie możliwość nawiązywania kontaktów, komunikowania się i dzielenia się informacjami. Chociaż sieci te są świetnym sposobem na promowanie interakcji społecznych i zbliżanie ludzi, mają one również swoją ciemną stronę – istnieją poważne obawy dotyczące prywatności w serwisach społecznościowych, a serwisy te są własnością prywatnych korporacji, które zarabiają na gromadzeniu danych o osobach fizycznych i sprzedawaniu ich, często reklamodawcom zewnętrznym. Zabezpiecz swoje konto, zablokuj ustawienia prywatności, ale pamiętaj, że nawet po wykonaniu tych czynności wszystkie dane, które zostały celowo lub niecelowo przesłane, są w rzeczywistości publiczne. Jeśli to możliwe, unikaj korzystania z konwencjonalnych sieci społecznościowych.
 
 
-**Security** | **Priority** | **Details and Hints**
+**Porada** | **Poziom** | **Szczegóły**
 --- | --- | ---
 **Zabezpiecz swoje konto** | Start | Profile w mediach społecznościowych są zbyt często kradzione lub przejmowane. Aby chronić swoje konto: używaj unikalnego i silnego hasła oraz włącz uwierzytelnianie dwuskładnikowe.
 **Sprawdź ustawienia prywatności** | Start | Większość serwisów społecznościowych umożliwia kontrolowanie ustawień prywatności. Upewnij się, że nie masz zastrzeżeń co do tego, jakie dane obecnie udostępniasz i komu.
@@ -166,11 +167,10 @@ Społeczności internetowe istnieją od momentu powstania internetu i dają ludz
 **Unikaj publikowania danych geograficznych, gdy nadal jesteś na miejscu** | Start | Jeśli planujesz udostępnić treści, które ujawniają lokalizację, poczekaj, aż opuścisz dane miejsce. Jest to szczególnie ważne podczas podróży, w restauracji, na terenie kampusu, w hotelu/ośrodku wypoczynkowym, budynku publicznym lub na lotnisku.
 **Usuń metadane przed przesłaniem multimediów** | Plus | Większość smartfonów i niektóre aparaty automatycznie dołączają do każdego zdjęcia obszerny zestaw dodatkowych danych (zwanych danymi EXIF). Przed przesłaniem zdjęć należy usunąć te dane.
 **Wdrożenie ukrywania obrazów** | Pro | Narzędzia takie jak Fawkes mogą być używane do bardzo subtelnej, niewielkiej zmiany struktury twarzy na zdjęciach w sposób niewidoczny dla ludzi, ale uniemożliwiający systemom rozpoznawania twarzy rozpoznanie danej twarzy.
-**Rozważ spoofing GPS w pobliżu domu** | Pro | Nawet jeśli sam nigdy nie korzystasz z mediów społecznościowych, zawsze znajdą się osoby, które nie są tak ostrożne i mogą ujawnić Twoją lokalizację.
 **Rozważ fałszywe informacje** | Pro | Jeśli chcesz tylko czytać i nie zamierzasz zbyt często publikować postów, rozważ użycie pseudonimu i fałszywych danych kontaktowych.
 **Brak kont w mediach społecznościowych** | Pro | Media społecznościowe są z natury nieprywatne, więc aby zapewnić sobie maksymalne bezpieczeństwo i prywatność w Internecie, unikaj korzystania z popularnych serwisów społecznościowych.
 
-### Recommended Software
+### Polecane oprogramowanie
 - [Mastodon](https://mastodon.social/)
 - [Aether](https://getaether.net/)
 
@@ -179,26 +179,25 @@ Społeczności internetowe istnieją od momentu powstania internetu i dają ludz
 
 W tej sekcji opisano, jak bezpiecznie podłączyć urządzenia do Internetu, w tym jak skonfigurować router i ustawić VPN.
 
-**Security** | **Priority** | **Details and Hints**
+**Porada** | **Poziom** | **Szczegóły**
 --- | --- | ---
 **Użyj VPN** | Start | Korzystaj z renomowanej, płatnej sieci VPN. Pomaga to chronić odwiedzane strony przed rejestrowaniem Twojego prawdziwego adresu IP, ogranicza ilość danych, które może gromadzić Twój dostawca usług internetowych.
 **Zmień hasło routera** | Start | Po zakupie nowego routera należy zmienić hasło. Domyślne hasła routerów są publicznie dostępne, co oznacza, że każda osoba znajdująca się w pobliżu może się z nimi połączyć.
 **Użyj protokołu WPA2 i silnego hasła** | Start | Istnieją różne protokoły uwierzytelniania służące do łączenia się z siecią WiFi. Obecnie najbezpieczniejsze opcje to WPA2 i WPA3 (w nowszych routerach).
 **Aktualizuj oprogramowanie routera** | Start | Producenci wydają aktualizacje oprogramowania sprzętowego, które naprawiają luki w zabezpieczeniach, wdrażają nowe standardy, a czasami dodają funkcje lub poprawiają wydajność routera.
 **Wdrożenie sieci VPN obejmującej całą sieć** | Plus | Jeśli skonfigurujesz VPN na routerze, zaporze sieciowej lub serwerze domowym, ruch ze wszystkich urządzeń będzie szyfrowany i kierowany przez nie, bez konieczności instalowania indywidualnych aplikacji VPN.
-**Ochrona przed wyciekami DNS** | Plus | Podczas korzystania z VPN niezwykle ważne jest, aby używać wyłącznie serwera DNS dostawcy VPN lub bezpiecznej usługi.
+**Ochrona przed wyciekami DNS** | Plus | Gdy korzystasz z VPN, zapytania DNS muszą iść przez tunel VPN, a nie do Twojego dostawcy internetu. Większość dobrych aplikacji VPN robi to domyślnie, ale warto to sprawdzić [testem wycieku DNS](https://www.dnsleaktest.com).
 **Użyj bezpiecznego protokołu VPN** | Plus | OpenVPN i WireGuard to otwarte, lekkie i bezpieczne protokoły tunelowania. Należy unikać stosowania PPTP lub SSTP.
-**Bezpieczny DNS** | Plus | Użyj DNS-over-HTTPS, który wykonuje rozpoznawanie DNS za pośrednictwem protokołu HTTPS, szyfrując dane między Tobą a Twoim serwerem rozpoznającym DNS.
+**Bezpieczny DNS** | Plus | Ustaw szyfrowany DNS (DNS-over-HTTPS lub DNS-over-TLS) na całym urządzeniu albo na routerze, a nie tylko w przeglądarce – wtedy chroni ruch wszystkich aplikacji. Na Androidzie to opcja „Prywatny DNS”, na iPhonie i komputerze – profil lub ustawienia sieci. Adresy popularnych serwerów znajdziesz na [tej liście dostawców](https://adguard-dns.io/kb/general/dns-providers/).
 **Unikaj darmowego routera od dostawcy usług internetowych.** | Plus | Zazwyczaj są one produkowane tanio w Chinach, z niebezpiecznym oprogramowaniem, które nie otrzymuje regularnych aktualizacji zabezpieczeń.
 **Dodaj adresy MAC do białej listy** | Plus | W ustawieniach routera można dodać adresy MAC do białej listy, uniemożliwiając nieznanym urządzeniom natychmiastowe połączenie się z siecią, nawet jeśli znają one dane uwierzytelniające.
 **Zmień lokalny adres IP routera** | Plus | Złośliwy skrypt w przeglądarce internetowej może wykorzystać lukę w zabezpieczeniach typu cross-site scripting, uzyskując dostęp do znanych podatnych routerów pod ich lokalnym adresem IP i manipulując nimi.
 **Nie ujawniaj danych osobowych w SSID** | Plus | Należy zaktualizować nazwę sieci, wybierając identyfikator SSID, który nie pozwala na identyfikację użytkownika, nie zawiera numeru mieszkania/adresu i nie określa marki/modelu urządzenia.
 **Publiczne listy z sieciami SSID** | Plus | Identyfikatory SSID sieci WiFi są skanowane, rejestrowane, a następnie publikowane na różnych stronach internetowych, co dla niektórych stanowi poważny problem związany z prywatnością.
-**Ukryj swój identyfikator SSID** | Plus | Identyfikator zestawu usług routera to po prostu nazwa sieci. Jeśli nie jest widoczna, może być mniej narażona na nadużycia.
+**Ukryj swój identyfikator SSID** | Pro | Ukryta sieć nie pojawi się na liście sieci WiFi w telefonie sąsiada czy przechodnia – to chroni przed wścibskimi spojrzeniami, ale nie jest zabezpieczeniem. Narzędzia do skanowania WiFi (wardriving) widzą ukrytą sieć od razu, a jej nazwę poznają, gdy tylko podłączy się do niej jakiekolwiek urządzenie. Ma to też koszt: Twój telefon i laptop muszą cały czas „wołać” nazwę ukrytej sieci, także w kawiarni czy na lotnisku, więc każdy, kto nasłuchuje, może ją poznać. Prawdziwą ochronę dają silne hasło i szyfrowanie WPA3 lub WPA2.
 **Wyłącz WPS** | Plus | Wi-Fi Protected Setup zapewnia łatwiejszy sposób łączenia się bez konieczności wprowadzania długiego hasła WiFi, ale WPS wprowadza szereg poważnych problemów związanych z bezpieczeństwem.
 **Wyłącz UPnP** | Plus | Universal Plug and Play pozwala aplikacjom na automatyczne przekierowanie portu w routerze, ale ma długą historię poważnych problemów związanych z bezpieczeństwem.
 **Korzystaj z sieci dla gości** | Plus | Nie udzielaj gościom dostępu do swojej głównej sieci WiFi, ponieważ umożliwia im to interakcję z innymi urządzeniami w sieci.
-**Zmień domyślny adres IP routera** | Plus | Zmiana domyślnego adresu IP panelu administracyjnego routera utrudni działanie złośliwych skryptów atakujących lokalne adresy IP.
 **Wyłącz nieużywane procesy i usługi na routerze** | Plus | Usługi takie jak Telnet i SSH, które zapewniają dostęp do urządzeń za pomocą wiersza poleceń, nigdy nie powinny być udostępniane w Internecie i powinny być również wyłączone w sieci lokalnej, chyba że są rzeczywiście potrzebne.
 **Nie pozostawiaj otwartych portów** | Plus | Zamknij wszystkie otwarte porty w routerze, które nie są potrzebne. Otwarte porty stanowią łatwe wejście dla hakerów.
 **Wyłącz nieużywane protokoły zdalnego dostępu** | Plus | Gdy protokoły takie jak PING, Telnet, SSH, UPnP, HNAP itp. są włączone, umożliwiają one skanowanie routera z dowolnego miejsca na świecie.
@@ -207,7 +206,7 @@ W tej sekcji opisano, jak bezpiecznie podłączyć urządzenia do Internetu, w t
 **Przekieruj cały ruch przez Tor** | Pro | Sieci VPN mają swoje słabe strony. Aby zwiększyć bezpieczeństwo, przekieruj cały ruch internetowy przez sieć Tor.
 **Wyłącz WiFi na wszystkich urządzeniach** | Pro | Podłączenie się nawet do bezpiecznej sieci WiFi zwiększa powierzchnię ataku. Wyłącz domową sieć WiFi i podłącz każde urządzenie za pomocą kabla Ethernet.
 
-### Recommended Software
+### Polecane oprogramowanie
 - [Mullvad VPN](https://mullvad.net/)
 
 
@@ -215,7 +214,7 @@ W tej sekcji opisano, jak bezpiecznie podłączyć urządzenia do Internetu, w t
 
 Smartfony zrewolucjonizowały wiele aspektów życia i sprawiły, że świat jest na wyciągnięcie ręki. Dla wielu z nas smartfony są głównym środkiem komunikacji, rozrywki i dostępu do wiedzy. Jednak mimo że zapewniają one zupełnie nowy poziom wygody, za ekranem kryją się pewne nieprzyjemne rzeczy. Geolokalizacja służy do śledzenia każdego naszego ruchu, a my mamy niewielką kontrolę nad tym, kto posiada te dane – telefon jest w stanie śledzić naszą lokalizację nawet bez GPS. Przez lata pojawiło się wiele doniesień opisujących sposoby, w jakie mikrofon telefonu może podsłuchiwać, a kamera może nas obserwować – wszystko to bez naszej wiedzy i zgody. Do tego dochodzą złośliwe aplikacje, brak poprawek bezpieczeństwa i potencjalne/prawdopodobne backdoory. Korzystanie ze smartfona generuje wiele danych o użytkowniku – od informacji, które celowo udostępnia, po dane generowane w tle na podstawie jego działań. Przerażające może być to, co Google, Microsoft, Apple i Facebook wiedzą o nas – czasami wiedzą więcej niż nasza najbliższa rodzina. Trudno jest zrozumieć, co ujawnią nasze dane, zwłaszcza w połączeniu z innymi danymi. Dane te są wykorzystywane nie tylko do celów reklamowych – częściej służą do oceny ludzi pod kątem finansów, ubezpieczeń i zatrudnienia. Reklamy ukierunkowane mogą być nawet wykorzystywane do szczegółowej inwigilacji (zobacz ADINT). Coraz więcej osób martwi się tym, w jaki sposób rządy gromadzą i wykorzystują dane z naszych smartfonów, i słusznie, ponieważ agencje federalne często żądają naszych danych od Google, Facebooka, Apple, Microsoftu, Amazona i innych firm technologicznych. Czasami wnioski są składane zbiorczo, zwracając szczegółowe informacje o wszystkich osobach znajdujących się w określonym obszarze geograficznym, często o niewinnych ludziach. Nie obejmuje to całego ruchu internetowego, do którego agencje wywiadowcze na całym świecie mają nieograniczony dostęp.
 
-**Security** | **Priority** | **Details and Hints**
+**Porada** | **Poziom** | **Szczegóły**
 --- | --- | ---
 **Szyfruj swoje urządzenie** | Start | Aby zabezpieczyć swoje dane przed fizycznym dostępem, użyj szyfrowania plików. Dzięki temu w przypadku zagubienia lub kradzieży urządzenia nikt nie będzie miał dostępu do Twoich danych.
 **Wyłącz funkcje łączności, które nie są używane** | Start | Kiedy nie korzystasz z WiFi, Bluetooth, NFC itp., wyłącz te funkcje. Istnieje kilka powszechnych zagrożeń wykorzystujących te funkcje.
@@ -240,7 +239,7 @@ Smartfony zrewolucjonizowały wiele aspektów życia i sprawiły, że świat jes
 **Korzystaj z sieci Tor** | Pro | [Orbot](https://support.torproject.org/glossary/orbot/) zapewnia systemowe połączenie Tor, które pomoże chronić Cię przed inwigilacją i zagrożeniami związanymi z publicznymi sieciami WiFi.
 **Rozważ uruchomienie niestandardowego ROM-u (Android)** | Pro | Jeśli obawiasz się, że producent Twojego urządzenia gromadzi zbyt wiele danych osobowych, rozważ użycie niestandardowego ROM-u zorientowanego na prywatność.
 
-### Recommended Software
+### Polecane oprogramowanie
 - [Platforma audytu prywatności dla aplikacji Android](https://reports.exodus-privacy.eu.org/pl/)
 
 
@@ -248,7 +247,7 @@ Smartfony zrewolucjonizowały wiele aspektów życia i sprawiły, że świat jes
 
 Chociaż systemy Windows i OS X są łatwe w użyciu i wygodne, oba są dalekie od bezpieczeństwa. Twój system operacyjny zapewnia interfejs między sprzętem a aplikacjami, więc jeśli zostanie naruszony, może to mieć szkodliwe skutki.
 
-**Security** | **Priority** | **Details and Hints**
+**Porada** | **Poziom** | **Szczegóły**
 --- | --- | ---
 **Aktualizuj system** | Start | Aktualizacje systemu zawierają poprawki/łatki dotyczące kwestii bezpieczeństwa, poprawiają wydajność, a czasami dodają nowe funkcje. Zainstaluj nowe aktualizacje, gdy pojawi się monit.
 **Szyfruj urządzenie** | Start | Użyj BitLocker dla Windows, FileVault dla MacOS lub LUKS dla Linux, aby włączyć pełne szyfrowanie dysku. To zapobiega nieautoryzowanemu dostępowi w przypadku zgubienia lub kradzieży komputera.
@@ -286,7 +285,7 @@ Chociaż systemy Windows i OS X są łatwe w użyciu i wygodne, oba są dalekie 
 **Wprowadź obowiązkową kontrolę dostępu** | Pro | Ogranicz dostęp uprzywilejowany, aby ograniczyć szkody, które mogą zostać wyrządzone w przypadku naruszenia bezpieczeństwa systemu.
 **Używaj tokenów Canary** | Pro | Wprowadź tokeny Canary, aby szybciej wykrywać nieautoryzowany dostęp do plików lub wiadomości e-mail oraz gromadzić informacje o intruzie.
 
-### Recommended Software
+### Polecane oprogramowanie
 - [Qubes OS](https://www.qubes-os.org/)
 - [VirusTotal](https://www.virustotal.com/)
 
@@ -295,7 +294,7 @@ Chociaż systemy Windows i OS X są łatwe w użyciu i wygodne, oba są dalekie 
 
 Asystenci domowi (tacy jak Google Home, Alexa i Siri) oraz inne urządzenia podłączone do Internetu gromadzą duże ilości danych osobowych (w tym próbki głosu, dane dotyczące lokalizacji, szczegóły dotyczące domu oraz dzienniki wszystkich interakcji). Ponieważ użytkownik ma ograniczoną kontrolę nad tym, jakie dane są gromadzone, w jaki sposób są przechowywane i do czego będą wykorzystywane, trudno jest polecić jakiekolwiek produkty z zakresu inteligentnego domu konsumentom, którzy dbają o prywatność i bezpieczeństwo. Bezpieczeństwo a prywatność: Na rynku dostępnych jest wiele inteligentnych urządzeń, które mają zwiększać bezpieczeństwo domu, a jednocześnie są łatwe i wygodne w użyciu (np. inteligentne alarmy antywłamaniowe, internetowe kamery bezpieczeństwa, inteligentne zamki i dzwonki do drzwi z dostępem zdalnym). Urządzenia te mogą wydawać się ułatwiać zapewnienie bezpieczeństwa, ale wiążą się one z pewnym kompromisem w zakresie prywatności: gromadzą one duże ilości danych osobowych, a użytkownik nie ma kontroli nad tym, w jaki sposób są one przechowywane lub wykorzystywane. Bezpieczeństwo tych urządzeń jest również wątpliwe, ponieważ wiele z nich może zostać (i jest) zhakowanych, co pozwala intruzowi ominąć wykrywanie przy minimalnym wysiłku. Najbardziej przyjazną dla prywatności opcją byłoby niekorzystanie w domu z „inteligentnych” urządzeń podłączonych do Internetu i niepoleganie na urządzeniach zabezpieczających wymagających połączenia z Internetem. Jeśli jednak zdecydujesz się na takie rozwiązanie, przed zakupem danego produktu ważne jest, aby w pełni zrozumieć związane z nim ryzyko. Następnie dostosuj ustawienia, aby zwiększyć prywatność i bezpieczeństwo. Poniższa lista kontrolna pomoże zmniejszyć ryzyko związane z urządzeniami domowymi podłączonymi do Internetu.
 
-**Security** | **Priority** | **Details and Hints**
+**Porada** | **Poziom** | **Szczegóły**
 --- | --- | ---
 **Zmień nazwy urządzeń, aby nie określały marki/modelu** | Start | Zmień domyślne nazwy urządzeń na bardziej ogólne, aby zapobiec atakom ukierunkowanym poprzez ukrycie informacji o marce lub modelu.
 **Wyłącz mikrofon i kamerę, gdy nie są używane** | Start | Użyj przełączników sprzętowych, aby wyłączyć mikrofony i kamery w urządzeniach inteligentnych, aby chronić się przed przypadkowymi nagraniami lub celowym dostępem.
@@ -306,34 +305,34 @@ Asystenci domowi (tacy jak Google Home, Alexa i Siri) oraz inne urządzenia pod�
 **Chroń swoją sieć** | Start | Zabezpiecz domową sieć WiFi i sieć, aby zapobiec nieautoryzowanemu dostępowi do urządzeń inteligentnych.
 **Uważaj na urządzenia do noszenia** | Plus | Rozważ rozległe możliwości gromadzenia danych przez urządzenia do noszenia na ciele oraz ich wpływ na prywatność.
 **Nie łącz krytycznej infrastruktury domu z Internetem** | Plus | Oceń ryzyko związane z termostatami, alarmami i czujnikami podłączonymi do Internetu ze względu na potencjalny zdalny dostęp hakerów.
-**Ogranicz ryzyko związane z Alexą/Google Home** | Plus | Rozważ alternatywne rozwiązania skupiające się na prywatności, takie jak [Mycroft](https://mycroft-ai.gitbook.io/mark-ii) lub skorzystaj z Project Alias, aby zapobiec bezczynnemu nasłuchiwaniu przez asystentów aktywowanych głosem.
+**Ogranicz ryzyko związane z Alexą/Google Home** | Plus | Skorzystaj z Project Alias, aby zapobiec bezczynnemu nasłuchiwaniu przez asystentów aktywowanych głosem, albo wyciszaj mikrofon, gdy z nich nie korzystasz.
 **Ściśle monitoruj swoją sieć domową** | Plus | Użyj narzędzi takich jak FingBox lub funkcji routera, aby monitorować nietypową aktywność sieciową.
 **W miarę możliwości odmawiaj dostępu do Internetu** | Pro | Używaj zapór sieciowych, aby blokować dostęp do Internetu urządzeniom, które go nie potrzebują, ograniczając działanie do korzystania z sieci lokalnej.
 **Oceniaj ryzyko** | Pro | Należy rozważyć kwestie prywatności wszystkich członków gospodarstwa domowego i dostosować ustawienia urządzeń pod kątem bezpieczeństwa i prywatności, np. wyłączając urządzenia w określonych godzinach.
+**Unikaj zbędnych urządzeń smart** | Pro | Każde urządzenie podłączone do internetu to kolejna furtka dla atakujących i kolejne źródło danych o Tobie. Jeśli coś nie musi być „smart” – czajnik, żarówka, odkurzacz – zwykła wersja jest bezpieczniejszym wyborem.
 
-### Recommended Software
+### Polecane oprogramowanie
 - [Kalliope](https://kalliope-project.github.io/)
-- [Mycroft](https://mycroft-ai.gitbook.io/mark-ii)
 
 
 ## Finanse
 
 Oszustwa związane z kartami kredytowymi są najczęstszą formą kradzieży tożsamości (w samym tylko 2017 r. w Stanach Zjednoczonych zgłoszono 133 015 takich przypadków), a łączna strata wyniosła 905 mln dolarów, co stanowiło wzrost o 26% w porównaniu z rokiem poprzednim. Średnia kwota straty na osobę wyniosła w 2017 r. 429 dolarów. Bardziej niż kiedykolwiek ważne jest podjęcie podstawowych kroków, aby uchronić się przed staniem się ofiarą Uwaga dotycząca kart kredytowych: Karty kredytowe są wyposażone w technologie umożliwiające wykrywanie i powstrzymywanie niektórych nieuczciwych transakcji. Główni operatorzy płatności wdrażają te technologie, analizując ogromne ilości danych od posiadaczy kart, aby uzyskać jak najwięcej informacji na temat nawyków zakupowych każdej osoby. Dane te są wykorzystywane do identyfikacji oszustw, ale są również sprzedawane innym brokerom danych. Karty kredytowe są zatem dobre dla bezpieczeństwa, ale fatalne dla prywatności danych.
 
-**Security** | **Priority** | **Details and Hints**
+**Porada** | **Poziom** | **Szczegóły**
 --- | --- | ---
 **Zarejestruj się, aby otrzymywać powiadomienia o kredytach** | Start | Włącz alerty o oszustwach i monitorowanie kredytów za pośrednictwem BIK, aby otrzymywać powiadomienia o podejrzanych działaniach.
-**Zastrzeż numer PESEL** | Start | Zastrzeż numer PESEL za pomocą aplikacji mObywatel, aby uniemożliwić udzielenie kredytu na Twoje dane.
+**Zastrzeż numer PESEL** | Start | Zastrzeż numer PESEL za pomocą aplikacji mObywatel, aby uniemożliwić udzielenie kredytu na Twoje dane, wyrobienie duplikatu karty SIM, albo założenie konta w banku.
 **Korzystaj z wirtualnych kart** | Plus | Wykorzystaj wirtualne numery kart do transakcji internetowych, aby chronić swoje prawdziwe dane bankowe.
 **Korzystaj z gotówki w lokalnych transakcjach** | Plus | Płać za pomoca gotówki.
-**Korzystaj z kryptowalut w transakcjach internetowych** | Plus | Wybierz kryptowaluty nastawione na prywatność, takie jak Monero do transakcji online, aby zachować anonimowość. Korzystaj z kryptowalut w sposób rozsądny, aby zapewnić sobie prywatność.
-**Przechowuj kryptowaluty w bezpieczny sposó** | Pro | Bezpiecznie przechowuj kryptowaluty, korzystając z generowania portfeli offline i portfeli sprzętowych.
+**Korzystaj z kryptowalut w transakcjach internetowych** | Plus | Większość kryptowalut, w tym Bitcoin, zapisuje każdą transakcję w publicznym rejestrze, a giełdy wiążą zakupy z Twoją tożsamością – to nie jest anonimowa gotówka. Kryptowaluty nastawione na prywatność, takie jak Monero, rozwiązują ten problem, ale są trudniejsze w obsłudze.
+**Przechowuj kryptowaluty w bezpieczny sposób** | Pro | Bezpiecznie przechowuj kryptowaluty, korzystając z generowania portfeli offline i portfeli sprzętowych.
 **Kupuj kryptowaluty anonimowo** | Pro | Kupuj kryptowaluty bez podawania swoich danych osobowych np. poprzez bankomaty Bitcoin.
 **Mieszaj monety** | Pro | Przed zamianą bitcoinów na walutę użyj miksera bitcoinów lub CoinJoin, aby ukryć ślady transakcji.
 **Korzystaj z pseudonimów podczas zakupów online** | Pro | W przypadku zakupów online warto rozważyć użycie pseudonimów, adresów e-mail do przekazywania wiadomości, numerów VOIP oraz bezpiecznych metod dostawy, aby chronić swoją tożsamość.
 **Korzystaj z alternatywnego adresu dostawy** | Pro | Wybierz dostawę na adresy nieosobowe, takie jak skrytki pocztowe, adresy do przekazywania przesyłek lub lokalne punkty odbioru, aby uniknąć powiązania zakupów bezpośrednio z Tobą.
 
-### Recommended Software
+### Polecane oprogramowanie
 - [Wirtualne karty Revolut](https://revolut.com/referral/?referral-code=kporembinski!JUL1-25-AR-H1&geo-redirect)
 
 
@@ -341,7 +340,7 @@ Oszustwa związane z kartami kredytowymi są najczęstszą formą kradzieży to�
 
 Wiele naruszeń bezpieczeństwa danych, włamań i ataków wynika z błędów ludzkich. Poniższa lista zawiera kroki, które należy podjąć, aby zmniejszyć ryzyko wystąpienia takich sytuacji. Wiele z nich wynika ze zdrowego rozsądku, ale warto je zapamiętać.
 
-**Security** | **Priority** | **Details and Hints**
+**Porada** | **Poziom** | **Szczegóły**
 --- | --- | ---
 **Weryfikuj odbiorców** | Start | E-maile można łatwo sfałszować. Sprawdź autentyczność nadawcy, zwłaszcza w przypadku działań wymagających szczególnej ostrożności, i zamiast klikać linki w wiadomościach e-mail, lepiej wpisuj adresy URL ręcznie.
 **Nie ufaj powiadomieniom wyskakującym** | Start | Fałszywe wyskakujące okienka mogą być wykorzystywane przez złośliwe podmioty. Zawsze sprawdzaj adres URL przed wprowadzeniem jakichkolwiek informacji w wyskakującym okienku.
@@ -370,7 +369,7 @@ Wiele naruszeń bezpieczeństwa danych, włamań i ataków wynika z błędów lu
 
 Rejestry publiczne często zawierają wrażliwe dane osobowe (imię i nazwisko, data urodzenia, numer telefonu, adres e-mail, adres zamieszkania, pochodzenie etniczne itp.) i są gromadzone z różnych źródeł (spisy ludności, akty urodzenia/zgonu/małżeństwa, rejestry wyborców, informacje marketingowe, bazy danych klientów, rejestry pojazdów silnikowych, licencje zawodowe/biznesowe oraz wszystkie akta sądowe zawierające szczegółowe informacje). Dostęp do tych wrażliwych danych osobowych jest łatwy i legalny, co budzi poważne obawy dotyczące prywatności (kradzież tożsamości, zagrożenie bezpieczeństwa osobistego/prześladowcy, zniszczenie reputacji, społeczeństwo dossier). CCTV jest jednym z głównych sposobów, w jaki korporacje, osoby prywatne i rząd śledzą Twoje ruchy. W Londynie przeciętna osoba jest rejestrowana przez kamery około 500 razy dziennie. Sieć ta stale się rozrasta, a w wielu miastach na całym świecie wdrażane jest rozpoznawanie twarzy, co oznacza, że państwo może w czasie rzeczywistym poznać tożsamość mieszkańców widocznych na nagraniach. Silne uwierzytelnianie, szyfrowane urządzenia, aktualizowane oprogramowanie i anonimowe przeglądanie stron internetowych mogą być mało przydatne, jeśli ktoś jest w stanie fizycznie naruszyć bezpieczeństwo użytkownika, jego urządzeń i danych. W tej sekcji przedstawiono kilka podstawowych metod zapewnienia bezpieczeństwa fizycznego.
 
-**Security** | **Priority** | **Details and Hints**
+**Porada** | **Poziom** | **Szczegóły**
 --- | --- | ---
 **Niszcz poufne dokumenty** | Start | Przed utylizacją należy zniszczyć lub ocenzurować poufne dokumenty, aby zapobiec kradzieży tożsamości i zachować poufność.
 **Rezygnacja z rejestrów publicznych** | Start | Skontaktuj się z serwisami internetowymi wyszukującymi osoby, aby zrezygnować z wyświetlania informacji osobowych, korzystając z przewodników takich jak [„Personal Data Removal Workbook” Michaela Bazzella](https://inteltechniques.com/data/workbook.pdf).
@@ -388,6 +387,7 @@ Rejestry publiczne często zawierają wrażliwe dane osobowe (imię i nazwisko, 
 **Odzież chroniąca przed rozpoznawaniem twarzy** | Pro | Noś ubrania z wzorami, które oszukują technologię rozpoznawania twarzy.
 **Ogranicz narażenie na widzenie noktowizyjne** | Pro | Użyj źródeł światła podczerwonego lub okularów odblaskowych, aby zasłonić kamery noktowizyjne.
 **Chroń swoje DNA** | Pro | Unikaj udostępniania DNA serwisom internetowym zajmującym się dziedzictwem kulturowym i zachowaj ostrożność przy pozostawianiu śladów DNA.
+**Zabierz w podróż przenośną blokadę drzwi** | Plus | Do pokoju hotelowego czy wynajętego mieszkania klucze mogą mieć też inne osoby. Przenośna blokada drzwi albo alarm drzwiowy kosztują niewiele, a sprawiają, że nikt nie wejdzie niezauważony.
 
 
 

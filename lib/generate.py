@@ -19,7 +19,7 @@ def read_yaml(file_path):
 def generate_markdown_section(section):
     markdown = f"## {section['title']}\n\n"
     markdown += f"{section['intro']}\n\n"
-    markdown += "**Security** | **Priority** | **Details and Hints**\n"
+    markdown += "**Porada** | **Poziom** | **Szczegóły**\n"
     markdown += "--- | --- | ---\n"
     for item in section['checklist']:
         markdown += f"**{item['point']}** | {item['priority']} | {item['details']}\n"
@@ -27,7 +27,7 @@ def generate_markdown_section(section):
     if 'softwareLinks' in section:
         software_links = [software for software in section['softwareLinks'] if 'title' in software and 'url' in software]
         if software_links:
-            markdown += "\n### Recommended Software\n"
+            markdown += "\n### Polecane oprogramowanie\n"
             for software in software_links:
                 markdown += f"- [{software['title']}]({software['url']})\n"
     
