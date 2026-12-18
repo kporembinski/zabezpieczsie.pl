@@ -717,10 +717,10 @@
     details: >-
       Identyfikatory SSID sieci WiFi są skanowane, rejestrowane, a następnie publikowane na różnych stronach internetowych, co dla niektórych stanowi poważny problem związany z prywatnością.
 
-  - point: Nie licz na ukrywanie SSID
-    priority: Plus
+  - point: Ukryj swój identyfikator SSID
+    priority: Pro
     details: >-
-      Ukryta sieć zniknie z listy sieci w telefonie sąsiada, ale nie przed kimś, kto jej szuka. Router dalej nadaje sygnał, narzędzia do skanowania WiFi (wardriving) widzą sieć od razu, a jej nazwę poznają, gdy tylko podłączy się do niej jakiekolwiek urządzenie. Jest też koszt: Twój telefon i laptop muszą cały czas „wołać” nazwę ukrytej sieci, także w kawiarni czy na lotnisku – każdy, kto nasłuchuje, pozna nazwę Twojej domowej sieci. Lepiej nadać sieci nazwę, która nic o Tobie nie mówi, i zabezpieczyć ją silnym hasłem z WPA3 lub WPA2.
+      Ukryta sieć nie pojawi się na liście sieci WiFi w telefonie sąsiada czy przechodnia – to chroni przed wścibskimi spojrzeniami, ale nie jest zabezpieczeniem. Narzędzia do skanowania WiFi (wardriving) widzą ukrytą sieć od razu, a jej nazwę poznają, gdy tylko podłączy się do niej jakiekolwiek urządzenie. Ma to też koszt: Twój telefon i laptop muszą cały czas „wołać” nazwę ukrytej sieci, także w kawiarni czy na lotnisku, więc każdy, kto nasłuchuje, może ją poznać. Prawdziwą ochronę dają silne hasło i szyfrowanie WPA3 lub WPA2.
 
   - point: Wyłącz WPS
     priority: Plus
