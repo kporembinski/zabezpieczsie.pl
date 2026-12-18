@@ -1,5 +1,15 @@
 [
   {
+    "company": "Pepper.pl",
+    "date": "2026-12-18",
+    "type": "wyciek_danych",
+    "source": "pepper.pl",
+    "sourceUrl": "https://www.pepper.pl/",
+    "verified": true,
+    "sector": "Technology",
+    "description": "Serwis z okazjami Pepper.pl poinformował użytkowników o włamaniu do części swoich systemów. Atakujący dostał się do nich w nocy z 3 na 4 grudnia 2026 r. przez narzędzie zewnętrznego dostawcy używane wewnętrznie przez firmę i mógł skopiować dane z bazy użytkowników. Incydent wykryto dopiero 16 grudnia podczas audytu bezpieczeństwa. Wyciec mogły nazwy użytkowników, adresy e-mail, wewnętrzne ID, hashe haseł, a w części przypadków data rejestracji. Hasła nie wyciekły jawnym tekstem, ale słabe i popularne hasła da się odgadnąć z hasha. Firma wyłączyła narzędzie, zmieniła hasła i klucze dostępu do systemów i zgłosiła sprawę do bawarskiego organu ochrony danych (BayLDA). Jeśli masz konto na Pepper.pl, zmień hasło (awatar → Ustawienia → Profil → Zmień hasło), a jeśli używałeś tego samego hasła gdzie indziej – zmień je również tam. Spodziewaj się phishingu podszywającego się pod Pepper.pl – serwis nigdy nie prosi o hasło, dane płatnicze, instalację programów ani udostępnienie ekranu."
+  },
+  {
     "company": "Flaconi.pl",
     "date": "2026-12-18",
     "type": "wyciek_danych",
