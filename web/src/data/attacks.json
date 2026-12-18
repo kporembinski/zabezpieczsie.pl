@@ -1,5 +1,15 @@
 [
   {
+    "company": "Flaconi.pl",
+    "date": "2026-12-18",
+    "type": "wyciek_danych",
+    "source": "yotpo.com",
+    "sourceUrl": "https://www.yotpo.com/blog/notice-of-security-incident",
+    "verified": true,
+    "sector": "Retail",
+    "description": "Perfumeria internetowa Flaconi.pl poinformowała klientów o incydencie u swojego dostawcy – firmy Yotpo (opinie klientów i program lojalnościowy). Według Yotpo ktoś nieuprawniony dostał się do jej wewnętrznego systemu i pobrał z niego dane. Mogły wyciec imiona i nazwiska, adresy e-mail, kraj zakupu oraz szczegóły zamówień i kupionych produktów. Dane płatnicze i hasła do kont nie wyciekły, a systemy samego sklepu nie zostały naruszone. Flaconi zgłosiło sprawę do organu ochrony danych i dodatkowo zabezpieczyło dostęp do zamówień – sam e-mail i numer zamówienia już nie wystarczą, by zobaczyć szczegóły. Jeśli kupowałeś we Flaconi, spodziewaj się fałszywych maili i SMS-ów z prawdziwymi szczegółami Twoich zamówień. Sklep pisze tylko z adresów @flaconi.pl i @flaconi.com i nigdy nie prosi o hasło ani dane płatnicze – nie klikaj w linki ani załączniki, a zamówienie sprawdzaj w aplikacji lub wpisując adres sklepu ręcznie. Dla bezpieczeństwa zmień hasło, zwłaszcza jeśli używasz go też gdzie indziej. Podejrzane SMS-y przesyłaj na 8080."
+  },
+  {
     "company": "Grupa Impel",
     "date": "2026-11-30",
     "type": "wyciek_danych",
