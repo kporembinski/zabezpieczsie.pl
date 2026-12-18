@@ -1,5 +1,15 @@
 [
   {
+    "company": "WebWave",
+    "date": "2026-12-07",
+    "type": "wyciek_danych",
+    "source": "tabletowo.pl / Sekurak",
+    "sourceUrl": "https://tabletowo.pl/ataki-hakerskie-na-booking-action-pl",
+    "verified": true,
+    "sector": "Technology",
+    "description": "7 grudnia 2026 r. polski kreator stron internetowych WebWave wykrył incydent bezpieczeństwa w swojej aplikacji: osoba nieuprawniona uzyskała dostęp do panelu administracyjnego i bazy danych, pobrała część danych i zmieniła dane na niektórych kontach. Wyciekły dane do faktury klientów WebWave – nazwa firmy albo imię i nazwisko, adres zamieszkania lub prowadzenia działalności, NIP, numer telefonu i adres e-mail – a w wybranych przypadkach także dane płatnika zapisane w panelu klienta. Jeśli masz stronę na WebWave, zaloguj się (wpisując adres ręcznie), zmień hasło, włącz dostępne zabezpieczenia i sprawdź, czy ktoś nie zmienił danych konta, adresu e-mail, domeny ani danych do faktur. Zmień też hasło wszędzie tam, gdzie używałeś tego samego. Spodziewaj się fałszywych maili i SMS-ów „od WebWave”, rejestratora domen lub „biura rachunkowego” z Twoimi prawdziwymi danymi firmy – np. o nieopłaconej fakturze, wygasającej domenie, blokadzie strony czy konieczności weryfikacji płatności. Nie klikaj linków, płatności sprawdzaj tylko w panelu WebWave, a każdą prośbę o przelew na nowy numer konta potwierdzaj telefonicznie i na Białej liście VAT. Podejrzane SMS-y przesyłaj na 8080."
+  },
+  {
     "company": "Paymove",
     "date": "2026-12-11",
     "type": "wyciek_danych",
