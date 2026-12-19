@@ -1,5 +1,25 @@
 [
   {
+    "company": "Triverna.pl",
+    "date": "2026-12-18",
+    "type": "wyciek_danych",
+    "source": "triverna.pl",
+    "sourceUrl": "https://www.triverna.pl/",
+    "verified": true,
+    "sector": "Retail & E-Commerce",
+    "description": "Serwis rezerwacji hoteli Triverna.pl poinformował klientów o ataku hakerskim, który według firmy był wspomagany narzędziami AI. 16 grudnia 2026 r. nieuprawniona osoba uzyskała dostęp do części danych o rezerwacjach i je skopiowała. Wykorzystaną podatność usunięto 18 grudnia. Wykradzione dane już posłużyły do wysyłki fałszywych wiadomości przez WhatsApp – oszuści, znając szczegóły rezerwacji, podszywają się pod serwis lub hotel. Jeśli rezerwowałeś przez Triverna.pl, nie klikaj w linki i nie dokonuj żadnych dopłat ani „potwierdzeń płatności” na prośbę z WhatsAppa, SMS-a czy e-maila. Status rezerwacji sprawdzaj samodzielnie na stronie serwisu lub bezpośrednio w hotelu, a podejrzane wiadomości zgłaszaj na incydent.cert.pl lub SMS-em pod 8080."
+  },
+  {
+    "company": "Faktura.pl",
+    "date": "2026-12-17",
+    "type": "wyciek_danych",
+    "source": "faktura.pl",
+    "sourceUrl": "https://www.faktura.pl/",
+    "verified": true,
+    "sector": "Technology",
+    "description": "Serwis do wystawiania faktur Faktura.pl poinformował o incydencie bezpieczeństwa. 17 grudnia 2026 r. wykryto i usunięto błąd, który pozwolił nieuprawnionej osobie pobrać część dokumentów z serwisu – 94% pobranych plików pochodziło z lat 2008–2022. Według firmy incydent nie objął faktur z 2026 r., haseł, danych kart płatniczych ani certyfikatów KSeF. Faktury zawierają jednak dane kontrahentów, adresy, numery NIP i rachunków bankowych, co ułatwia oszustwa na „zmianę numeru konta” i podszywanie się pod kontrahentów. Poszkodowani użytkownicy dostali e-mail ze szczegółami – jeśli adres podany przy rejestracji już nie istnieje, wiadomość mogła nie dotrzeć. Uważaj na wiadomości o rzekomych zaległych płatnościach lub zmianie rachunku i weryfikuj je telefonicznie u kontrahenta. Pytania można kierować pod numer +48 732 142 147."
+  },
+  {
     "company": "Pepper.pl",
     "date": "2026-12-18",
     "type": "wyciek_danych",
