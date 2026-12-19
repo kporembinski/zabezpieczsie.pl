@@ -1,5 +1,15 @@
 [
   {
+    "company": "Perfect Blue (perfectblue.pl)",
+    "date": "2026-12-08",
+    "type": "wyciek_danych",
+    "source": "sekurak.pl",
+    "sourceUrl": "https://x.com/Sekurak",
+    "verified": true,
+    "sector": "Retail & E-Commerce",
+    "description": "Sklep Perfect Blue poinformował, że 8 grudnia 2026 r. wykrył na swoim serwerze nieautoryzowane oprogramowanie. Najwcześniejszy ślad włamania pochodzi z 29 maja 2026 r., więc atakujący mógł mieć dostęp do serwera przez ponad pół roku. Według analizy technicznej złośliwe oprogramowanie mocno obciążało serwer, co wskazuje na koparkę kryptowalut. Sklep zaznacza jednak, że nie może tego jednoznacznie potwierdzić, a więc nie da się wykluczyć, że przy okazji wykradziono dane klientów. Jeśli robiłeś zakupy w Perfect Blue, uważaj na wiadomości e-mail, SMS i WhatsApp podszywające się pod sklep. Nie klikaj w linki do „dopłat” czy „zwrotów”, a jeśli hasło do konta w sklepie było takie samo jak gdzie indziej, zmień je wszędzie."
+  },
+  {
     "company": "Vorwerk Portugal (Thermomix)",
     "date": "2026-12-18",
     "type": "wyciek_danych",
