@@ -1,5 +1,15 @@
 [
   {
+    "company": "Vorwerk Portugal (Thermomix)",
+    "date": "2026-12-18",
+    "type": "wyciek_danych",
+    "source": "fakt.pl",
+    "sourceUrl": "https://www.fakt.pl/pieniadze/thermomix-wyciekly-dane-klientow-vorwerk-jakie-informacje-skradziono/13f8615",
+    "verified": true,
+    "sector": "Manufacturing",
+    "description": "Vorwerk, producent Thermomiksa, potwierdził cyberatak na swoją portugalską spółkę. Ktoś bez uprawnień dostał się do lokalnej aplikacji komputerowej Vorwerk Portugal, skopiował z niej dane i je opublikował. Według firmy chodzi o imiona i nazwiska, adresy zamieszkania, adresy e-mail i numery telefonów klientów, a także dane przedstawicieli handlowych. Portugalski dziennik Correio da Manhã pisze o 4,68 mln rekordów i danych o transakcjach, ale firma tych informacji nie potwierdziła. Na razie nic nie wskazuje, żeby incydent objął polskich klientów, a śledztwo trwa. Klienci Thermomiksa powinni uważać na nieoczekiwane SMS-y, e-maile i telefony „od Vorwerk”, nie klikać nieznanych linków, nie podawać haseł, kodów ani danych finansowych, zmienić hasło do Cookidoo, jeśli używają go też gdzie indziej, i włączyć weryfikację dwuetapową."
+  },
+  {
     "company": "Triverna.pl",
     "date": "2026-12-18",
     "type": "wyciek_danych",
@@ -1723,6 +1733,16 @@
     "group": "kraken",
     "description": "How you doin? I just remembered some passwords... do you have it? ah, whatever... just leave it here... w3: oJX&S5678536...",
     "discovered": "2025-02-09T19:04:45.583549+00:00"
+  },
+  {
+    "company": "Przepisownia.pl (Vorwerk / Thermomix)",
+    "date": "2025-02-03",
+    "type": "wyciek_danych",
+    "source": "spidersweb.pl",
+    "sourceUrl": "https://spidersweb.pl/2025/02/wyciek-danych-thermomix-przepisownia.html",
+    "verified": true,
+    "sector": "Manufacturing",
+    "description": "Vorwerk poinformował o wycieku danych z forum Przepisownia.pl, serwisu z przepisami dla użytkowników Thermomiksa. Od 30 stycznia do 3 lutego 2025 r. osoby trzecie nielegalnie korzystały z serwera pomocniczego należącego do zewnętrznego dostawcy usług i dostały się do części danych. Mogły wyciec imiona i nazwiska, adresy, daty urodzenia, numery telefonów, adresy e-mail oraz informacje o preferencjach kulinarnych i posiadanym urządzeniu Thermomix. Według firmy hasła nie zostały przejęte, a Cookidoo, sklepy internetowe i inne usługi Vorwerk nie zostały naruszone. Serwer odłączono. Pełne dane osobowe razem z informacją o posiadanym Thermomiksie to dobry materiał na wiarygodny phishing i fałszywe „promocje” lub „serwis urządzenia”. Nie odpowiadaj na podejrzane wiadomości i nie otwieraj linków ani załączników od nieznanych nadawców."
   },
   {
     "company": "Zbiór danych logowania opublikowany na forum dla przestępców",
