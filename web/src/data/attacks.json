@@ -341,7 +341,7 @@
     "source": "cyberdefence24.pl",
     "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/dane-sklepu-motoryzacyjnego-zagrozone-iparts-informuje-o-cyberataku",
     "verified": true,
-    "description": "Nieuprawniony dostęp do API sklepu z częściami samochodowymi i aplikacji mobilnej Ucando. Dotyczy archiwalnej bazy danych klientów: dane osobowe i kontaktowe, m.in. e-maile i numery telefonów. Według firmy hasła i dane płatnicze nie wyciekły. Uważaj na phishing podszywający się pod sklep."
+    "description": "Sklep z częściami samochodowymi iParts.pl poinformował, że 1 grudnia 2026 r. osoba nieuprawniona uzyskała dostęp do API serwisu i aplikacji mobilnej Ucando. Według doniesień umożliwiły to słabo zabezpieczone dane uwierzytelniające zapisane w kodzie aplikacji. Wyciekły dane z archiwalnej bazy klientów sprzed 2019 r.: imiona i nazwiska, adresy, adresy e-mail, numery telefonów, a w przypadku firm także nazwy firm i numery NIP. Według sklepu hasła i dane płatnicze nie wyciekły. Jeśli kupowałeś w iParts.pl przed 2019 r., uważaj na e-maile, SMS-y i telefony podszywające się pod sklep, kuriera lub kontrahenta, np. z „fakturą do zapłaty” albo prośbą o dopłatę. Firmy powinny szczególnie uważać na fałszywe faktury i prośby o zmianę numeru konta."
   },
   {
     "company": "Narodowy Instytut Zdrowia Publicznego PZH-PIB",
