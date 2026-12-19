@@ -1,10 +1,20 @@
 [
   {
+    "company": "Bomba Pizza (bombapizza.pl)",
+    "date": "2026-12-14",
+    "type": "wyciek_danych",
+    "source": "sekurak.pl",
+    "sourceUrl": "https://x.com/Sekurak/status/2133644743502684540",
+    "verified": true,
+    "sector": "Retail & E-Commerce",
+    "description": "Właściciele pizzerii Bomba Pizza poinformowali, że 14 grudnia 2026 r. wykryli naruszenie bezpieczeństwa sklepu internetowego bombapizza.pl. Atakujący miał dostęp od 30 listopada do 14 grudnia, ale incydent może obejmować też starsze dane, które były przechowywane w bazie sklepu. Mogły wyciec imiona i nazwiska, adresy e-mail, numery telefonów, adresy dostawy, historia i uwagi do zamówień, adresy IP, korespondencja oraz dane używane do logowania. Jeśli zamawiałeś przez bombapizza.pl, zmień hasło do konta, a jeśli używałeś tego samego hasła w innych serwisach, zmień je również tam. Uważaj na SMS-y, e-maile i telefony podszywające się pod pizzerię lub kuriera, np. z prośbą o „dopłatę do zamówienia” – oszuści znają Twój adres i historię zamówień, więc wiadomość może wyglądać wiarygodnie."
+  },
+  {
     "company": "Perfect Blue (perfectblue.pl)",
     "date": "2026-12-08",
     "type": "wyciek_danych",
     "source": "sekurak.pl",
-    "sourceUrl": "https://x.com/Sekurak",
+    "sourceUrl": "https://x.com/Sekurak/status/2134187377644237307",
     "verified": true,
     "sector": "Retail & E-Commerce",
     "description": "Sklep Perfect Blue poinformował, że 8 grudnia 2026 r. wykrył na swoim serwerze nieautoryzowane oprogramowanie. Najwcześniejszy ślad włamania pochodzi z 29 maja 2026 r., więc atakujący mógł mieć dostęp do serwera przez ponad pół roku. Według analizy technicznej złośliwe oprogramowanie mocno obciążało serwer, co wskazuje na koparkę kryptowalut. Sklep zaznacza jednak, że nie może tego jednoznacznie potwierdzić, a więc nie da się wykluczyć, że przy okazji wykradziono dane klientów. Jeśli robiłeś zakupy w Perfect Blue, uważaj na wiadomości e-mail, SMS i WhatsApp podszywające się pod sklep. Nie klikaj w linki do „dopłat” czy „zwrotów”, a jeśli hasło do konta w sklepie było takie samo jak gdzie indziej, zmień je wszędzie."
