@@ -1,5 +1,45 @@
 [
   {
+    "company": "Edenred",
+    "date": "2026-12-17",
+    "type": "wyciek_danych",
+    "source": "sekurak.pl",
+    "sourceUrl": "https://x.com/Sekurak/status/2133849896394309827",
+    "verified": true,
+    "sector": "Financial Services",
+    "description": "Edenred, dostawca kart płatniczych i bonów, na które wiele polskich firm wypłaca pracownikom premie i świadczenia, poinformował o krytycznym incydencie w swoim systemie płatności. Według globalnego komunikatu firmy ktoś bez uprawnień dostał się do części systemów obsługujących przetwarzanie faktur i płatności oraz integracje z partnerami. Systemy wyłączono, a firma sprawdza, czy naruszono dane osobowe i dane kart. Niebezpiecznik dostał zgłoszenie o obciążeniu nowej, nigdzie nieużywanej karty cyfrowej Edenred, co wskazuje na problem po stronie infrastruktury. Polski oddział zapewnia, że systemy działają normalnie, nie trzeba blokować kart i na razie nie stwierdzono wycieku danych osobowych. Jeśli masz kartę Edenred, sprawdź historię transakcji, a w razie podejrzanych obciążeń zablokuj kartę i zgłoś reklamację. Uważaj na SMS-y i e-maile „od Edenred” z linkami do „odblokowania” lub „weryfikacji” karty."
+  },
+  {
+    "company": "EVE Online (Fenris Creations, dawniej CCP Games)",
+    "date": "2026-12-11",
+    "type": "wyciek_danych",
+    "source": "pcgamer.com",
+    "sourceUrl": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+    "verified": true,
+    "sector": "Technology",
+    "description": "Islandzkie studio Fenris Creations (dawniej CCP Games) potwierdziło wyciek danych kont EVE Online i EVE Vanguard, z których korzystają też gracze z Polski. Atakujący miał dostęp od 5 grudnia 2026 r., włamanie wykryto 9 grudnia i tego samego dnia wymieniono wykorzystane dane dostępowe. Wyciekły adresy e-mail, nazwy użytkowników i nazwy postaci, a przy części kont, głównie założonych przed czerwcem 2019 r., także imiona i nazwiska oraz daty urodzenia. Hasła i dane płatnicze nie wyciekły, a postacie, przedmioty i ISK nie zostały naruszone. Gracze obawiają się, że dane pozwolą powiązać postacie z prawdziwymi osobami i ze sobą nawzajem. Uważaj na phishing podszywający się pod EVE Online, nie loguj się z linków w mailach i włącz weryfikację dwuetapową na koncie."
+  },
+  {
+    "company": "Gumtree (Wielka Brytania)",
+    "date": "2026-12-11",
+    "type": "wyciek_danych",
+    "source": "cypro.co.uk",
+    "sourceUrl": "https://cypro.co.uk/insights/cyber-bulletins/gumtree-data-breach-emails-and-passwords-copied/",
+    "verified": true,
+    "sector": "Technology",
+    "description": "Brytyjski serwis ogłoszeniowy Gumtree poinformował 11 grudnia 2026 r., że zatrzymał nieuprawniony dostęp do części swoich systemów. Skopiowano imiona i nazwiska, adresy e-mail, część numerów telefonów oraz hashe haseł. Dane finansowe nie wyciekły. Firma nie podała, ilu kont to dotyczy. 9 grudnia grupa ransomware N0n wpisała Gumtree na swoją stronę z wyciekami, ale tego nie potwierdzono. Polski Gumtree.pl został zamknięty w 2022 r., więc incydent dotyczy kont w brytyjskim serwisie, w tym Polaków mieszkających w Wielkiej Brytanii. Jeśli dostałeś e-mail od Gumtree o incydencie, zmień hasło, wchodząc na stronę lub do aplikacji samodzielnie, i zmień je też w innych serwisach, gdzie było takie samo. Gumtree zapowiada, że jego komunikaty nie będą zawierać linków do resetu hasła ani logowania."
+  },
+  {
+    "company": "GreenWay Polska",
+    "date": "2026-12-06",
+    "type": "wyciek_danych",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/ladujesz-elektryka-na-greenway-cyberprzestepcy-nabijaja-rachunek",
+    "verified": true,
+    "sector": "Energy",
+    "description": "Operator stacji ładowania samochodów elektrycznych GreenWay poinformował o przejęciu części kont klientów. Przestępca użył loginów i haseł z innych wycieków (credential stuffing), licząc na to, że ludzie mają jedno hasło w wielu serwisach. Po zalogowaniu uruchamiał ładowanie na partnerskich stacjach za granicą, w roamingu, na koszt właściciela konta. Według GreenWay sesje przerwano wieczorem 6 grudnia 2026 r., zagrożone konta zablokowano, a danych z systemów firmy nie wykradziono. Poszkodowani mają dostać zwrot pieniędzy. Jeśli masz konto GreenWay, sprawdź historię sesji ładowania w aplikacji, ustaw unikalne hasło (najlepiej z menedżera haseł) i nie używaj go nigdzie indziej."
+  },
+  {
     "company": "Bomba Pizza (bombapizza.pl)",
     "date": "2026-12-14",
     "type": "wyciek_danych",
