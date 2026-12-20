@@ -1,65 +1,5 @@
 [
   {
-    "company": "Edenred",
-    "date": "2026-12-17",
-    "type": "wyciek_danych",
-    "source": "sekurak.pl",
-    "sourceUrl": "https://x.com/Sekurak/status/2133849896394309827",
-    "verified": true,
-    "sector": "Financial Services",
-    "description": "Edenred, dostawca kart płatniczych i bonów, na które wiele polskich firm wypłaca pracownikom premie i świadczenia, poinformował o krytycznym incydencie w swoim systemie płatności. Według globalnego komunikatu firmy ktoś bez uprawnień dostał się do części systemów obsługujących przetwarzanie faktur i płatności oraz integracje z partnerami. Systemy wyłączono, a firma sprawdza, czy naruszono dane osobowe i dane kart. Niebezpiecznik dostał zgłoszenie o obciążeniu nowej, nigdzie nieużywanej karty cyfrowej Edenred, co wskazuje na problem po stronie infrastruktury. Polski oddział zapewnia, że systemy działają normalnie, nie trzeba blokować kart i na razie nie stwierdzono wycieku danych osobowych. Jeśli masz kartę Edenred, sprawdź historię transakcji, a w razie podejrzanych obciążeń zablokuj kartę i zgłoś reklamację. Uważaj na SMS-y i e-maile „od Edenred” z linkami do „odblokowania” lub „weryfikacji” karty."
-  },
-  {
-    "company": "EVE Online (Fenris Creations, dawniej CCP Games)",
-    "date": "2026-12-11",
-    "type": "wyciek_danych",
-    "source": "pcgamer.com",
-    "sourceUrl": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
-    "verified": true,
-    "sector": "Technology",
-    "description": "Islandzkie studio Fenris Creations (dawniej CCP Games) potwierdziło wyciek danych kont EVE Online i EVE Vanguard, z których korzystają też gracze z Polski. Atakujący miał dostęp od 5 grudnia 2026 r., włamanie wykryto 9 grudnia i tego samego dnia wymieniono wykorzystane dane dostępowe. Wyciekły adresy e-mail, nazwy użytkowników i nazwy postaci, a przy części kont, głównie założonych przed czerwcem 2019 r., także imiona i nazwiska oraz daty urodzenia. Hasła i dane płatnicze nie wyciekły, a postacie, przedmioty i ISK nie zostały naruszone. Gracze obawiają się, że dane pozwolą powiązać postacie z prawdziwymi osobami i ze sobą nawzajem. Uważaj na phishing podszywający się pod EVE Online, nie loguj się z linków w mailach i włącz weryfikację dwuetapową na koncie."
-  },
-  {
-    "company": "Gumtree (Wielka Brytania)",
-    "date": "2026-12-11",
-    "type": "wyciek_danych",
-    "source": "cypro.co.uk",
-    "sourceUrl": "https://cypro.co.uk/insights/cyber-bulletins/gumtree-data-breach-emails-and-passwords-copied/",
-    "verified": true,
-    "sector": "Technology",
-    "description": "Brytyjski serwis ogłoszeniowy Gumtree poinformował 11 grudnia 2026 r., że zatrzymał nieuprawniony dostęp do części swoich systemów. Skopiowano imiona i nazwiska, adresy e-mail, część numerów telefonów oraz hashe haseł. Dane finansowe nie wyciekły. Firma nie podała, ilu kont to dotyczy. 9 grudnia grupa ransomware N0n wpisała Gumtree na swoją stronę z wyciekami, ale tego nie potwierdzono. Polski Gumtree.pl został zamknięty w 2022 r., więc incydent dotyczy kont w brytyjskim serwisie, w tym Polaków mieszkających w Wielkiej Brytanii. Jeśli dostałeś e-mail od Gumtree o incydencie, zmień hasło, wchodząc na stronę lub do aplikacji samodzielnie, i zmień je też w innych serwisach, gdzie było takie samo. Gumtree zapowiada, że jego komunikaty nie będą zawierać linków do resetu hasła ani logowania."
-  },
-  {
-    "company": "GreenWay Polska",
-    "date": "2026-12-06",
-    "type": "wyciek_danych",
-    "source": "cyberdefence24.pl",
-    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/ladujesz-elektryka-na-greenway-cyberprzestepcy-nabijaja-rachunek",
-    "verified": true,
-    "sector": "Energy",
-    "description": "Operator stacji ładowania samochodów elektrycznych GreenWay poinformował o przejęciu części kont klientów. Przestępca użył loginów i haseł z innych wycieków (credential stuffing), licząc na to, że ludzie mają jedno hasło w wielu serwisach. Po zalogowaniu uruchamiał ładowanie na partnerskich stacjach za granicą, w roamingu, na koszt właściciela konta. Według GreenWay sesje przerwano wieczorem 6 grudnia 2026 r., zagrożone konta zablokowano, a danych z systemów firmy nie wykradziono. Poszkodowani mają dostać zwrot pieniędzy. Jeśli masz konto GreenWay, sprawdź historię sesji ładowania w aplikacji, ustaw unikalne hasło (najlepiej z menedżera haseł) i nie używaj go nigdzie indziej."
-  },
-  {
-    "company": "Bomba Pizza (bombapizza.pl)",
-    "date": "2026-12-14",
-    "type": "wyciek_danych",
-    "source": "sekurak.pl",
-    "sourceUrl": "https://x.com/Sekurak/status/2133644743502684540",
-    "verified": true,
-    "sector": "Retail & E-Commerce",
-    "description": "Właściciele pizzerii Bomba Pizza poinformowali, że 14 grudnia 2026 r. wykryli naruszenie bezpieczeństwa sklepu internetowego bombapizza.pl. Atakujący miał dostęp od 30 listopada do 14 grudnia, ale incydent może obejmować też starsze dane, które były przechowywane w bazie sklepu. Mogły wyciec imiona i nazwiska, adresy e-mail, numery telefonów, adresy dostawy, historia i uwagi do zamówień, adresy IP, korespondencja oraz dane używane do logowania. Jeśli zamawiałeś przez bombapizza.pl, zmień hasło do konta, a jeśli używałeś tego samego hasła w innych serwisach, zmień je również tam. Uważaj na SMS-y, e-maile i telefony podszywające się pod pizzerię lub kuriera, np. z prośbą o „dopłatę do zamówienia” – oszuści znają Twój adres i historię zamówień, więc wiadomość może wyglądać wiarygodnie."
-  },
-  {
-    "company": "Perfect Blue (perfectblue.pl)",
-    "date": "2026-12-08",
-    "type": "wyciek_danych",
-    "source": "sekurak.pl",
-    "sourceUrl": "https://x.com/Sekurak/status/2134187377644237307",
-    "verified": true,
-    "sector": "Retail & E-Commerce",
-    "description": "Sklep Perfect Blue poinformował, że 8 grudnia 2026 r. wykrył na swoim serwerze nieautoryzowane oprogramowanie. Najwcześniejszy ślad włamania pochodzi z 29 maja 2026 r., więc atakujący mógł mieć dostęp do serwera przez ponad pół roku. Według analizy technicznej złośliwe oprogramowanie mocno obciążało serwer, co wskazuje na koparkę kryptowalut. Sklep zaznacza jednak, że nie może tego jednoznacznie potwierdzić, a więc nie da się wykluczyć, że przy okazji wykradziono dane klientów. Jeśli robiłeś zakupy w Perfect Blue, uważaj na wiadomości e-mail, SMS i WhatsApp podszywające się pod sklep. Nie klikaj w linki do „dopłat” czy „zwrotów”, a jeśli hasło do konta w sklepie było takie samo jak gdzie indziej, zmień je wszędzie."
-  },
-  {
     "company": "Vorwerk Portugal (Thermomix)",
     "date": "2026-12-18",
     "type": "wyciek_danych",
@@ -78,16 +18,6 @@
     "verified": true,
     "sector": "Retail & E-Commerce",
     "description": "Serwis rezerwacji hoteli Triverna.pl poinformował klientów o ataku hakerskim, który według firmy był wspomagany narzędziami AI. 16 grudnia 2026 r. nieuprawniona osoba uzyskała dostęp do części danych o rezerwacjach i je skopiowała. Wykorzystaną podatność usunięto 18 grudnia. Wykradzione dane już posłużyły do wysyłki fałszywych wiadomości przez WhatsApp – oszuści, znając szczegóły rezerwacji, podszywają się pod serwis lub hotel. Jeśli rezerwowałeś przez Triverna.pl, nie klikaj w linki i nie dokonuj żadnych dopłat ani „potwierdzeń płatności” na prośbę z WhatsAppa, SMS-a czy e-maila. Status rezerwacji sprawdzaj samodzielnie na stronie serwisu lub bezpośrednio w hotelu, a podejrzane wiadomości zgłaszaj na incydent.cert.pl lub SMS-em pod 8080."
-  },
-  {
-    "company": "Faktura.pl",
-    "date": "2026-12-17",
-    "type": "wyciek_danych",
-    "source": "faktura.pl",
-    "sourceUrl": "https://www.faktura.pl/",
-    "verified": true,
-    "sector": "Technology",
-    "description": "Serwis do wystawiania faktur Faktura.pl poinformował o incydencie bezpieczeństwa. 17 grudnia 2026 r. wykryto i usunięto błąd, który pozwolił nieuprawnionej osobie pobrać część dokumentów z serwisu – 94% pobranych plików pochodziło z lat 2008–2022. Według firmy incydent nie objął faktur z 2026 r., haseł, danych kart płatniczych ani certyfikatów KSeF. Faktury zawierają jednak dane kontrahentów, adresy, numery NIP i rachunków bankowych, co ułatwia oszustwa na „zmianę numeru konta” i podszywanie się pod kontrahentów. Poszkodowani użytkownicy dostali e-mail ze szczegółami – jeśli adres podany przy rejestracji już nie istnieje, wiadomość mogła nie dotrzeć. Uważaj na wiadomości o rzekomych zaległych płatnościach lub zmianie rachunku i weryfikuj je telefonicznie u kontrahenta. Pytania można kierować pod numer +48 732 142 147."
   },
   {
     "company": "Pepper.pl",
@@ -110,44 +40,24 @@
     "description": "Perfumeria internetowa Flaconi.pl poinformowała klientów o incydencie u swojego dostawcy – firmy Yotpo (opinie klientów i program lojalnościowy). Według Yotpo ktoś nieuprawniony dostał się do jej wewnętrznego systemu i pobrał z niego dane. Mogły wyciec imiona i nazwiska, adresy e-mail, kraj zakupu oraz szczegóły zamówień i kupionych produktów. Dane płatnicze i hasła do kont nie wyciekły, a systemy samego sklepu nie zostały naruszone. Flaconi zgłosiło sprawę do organu ochrony danych i dodatkowo zabezpieczyło dostęp do zamówień – sam e-mail i numer zamówienia już nie wystarczą, by zobaczyć szczegóły. Jeśli kupowałeś we Flaconi, spodziewaj się fałszywych maili i SMS-ów z prawdziwymi szczegółami Twoich zamówień. Sklep pisze tylko z adresów @flaconi.pl i @flaconi.com i nigdy nie prosi o hasło ani dane płatnicze – nie klikaj w linki ani załączniki, a zamówienie sprawdzaj w aplikacji lub wpisując adres sklepu ręcznie. Dla bezpieczeństwa zmień hasło, zwłaszcza jeśli używasz go też gdzie indziej. Podejrzane SMS-y przesyłaj na 8080."
   },
   {
-    "company": "Grupa Impel",
-    "date": "2026-11-30",
+    "company": "Edenred",
+    "date": "2026-12-17",
     "type": "wyciek_danych",
-    "source": "impel.pl",
-    "sourceUrl": "https://impel.pl/aktualnosci/oswiadczenie-dotyczace-incydentu-cyberbezpieczenstwa/",
-    "verified": true,
-    "sector": "Professional Services",
-    "description": "Grupa Impel – duży polski dostawca usług outsourcingowych (ochrona osób i mienia, sprzątanie, BHP, catering, obsługa techniczna, opieka nad pacjentami) – potwierdziła 10 grudnia 2026 r. incydent cyberbezpieczeństwa: między 30 listopada a 2 grudnia 2026 r. ktoś miał nieuprawniony dostęp do jej infrastruktury IT. Zaatakowane serwery i stacje robocze odizolowano, wymuszono zmianę haseł wszystkich użytkowników i kont systemowych, a sprawę zgłoszono do UODO, CSIRT NASK i organów ścigania. Firma twierdzi, że nie ma informacji o wycieku danych klientów, ale analiza trwa, a osoby i podmioty, których incydent dotyczy, dostały już indywidualne powiadomienia – zakres wykradzionych danych nie jest publicznie znany. Jeśli pracujesz lub pracowałeś w Impelu albo Twoja firma korzysta z jego usług, uważaj na maile, SMS-y i telefony od osób podających się za pracowników Impela – zwłaszcza z prośbą o dane, logowanie, zmianę numeru konta czy pilną płatność. Prośby o przelew na nowy rachunek potwierdzaj telefonicznie na znany wcześniej numer i sprawdzaj na Białej liście VAT. Jeśli dostałeś powiadomienie, że Twoje dane (np. PESEL) mogły wyciec, zastrzeż PESEL w aplikacji mObywatel lub na gov.pl. Podejrzane SMS-y przesyłaj na 8080."
-  },
-  {
-    "company": "WebWave",
-    "date": "2026-12-07",
-    "type": "wyciek_danych",
-    "source": "tabletowo.pl / Sekurak",
-    "sourceUrl": "https://tabletowo.pl/ataki-hakerskie-na-booking-action-pl",
-    "verified": true,
-    "sector": "Technology",
-    "description": "7 grudnia 2026 r. polski kreator stron internetowych WebWave wykrył incydent bezpieczeństwa w swojej aplikacji: osoba nieuprawniona uzyskała dostęp do panelu administracyjnego i bazy danych, pobrała część danych i zmieniła dane na niektórych kontach. Wyciekły dane do faktury klientów WebWave – nazwa firmy albo imię i nazwisko, adres zamieszkania lub prowadzenia działalności, NIP, numer telefonu i adres e-mail – a w wybranych przypadkach także dane płatnika zapisane w panelu klienta. Jeśli masz stronę na WebWave, zaloguj się (wpisując adres ręcznie), zmień hasło, włącz dostępne zabezpieczenia i sprawdź, czy ktoś nie zmienił danych konta, adresu e-mail, domeny ani danych do faktur. Zmień też hasło wszędzie tam, gdzie używałeś tego samego. Spodziewaj się fałszywych maili i SMS-ów „od WebWave”, rejestratora domen lub „biura rachunkowego” z Twoimi prawdziwymi danymi firmy – np. o nieopłaconej fakturze, wygasającej domenie, blokadzie strony czy konieczności weryfikacji płatności. Nie klikaj linków, płatności sprawdzaj tylko w panelu WebWave, a każdą prośbę o przelew na nowy numer konta potwierdzaj telefonicznie i na Białej liście VAT. Podejrzane SMS-y przesyłaj na 8080."
-  },
-  {
-    "company": "Paymove",
-    "date": "2026-12-11",
-    "type": "wyciek_danych",
-    "source": "paymove.io",
-    "sourceUrl": "https://paymove.io",
+    "source": "sekurak.pl",
+    "sourceUrl": "https://x.com/Sekurak/status/2133849896394309827",
     "verified": true,
     "sector": "Financial Services",
-    "description": "11 grudnia 2026 r. operator płatności Paymove potwierdził nieautoryzowany dostęp do danych płatników w sklepach i usługach (m.in. parkingowych) obsługiwanych przez jego rozwiązania. Wyciekły: adres e-mail, kwota, nazwa sklepu lub lokalizacja parkingu, numer zamówienia, a przy parkowaniu także numer rejestracyjny pojazdu. Dane kart (numer, CVV, data ważności, PIN) nie zostały naruszone – Paymove ich nie przechowuje, więc nie trzeba zastrzegać karty. Firma zablokowała dostęp, wymieniła klucze i hasła, zgłosiła sprawę do CSIRT KNF, UODO i CBZC i powiadamia poszkodowanych e-mailem – jej wiadomości przychodzą tylko z domeny paymove.io i nie zawierają linków ani załączników. Spodziewaj się fałszywych SMS-ów i maili „od Paymove”, sklepu lub zarządcy parkingu z prawdziwymi danymi transakcji albo Twojego auta, np. o karze za parkowanie, dopłacie czy przedłużeniu postoju. Paymove nigdy nie wysyła wiadomości o karach – nie klikaj, a status płatności sprawdzaj tylko w e-mailowym potwierdzeniu lub na paymove.io, wpisując adres ręcznie. Połączenie numeru rejestracyjnego z lokalizacją parkingu może zdradzić, gdzie pracujesz lub mieszkasz – zwracaj uwagę na swoje auto. Jeśli podałeś dane karty na podejrzanej stronie, od razu dzwoń do banku; podejrzane SMS-y przesyłaj na 8080."
+    "description": "Edenred, dostawca kart płatniczych i bonów, na które wiele polskich firm wypłaca pracownikom premie i świadczenia, poinformował o krytycznym incydencie w swoim systemie płatności. Według globalnego komunikatu firmy ktoś bez uprawnień dostał się do części systemów obsługujących przetwarzanie faktur i płatności oraz integracje z partnerami. Systemy wyłączono, a firma sprawdza, czy naruszono dane osobowe i dane kart. Niebezpiecznik dostał zgłoszenie o obciążeniu nowej, nigdzie nieużywanej karty cyfrowej Edenred, co wskazuje na problem po stronie infrastruktury. Polski oddział zapewnia, że systemy działają normalnie, nie trzeba blokować kart i na razie nie stwierdzono wycieku danych osobowych. Jeśli masz kartę Edenred, sprawdź historię transakcji, a w razie podejrzanych obciążeń zablokuj kartę i zgłoś reklamację. Uważaj na SMS-y i e-maile „od Edenred” z linkami do „odblokowania” lub „weryfikacji” karty."
   },
   {
-    "company": "Comarch (BI Point)",
-    "date": "2026-12-07",
+    "company": "Faktura.pl",
+    "date": "2026-12-17",
     "type": "wyciek_danych",
-    "source": "bipoint.comarch.pl",
-    "sourceUrl": "https://bipoint.comarch.pl",
+    "source": "faktura.pl",
+    "sourceUrl": "https://www.faktura.pl/",
     "verified": true,
     "sector": "Technology",
-    "description": "Comarch powiadamia część klientów o incydencie w chmurowej platformie analitycznej Comarch BI Point, z której korzystają firmy na Comarch ERP (m.in. Optima). 7 grudnia 2026 r. wykryto i zatrzymano nieuprawniony dostęp – intruz działał w tabelach z danymi o kontrahentach, sprzedaży i zakupach. Comarch nie potwierdził, że dane zostały pobrane, ale nie może tego wykluczyć; serwis jest wyłączony („Usługa jest tymczasowo wyłączona”). Zagrożone obszary to: kontrahenci (nazwa, NIP, e-mail, telefon, adres, opiekun), sprzedaż według kontrahenta, dokumenty sprzedaży (numer, wartość, data, produkt) oraz księgowość – księga handlowa, rejestry VAT, należności, płatności, deklaracje, środki trwałe i magazyn. To idealny materiał do oszustw „na fakturę”: przestępca zna Twoich klientów i dostawców, numery i kwoty faktur. Jeśli Twoja firma używała BI Point, uprzedź księgowość i kontrahentów, że każdą prośbę o zmianę numeru rachunku, „korektę” faktury czy pilną płatność trzeba potwierdzić telefonicznie, na znany wcześniej numer. Sprawdzaj rachunki na Białej liście VAT przed przelewem, zmień hasła do BI Point i powiązanych kont Comarch, a jeśli w danych były informacje o osobach fizycznych (np. jednoosobowych firmach), oceń z IOD obowiązek zgłoszenia do UODO."
+    "description": "Serwis do wystawiania faktur Faktura.pl poinformował o incydencie bezpieczeństwa. 17 grudnia 2026 r. wykryto i usunięto błąd, który pozwolił nieuprawnionej osobie pobrać część dokumentów z serwisu – 94% pobranych plików pochodziło z lat 2008–2022. Według firmy incydent nie objął faktur z 2026 r., haseł, danych kart płatniczych ani certyfikatów KSeF. Faktury zawierają jednak dane kontrahentów, adresy, numery NIP i rachunków bankowych, co ułatwia oszustwa na „zmianę numeru konta” i podszywanie się pod kontrahentów. Poszkodowani użytkownicy dostali e-mail ze szczegółami – jeśli adres podany przy rejestracji już nie istnieje, wiadomość mogła nie dotrzeć. Uważaj na wiadomości o rzekomych zaległych płatnościach lub zmianie rachunku i weryfikuj je telefonicznie u kontrahenta. Pytania można kierować pod numer +48 732 142 147."
   },
   {
     "company": "Ministerstwo Finansów i Gospodarki (dane.biznes.gov.pl)",
@@ -158,16 +68,6 @@
     "verified": true,
     "sector": "Government & Defense",
     "description": "17 grudnia 2026 r. Minister Finansów i Gospodarki, administrator danych w Hurtowni Danych rządowego serwisu dane.biznes.gov.pl, zaczął wysyłać komunikaty o naruszeniu ochrony danych osobowych: osoby nieuprawnione uzyskały część powiadomień wysyłanych przez system Hurtowni Danych. Mogły w nich być imiona i nazwiska, numery PESEL, adresy e-mail oraz tokeny dostępu do Hurtowni Danych. Nie podano, ile osób to dotyczy ani jak doszło do wycieku. Osoby, których sprawa dotyczy, mają dostać wiadomość z komunikatem – i właśnie dlatego spodziewaj się też fałszywych maili „z ministerstwa” lub „z biznes.gov.pl” z prośbą o zalogowanie się, „odnowienie tokenu” czy zapłatę. Nie klikaj w linki z takich wiadomości, wchodź na dane.biznes.gov.pl wpisując adres ręcznie. Jeśli korzystasz z Hurtowni Danych, unieważnij i wygeneruj na nowo swoje tokeny dostępu. Zastrzeż PESEL w aplikacji mObywatel, obserwuj BIK pod kątem wniosków kredytowych na Twoje dane, a podejrzane SMS-y przesyłaj na 8080."
-  },
-  {
-    "company": "Booking.com (dostawca weryfikacji tożsamości)",
-    "date": "2026-12-16",
-    "type": "wyciek_danych",
-    "source": "cyberdefence24.pl",
-    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/bookingcom-ostrzega-przed-wyciekiem-selfie-i-danych-z-paszportow",
-    "verified": true,
-    "sector": "Technology",
-    "description": "Od 16 grudnia 2026 r. Booking.com powiadamia część użytkowników o wycieku danych z systemów zewnętrznego dostawcy usług weryfikacji tożsamości. Booking.com nie podał jego nazwy, a jego własne systemy według firmy nie zostały naruszone. Mogły wyciec dane z dokumentów tożsamości (paszportów i dowodów osobistych), zdjęcia przesłane przy weryfikacji, w tym selfie, oraz wyniki weryfikacji. Nie wiadomo, ilu osób to dotyczy ani czy wśród nich są Polacy. Francuski serwis Cyberattaque.org wiąże sprawę z izraelską firmą AU10TIX, która 5 grudnia potwierdziła włamanie wykryte 25 listopada (z tego samego powodu Saxo Bank ostrzegał swoich klientów), ale nie zostało to publicznie potwierdzone. Numeru dokumentu ani twarzy nie zmienisz jak hasła, więc jeśli weryfikowałeś tożsamość w Booking.com, sprawdź powiadomienie wyłącznie w aplikacji lub na koncie Booking.com, a nie przez link z maila. Spodziewaj się wiadomości z prośbą o „ponowną weryfikację tożsamości”, ponowne przesłanie dokumentu lub dopłatę – nie klikaj i niczego nie wysyłaj. Zastrzeż dowód osobisty w mObywatelu lub w banku (System DOKUMENTY ZASTRZEŻONE), zastrzeż PESEL, obserwuj BIK pod kątem wniosków kredytowych na Twoje dane, a w razie użycia dokumentu przez oszustów zgłoś sprawę na policję."
   },
   {
     "company": "Axpo Polska",
@@ -198,6 +98,16 @@
     "verified": true,
     "sector": "Energy",
     "description": "17 grudnia 2026 r. ORLEN oficjalnie potwierdził cyberatak na swoją infrastrukturę IT. Według nieoficjalnych ustaleń Radia ZET był to atak ransomware, a punktem wejścia miały być serwery jednego z mniejszych ośrodków spółki, poza centralą. Część systemów wewnętrznych odizolowano, rafinerię w Płocku odłączono od pozostałych systemów (pracuje w trybie wyspowym), a ORLEN wstrzymał handel gazem na Towarowej Giełdzie Energii. Produkcja paliw i zakłady energetyczne działają, ale na stacjach mogą wystąpić problemy z płatnościami kartą. Rzecznik spółki wskazał na prawdopodobny wschodni kierunek ataku; oficjalnej atrybucji ani informacji o wycieku danych klientów na razie nie ma, zwołano rządowy zespół kryzysowy. Spodziewaj się fałszywych SMS-ów i maili „od ORLENU” – o zwrocie pieniędzy za nieudaną transakcję, punktach VITAY czy konieczności „weryfikacji karty” lub aplikacji ORLEN Pay. Nie klikaj w linki i nie podawaj danych karty; informacji szukaj wyłącznie na oficjalnej stronie i w aplikacji ORLENU. Jeśli płatność na stacji została obciążona podwójnie, zgłoś to w swoim banku. Podejrzane SMS-y przesyłaj na 8080."
+  },
+  {
+    "company": "Booking.com (dostawca weryfikacji tożsamości)",
+    "date": "2026-12-16",
+    "type": "wyciek_danych",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/bookingcom-ostrzega-przed-wyciekiem-selfie-i-danych-z-paszportow",
+    "verified": true,
+    "sector": "Technology",
+    "description": "Od 16 grudnia 2026 r. Booking.com powiadamia część użytkowników o wycieku danych z systemów zewnętrznego dostawcy usług weryfikacji tożsamości. Booking.com nie podał jego nazwy, a jego własne systemy według firmy nie zostały naruszone. Mogły wyciec dane z dokumentów tożsamości (paszportów i dowodów osobistych), zdjęcia przesłane przy weryfikacji, w tym selfie, oraz wyniki weryfikacji. Nie wiadomo, ilu osób to dotyczy ani czy wśród nich są Polacy. Francuski serwis Cyberattaque.org wiąże sprawę z izraelską firmą AU10TIX, która 5 grudnia potwierdziła włamanie wykryte 25 listopada (z tego samego powodu Saxo Bank ostrzegał swoich klientów), ale nie zostało to publicznie potwierdzone. Numeru dokumentu ani twarzy nie zmienisz jak hasła, więc jeśli weryfikowałeś tożsamość w Booking.com, sprawdź powiadomienie wyłącznie w aplikacji lub na koncie Booking.com, a nie przez link z maila. Spodziewaj się wiadomości z prośbą o „ponowną weryfikację tożsamości”, ponowne przesłanie dokumentu lub dopłatę – nie klikaj i niczego nie wysyłaj. Zastrzeż dowód osobisty w mObywatelu lub w banku (System DOKUMENTY ZASTRZEŻONE), zastrzeż PESEL, obserwuj BIK pod kątem wniosków kredytowych na Twoje dane, a w razie użycia dokumentu przez oszustów zgłoś sprawę na policję."
   },
   {
     "company": "Hotres",
@@ -254,6 +164,16 @@
     "description": "Cyberatak na systemy ubezpieczyciela (podejrzaną aktywność wykryto 5 grudnia, atak potwierdzono 8 grudnia). Mogły wyciec imię i nazwisko, PESEL, data urodzenia, numer dowodu osobistego, telefon i e-mail. Zakres danych jest różny dla różnych osób i wciąż ustalany. Firma wyłączyła portal Vienna Life Online i zgłosiła incydent do UODO i CSIRT KNF. Jeśli jesteś klientem Vienna Life, zastrzeż PESEL (w mObywatelu) i dowód osobisty, sprawdź, czy nikt nie wziął na Ciebie kredytu, i uważaj na podejrzane maile, SMS-y i telefony."
   },
   {
+    "company": "Bomba Pizza (bombapizza.pl)",
+    "date": "2026-12-14",
+    "type": "wyciek_danych",
+    "source": "sekurak.pl",
+    "sourceUrl": "https://x.com/Sekurak/status/2133644743502684540",
+    "verified": true,
+    "sector": "Retail & E-Commerce",
+    "description": "Właściciele pizzerii Bomba Pizza poinformowali, że 14 grudnia 2026 r. wykryli naruszenie bezpieczeństwa sklepu internetowego bombapizza.pl. Atakujący miał dostęp od 30 listopada do 14 grudnia, ale incydent może obejmować też starsze dane, które były przechowywane w bazie sklepu. Mogły wyciec imiona i nazwiska, adresy e-mail, numery telefonów, adresy dostawy, historia i uwagi do zamówień, adresy IP, korespondencja oraz dane używane do logowania. Jeśli zamawiałeś przez bombapizza.pl, zmień hasło do konta, a jeśli używałeś tego samego hasła w innych serwisach, zmień je również tam. Uważaj na SMS-y, e-maile i telefony podszywające się pod pizzerię lub kuriera, np. z prośbą o „dopłatę do zamówienia” – oszuści znają Twój adres i historię zamówień, więc wiadomość może wyglądać wiarygodnie."
+  },
+  {
     "company": "PLL LOT (zewnętrzny dostawca systemu reklamacji)",
     "date": "2026-12-12",
     "type": "wyciek_danych",
@@ -261,6 +181,36 @@
     "sourceUrl": "https://businessinsider.com.pl/technologie/nowe-technologie/cyberatak-na-lot-hakerzy-wykradli-dane-narodowego-przewoznik/nef7ztm",
     "verified": true,
     "description": "Cyberatak na zewnętrzną firmę obsługującą systemy reklamacyjne LOT-u. Sprawcy zalogowali się danymi przejętymi u tego dostawcy i pobrali część danych, zanim zablokowano dostęp. Nie wiadomo jeszcze, jakie dane wyciekły ani ilu osób dotyczy incydent. Zgłoszono go do UODO. Jeśli składałeś reklamację w LOT, uważaj na wiadomości o odszkodowaniach i zwrotach."
+  },
+  {
+    "company": "EVE Online (Fenris Creations, dawniej CCP Games)",
+    "date": "2026-12-11",
+    "type": "wyciek_danych",
+    "source": "pcgamer.com",
+    "sourceUrl": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+    "verified": true,
+    "sector": "Technology",
+    "description": "Islandzkie studio Fenris Creations (dawniej CCP Games) potwierdziło wyciek danych kont EVE Online i EVE Vanguard, z których korzystają też gracze z Polski. Atakujący miał dostęp od 5 grudnia 2026 r., włamanie wykryto 9 grudnia i tego samego dnia wymieniono wykorzystane dane dostępowe. Wyciekły adresy e-mail, nazwy użytkowników i nazwy postaci, a przy części kont, głównie założonych przed czerwcem 2019 r., także imiona i nazwiska oraz daty urodzenia. Hasła i dane płatnicze nie wyciekły, a postacie, przedmioty i ISK nie zostały naruszone. Gracze obawiają się, że dane pozwolą powiązać postacie z prawdziwymi osobami i ze sobą nawzajem. Uważaj na phishing podszywający się pod EVE Online, nie loguj się z linków w mailach i włącz weryfikację dwuetapową na koncie."
+  },
+  {
+    "company": "Gumtree (Wielka Brytania)",
+    "date": "2026-12-11",
+    "type": "wyciek_danych",
+    "source": "cypro.co.uk",
+    "sourceUrl": "https://cypro.co.uk/insights/cyber-bulletins/gumtree-data-breach-emails-and-passwords-copied/",
+    "verified": true,
+    "sector": "Technology",
+    "description": "Brytyjski serwis ogłoszeniowy Gumtree poinformował 11 grudnia 2026 r., że zatrzymał nieuprawniony dostęp do części swoich systemów. Skopiowano imiona i nazwiska, adresy e-mail, część numerów telefonów oraz hashe haseł. Dane finansowe nie wyciekły. Firma nie podała, ilu kont to dotyczy. 9 grudnia grupa ransomware N0n wpisała Gumtree na swoją stronę z wyciekami, ale tego nie potwierdzono. Polski Gumtree.pl został zamknięty w 2022 r., więc incydent dotyczy kont w brytyjskim serwisie, w tym Polaków mieszkających w Wielkiej Brytanii. Jeśli dostałeś e-mail od Gumtree o incydencie, zmień hasło, wchodząc na stronę lub do aplikacji samodzielnie, i zmień je też w innych serwisach, gdzie było takie samo. Gumtree zapowiada, że jego komunikaty nie będą zawierać linków do resetu hasła ani logowania."
+  },
+  {
+    "company": "Paymove",
+    "date": "2026-12-11",
+    "type": "wyciek_danych",
+    "source": "paymove.io",
+    "sourceUrl": "https://paymove.io",
+    "verified": true,
+    "sector": "Financial Services",
+    "description": "11 grudnia 2026 r. operator płatności Paymove potwierdził nieautoryzowany dostęp do danych płatników w sklepach i usługach (m.in. parkingowych) obsługiwanych przez jego rozwiązania. Wyciekły: adres e-mail, kwota, nazwa sklepu lub lokalizacja parkingu, numer zamówienia, a przy parkowaniu także numer rejestracyjny pojazdu. Dane kart (numer, CVV, data ważności, PIN) nie zostały naruszone – Paymove ich nie przechowuje, więc nie trzeba zastrzegać karty. Firma zablokowała dostęp, wymieniła klucze i hasła, zgłosiła sprawę do CSIRT KNF, UODO i CBZC i powiadamia poszkodowanych e-mailem – jej wiadomości przychodzą tylko z domeny paymove.io i nie zawierają linków ani załączników. Spodziewaj się fałszywych SMS-ów i maili „od Paymove”, sklepu lub zarządcy parkingu z prawdziwymi danymi transakcji albo Twojego auta, np. o karze za parkowanie, dopłacie czy przedłużeniu postoju. Paymove nigdy nie wysyła wiadomości o karach – nie klikaj, a status płatności sprawdzaj tylko w e-mailowym potwierdzeniu lub na paymove.io, wpisując adres ręcznie. Połączenie numeru rejestracyjnego z lokalizacją parkingu może zdradzić, gdzie pracujesz lub mieszkasz – zwracaj uwagę na swoje auto. Jeśli podałeś dane karty na podejrzanej stronie, od razu dzwoń do banku; podejrzane SMS-y przesyłaj na 8080."
   },
   {
     "company": "Ryanair (operator płatności APEXX)",
@@ -316,6 +266,46 @@
     "sourceUrl": "https://x.com/niebezpiecznik/status/2132096356269383873",
     "verified": true,
     "description": "Nieuprawniony dostęp do platformy z danymi klientów sieci perfumerii. Mogły wyciec imię i nazwisko, dane kontaktowe i inne informacje z profilu klienta. Firma twierdzi, że dane płatnicze i hasła są bezpieczne, ale Niebezpiecznik podaje, że hasła też wyciekły. Jeśli masz konto w Douglas, zmień hasło (i wszędzie tam, gdzie używasz tego samego) i uważaj na maile podszywające się pod sklep."
+  },
+  {
+    "company": "Perfect Blue (perfectblue.pl)",
+    "date": "2026-12-08",
+    "type": "wyciek_danych",
+    "source": "sekurak.pl",
+    "sourceUrl": "https://x.com/Sekurak/status/2134187377644237307",
+    "verified": true,
+    "sector": "Retail & E-Commerce",
+    "description": "Sklep Perfect Blue poinformował, że 8 grudnia 2026 r. wykrył na swoim serwerze nieautoryzowane oprogramowanie. Najwcześniejszy ślad włamania pochodzi z 29 maja 2026 r., więc atakujący mógł mieć dostęp do serwera przez ponad pół roku. Według analizy technicznej złośliwe oprogramowanie mocno obciążało serwer, co wskazuje na koparkę kryptowalut. Sklep zaznacza jednak, że nie może tego jednoznacznie potwierdzić, a więc nie da się wykluczyć, że przy okazji wykradziono dane klientów. Jeśli robiłeś zakupy w Perfect Blue, uważaj na wiadomości e-mail, SMS i WhatsApp podszywające się pod sklep. Nie klikaj w linki do „dopłat” czy „zwrotów”, a jeśli hasło do konta w sklepie było takie samo jak gdzie indziej, zmień je wszędzie."
+  },
+  {
+    "company": "WebWave",
+    "date": "2026-12-07",
+    "type": "wyciek_danych",
+    "source": "tabletowo.pl / Sekurak",
+    "sourceUrl": "https://tabletowo.pl/ataki-hakerskie-na-booking-action-pl",
+    "verified": true,
+    "sector": "Technology",
+    "description": "7 grudnia 2026 r. polski kreator stron internetowych WebWave wykrył incydent bezpieczeństwa w swojej aplikacji: osoba nieuprawniona uzyskała dostęp do panelu administracyjnego i bazy danych, pobrała część danych i zmieniła dane na niektórych kontach. Wyciekły dane do faktury klientów WebWave – nazwa firmy albo imię i nazwisko, adres zamieszkania lub prowadzenia działalności, NIP, numer telefonu i adres e-mail – a w wybranych przypadkach także dane płatnika zapisane w panelu klienta. Jeśli masz stronę na WebWave, zaloguj się (wpisując adres ręcznie), zmień hasło, włącz dostępne zabezpieczenia i sprawdź, czy ktoś nie zmienił danych konta, adresu e-mail, domeny ani danych do faktur. Zmień też hasło wszędzie tam, gdzie używałeś tego samego. Spodziewaj się fałszywych maili i SMS-ów „od WebWave”, rejestratora domen lub „biura rachunkowego” z Twoimi prawdziwymi danymi firmy – np. o nieopłaconej fakturze, wygasającej domenie, blokadzie strony czy konieczności weryfikacji płatności. Nie klikaj linków, płatności sprawdzaj tylko w panelu WebWave, a każdą prośbę o przelew na nowy numer konta potwierdzaj telefonicznie i na Białej liście VAT. Podejrzane SMS-y przesyłaj na 8080."
+  },
+  {
+    "company": "Comarch (BI Point)",
+    "date": "2026-12-07",
+    "type": "wyciek_danych",
+    "source": "bipoint.comarch.pl",
+    "sourceUrl": "https://bipoint.comarch.pl",
+    "verified": true,
+    "sector": "Technology",
+    "description": "Comarch powiadamia część klientów o incydencie w chmurowej platformie analitycznej Comarch BI Point, z której korzystają firmy na Comarch ERP (m.in. Optima). 7 grudnia 2026 r. wykryto i zatrzymano nieuprawniony dostęp – intruz działał w tabelach z danymi o kontrahentach, sprzedaży i zakupach. Comarch nie potwierdził, że dane zostały pobrane, ale nie może tego wykluczyć; serwis jest wyłączony („Usługa jest tymczasowo wyłączona”). Zagrożone obszary to: kontrahenci (nazwa, NIP, e-mail, telefon, adres, opiekun), sprzedaż według kontrahenta, dokumenty sprzedaży (numer, wartość, data, produkt) oraz księgowość – księga handlowa, rejestry VAT, należności, płatności, deklaracje, środki trwałe i magazyn. To idealny materiał do oszustw „na fakturę”: przestępca zna Twoich klientów i dostawców, numery i kwoty faktur. Jeśli Twoja firma używała BI Point, uprzedź księgowość i kontrahentów, że każdą prośbę o zmianę numeru rachunku, „korektę” faktury czy pilną płatność trzeba potwierdzić telefonicznie, na znany wcześniej numer. Sprawdzaj rachunki na Białej liście VAT przed przelewem, zmień hasła do BI Point i powiązanych kont Comarch, a jeśli w danych były informacje o osobach fizycznych (np. jednoosobowych firmach), oceń z IOD obowiązek zgłoszenia do UODO."
+  },
+  {
+    "company": "GreenWay Polska",
+    "date": "2026-12-06",
+    "type": "wyciek_danych",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/ladujesz-elektryka-na-greenway-cyberprzestepcy-nabijaja-rachunek",
+    "verified": true,
+    "sector": "Energy",
+    "description": "Operator stacji ładowania samochodów elektrycznych GreenWay poinformował o przejęciu części kont klientów. Przestępca użył loginów i haseł z innych wycieków (credential stuffing), licząc na to, że ludzie mają jedno hasło w wielu serwisach. Po zalogowaniu uruchamiał ładowanie na partnerskich stacjach za granicą, w roamingu, na koszt właściciela konta. Według GreenWay sesje przerwano wieczorem 6 grudnia 2026 r., zagrożone konta zablokowano, a danych z systemów firmy nie wykradziono. Poszkodowani mają dostać zwrot pieniędzy. Jeśli masz konto GreenWay, sprawdź historię sesji ładowania w aplikacji, ustaw unikalne hasło (najlepiej z menedżera haseł) i nie używaj go nigdzie indziej."
   },
   {
     "company": "KFC / Pizza Hut (AmRest, dostawy Stuart Polska)",
@@ -382,6 +372,16 @@
     "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/dane-sklepu-motoryzacyjnego-zagrozone-iparts-informuje-o-cyberataku",
     "verified": true,
     "description": "Sklep z częściami samochodowymi iParts.pl poinformował, że 1 grudnia 2026 r. osoba nieuprawniona uzyskała dostęp do API serwisu i aplikacji mobilnej Ucando. Według doniesień umożliwiły to słabo zabezpieczone dane uwierzytelniające zapisane w kodzie aplikacji. Wyciekły dane z archiwalnej bazy klientów sprzed 2019 r.: imiona i nazwiska, adresy, adresy e-mail, numery telefonów, a w przypadku firm także nazwy firm i numery NIP. Według sklepu hasła i dane płatnicze nie wyciekły. Jeśli kupowałeś w iParts.pl przed 2019 r., uważaj na e-maile, SMS-y i telefony podszywające się pod sklep, kuriera lub kontrahenta, np. z „fakturą do zapłaty” albo prośbą o dopłatę. Firmy powinny szczególnie uważać na fałszywe faktury i prośby o zmianę numeru konta."
+  },
+  {
+    "company": "Grupa Impel",
+    "date": "2026-11-30",
+    "type": "wyciek_danych",
+    "source": "impel.pl",
+    "sourceUrl": "https://impel.pl/aktualnosci/oswiadczenie-dotyczace-incydentu-cyberbezpieczenstwa/",
+    "verified": true,
+    "sector": "Professional Services",
+    "description": "Grupa Impel – duży polski dostawca usług outsourcingowych (ochrona osób i mienia, sprzątanie, BHP, catering, obsługa techniczna, opieka nad pacjentami) – potwierdziła 10 grudnia 2026 r. incydent cyberbezpieczeństwa: między 30 listopada a 2 grudnia 2026 r. ktoś miał nieuprawniony dostęp do jej infrastruktury IT. Zaatakowane serwery i stacje robocze odizolowano, wymuszono zmianę haseł wszystkich użytkowników i kont systemowych, a sprawę zgłoszono do UODO, CSIRT NASK i organów ścigania. Firma twierdzi, że nie ma informacji o wycieku danych klientów, ale analiza trwa, a osoby i podmioty, których incydent dotyczy, dostały już indywidualne powiadomienia – zakres wykradzionych danych nie jest publicznie znany. Jeśli pracujesz lub pracowałeś w Impelu albo Twoja firma korzysta z jego usług, uważaj na maile, SMS-y i telefony od osób podających się za pracowników Impela – zwłaszcza z prośbą o dane, logowanie, zmianę numeru konta czy pilną płatność. Prośby o przelew na nowy rachunek potwierdzaj telefonicznie na znany wcześniej numer i sprawdzaj na Białej liście VAT. Jeśli dostałeś powiadomienie, że Twoje dane (np. PESEL) mogły wyciec, zastrzeż PESEL w aplikacji mObywatel lub na gov.pl. Podejrzane SMS-y przesyłaj na 8080."
   },
   {
     "company": "Narodowy Instytut Zdrowia Publicznego PZH-PIB",
