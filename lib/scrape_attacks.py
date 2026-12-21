@@ -359,6 +359,10 @@ def main():
     logger.info(f'Wrote {len(merged)} total entries to {ATTACKS_JSON_PATH}')
     print_summary(added, skipped, merged)
 
+    import validate_attacks  # imported here: it imports this module
+    print()
+    validate_attacks.main()
+
 
 if __name__ == '__main__':
     main()
