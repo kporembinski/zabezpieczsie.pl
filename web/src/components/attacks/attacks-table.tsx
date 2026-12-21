@@ -1,5 +1,6 @@
 import { component$, useStore } from "@builder.io/qwik";
 import type { Attack, AttackType } from "~/types/Attack";
+import { DATA_TYPE_LABELS, SENSITIVE_DATA_TYPES, sortDataTypes } from "~/data/attack-labels";
 
 const TYPE_LABELS: Record<AttackType, string> = {
   ransomware: 'Ransomware',
@@ -132,6 +133,19 @@ export default component$((props: { attacks: Attack[] }) => {
                 </p>
                 {attack.description && (
                   <p class="text-sm opacity-70 mt-2">{attack.description}</p>
+                )}
+                {attack.dataTypes && attack.dataTypes.length > 0 && (
+                  <div class="flex flex-wrap items-center gap-1 mt-2">
+                    <span class="text-xs opacity-60 mr-1">Wyciekło:</span>
+                    {sortDataTypes(attack.dataTypes).map((dataType) => (
+                      <span
+                        key={dataType}
+                        class={`badge badge-sm ${SENSITIVE_DATA_TYPES.has(dataType) ? 'badge-error' : 'badge-outline'}`}
+                      >
+                        {DATA_TYPE_LABELS[dataType]}
+                      </span>
+                    ))}
+                  </div>
                 )}
                 <a
                   href={attack.sourceUrl}
