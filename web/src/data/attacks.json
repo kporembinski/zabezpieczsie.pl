@@ -197,6 +197,16 @@
     "description": "Cyberatak na systemy ubezpieczyciela (podejrzaną aktywność wykryto 5 grudnia, atak potwierdzono 8 grudnia). Mogły wyciec imię i nazwisko, PESEL, data urodzenia, numer dowodu osobistego, telefon i e-mail. Zakres danych jest różny dla różnych osób i wciąż ustalany. Firma wyłączyła portal Vienna Life Online i zgłosiła incydent do UODO i CSIRT KNF. Jeśli jesteś klientem Vienna Life, zastrzeż PESEL (w mObywatelu) i dowód osobisty, sprawdź, czy nikt nie wziął na Ciebie kredytu, i uważaj na podejrzane maile, SMS-y i telefony."
   },
   {
+    "company": "OLX",
+    "date": "2026-12-14",
+    "type": "wyciek_danych",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/olx-informuje-o-wycieku-danych-obejmuje-nip-y",
+    "verified": true,
+    "sector": "Technology",
+    "description": "Serwis ogłoszeniowy OLX poinformował użytkowników o wycieku danych. 14 grudnia 2026 r. nieuprawniona osoba uzyskała dostęp do kont OLX i danych przechowywanych w chmurze, a dzień później okazało się, że część danych pobrała. Według OLX wyciekły imiona i nazwiska oraz numery NIP, a na razie nic nie wskazuje na wyciek innych danych. Firma nie podała, ilu użytkowników to dotyczy ani jak doszło do włamania. OLX odciął atakującemu dostęp, wdrożył środki zaradcze i prowadzi audyt. Jeśli sprzedajesz na OLX jako firma, uważaj na fałszywe faktury, wezwania do zapłaty i wiadomości „od OLX” lub „od kupującego” z linkami do „odbioru płatności” czy „weryfikacji konta”. OLX nie wysyła takich linków poza serwisem, nie podawaj w nich danych karty ani kodów BLIK. Sprawdź aktywność na swoim koncie OLX, ustaw unikalne hasło i włącz weryfikację dwuetapową, a podejrzaną aktywność zgłaszaj do OLX."
+  },
+  {
     "company": "Bomba Pizza (bombapizza.pl)",
     "date": "2026-12-14",
     "type": "wyciek_danych",
