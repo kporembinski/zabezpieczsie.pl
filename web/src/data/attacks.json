@@ -1,13 +1,26 @@
 [
   {
+    "company": "QSR24h",
+    "date": "2026-12-20",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/UVNSMjRoQFdhbGxzdHJlZXQ",
+    "verified": false,
+    "sector": "Manufacturing",
+    "group": "Wallstreet",
+    "description": "QSR24h specializes in quality assurance and rework services for the automobile industry, operating 24 hours a day, 365 days a year. Their offerings include sorting, reworking, end-of-line checks, and material logistics, among others, aimed at…",
+    "discovered": "2026-12-20T18:58:21.436625+00:00"
+  },
+  {
     "company": "Carlsberg Polska",
-    "date": "2026-12-19",
+    "date": "2026-12-18",
     "type": "wyciek_danych",
     "source": "cyberdefence24.pl",
     "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/carlsberg-polska-potwierdza-incydent-dotyczacy-danych",
     "verified": true,
     "sector": "Manufacturing",
-    "description": "Carlsberg Polska, producent piwa (m.in. Okocim, Kasztelan, Harnaś), potwierdził w komunikacie z 19 grudnia 2026 r. incydent bezpieczeństwa dotyczący danych części swoich klientów biznesowych. Firma otrzymała sygnały o możliwym wycieku i po analizie potwierdziła problem. Nie wiadomo, kiedy i jak doszło do incydentu, jakie dane wyciekły ani ilu firm to dotyczy, a Carlsberg wyjaśnia jego źródło i zakres. Jeśli Twoja firma współpracuje z Carlsberg Polska (np. sklep, hurtownia, lokal gastronomiczny), uważaj na fałszywe faktury, wezwania do zapłaty i prośby o zmianę numeru konta „od Carlsberga”. Każdą taką prośbę potwierdź telefonicznie pod znanym numerem opiekuna handlowego, a numery rachunków sprawdzaj na białej liście podatników VAT."
+    "description": "Grupa przestępcza Alduin opublikowała 18 grudnia 2026 r. na swojej stronie z wyciekami plik JSONL o rozmiarze ok. 78 MB, który według niej zawiera dane klientów biznesowych Carlsberg Polska, producenta piwa (m.in. Okocim, Kasztelan, Harnaś): imiona i nazwiska, adresy e-mail, numery telefonów i dane handlowe. Dzień później, 19 grudnia, Carlsberg Polska potwierdził w komunikacie incydent dotyczący danych części klientów biznesowych. Firma otrzymała sygnały o możliwym wycieku i po analizie potwierdziła problem. Nie podała, jak doszło do incydentu ani ilu firm dotyczy, a jego źródło i zakres wciąż wyjaśnia. Jeśli Twoja firma współpracuje z Carlsberg Polska (np. sklep, hurtownia, lokal gastronomiczny), uważaj na fałszywe faktury, wezwania do zapłaty i prośby o zmianę numeru konta „od Carlsberga”. Przestępcy znają nazwiska i telefony osób kontaktowych, więc wiadomość lub telefon mogą wyglądać wiarygodnie. Każdą taką prośbę potwierdź pod znanym numerem opiekuna handlowego, a numery rachunków sprawdzaj na białej liście podatników VAT.",
+    "group": "Alduin"
   },
   {
     "company": "FOTC (Fly On The Cloud)",

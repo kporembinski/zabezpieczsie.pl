@@ -1,3 +1,4 @@
+import datetime
 import html
 import json
 import logging
@@ -173,41 +174,73 @@ def load_existing():
         return json.load(f)
 
 
-def merge_and_dedupe(existing, new_entries):
-    by_key = {}
-    for entry in existing + new_entries:
-        by_key[entry_key(entry)] = entry
-    merged = list(by_key.values())
-    merged.sort(key=lambda entry: entry['date'], reverse=True)
-    return merged
+DUPLICATE_WINDOW_DAYS = 7
 
 
 def entry_key(entry):
     return (entry['company'], entry['date'], entry['source'])
 
 
-def print_summary(existing, merged):
-    existing_by_key = {entry_key(entry): entry for entry in existing}
-    added = [entry for entry in merged if entry_key(entry) not in existing_by_key]
-    updated = [
-        entry for entry in merged
-        if entry_key(entry) in existing_by_key and existing_by_key[entry_key(entry)] != entry
-    ]
+def normalize_company(name):
+    return re.sub(r'[^0-9a-ząćęłńóśźż]', '', name.lower())
 
+
+def dates_close(a, b, days=DUPLICATE_WINDOW_DAYS):
+    if len(a) < 10 or len(b) < 10:
+        return a[:7] == b[:7]
+    try:
+        delta = datetime.date.fromisoformat(a[:10]) - datetime.date.fromisoformat(b[:10])
+    except ValueError:
+        return False
+    return abs(delta.days) <= days
+
+
+def find_duplicate(entry, existing):
+    # Same incident already described by hand under another source (e.g. a
+    # ransomware.live listing merged into a news-based entry) - don't re-add it.
+    name = normalize_company(entry['company'])
+    for other in existing:
+        if other['source'] != entry['source'] and normalize_company(other['company']) == name \
+                and dates_close(other['date'], entry['date']):
+            return other
+    return None
+
+
+def merge_and_dedupe(existing, new_entries):
+    # Existing entries win: hand edits (sector, description, merges) survive
+    # re-scraping. Only entries with an unseen key are added.
+    by_key = {entry_key(entry): entry for entry in existing}
+    added, skipped = [], []
+    for entry in new_entries:
+        key = entry_key(entry)
+        if key in by_key:
+            continue
+        duplicate = find_duplicate(entry, existing)
+        if duplicate:
+            skipped.append((entry, duplicate))
+            continue
+        by_key[key] = entry
+        added.append(entry)
+    merged = list(by_key.values())
+    merged.sort(key=lambda entry: entry['date'], reverse=True)
+    return merged, added, skipped
+
+
+def print_summary(added, skipped):
     print()
-    if not added and not updated:
-        print('Brak zmian - nic nowego nie dodano.')
-        return
     if added:
         print(f'Dodano {len(added)} nowych wpisów:')
-        for entry in added:
+        for entry in sorted(added, key=lambda entry: entry['date'], reverse=True):
             group = f" [{entry['group']}]" if entry.get('group') else ''
             print(f"  + {entry['date']}  {entry['company']}  ({entry['source']}{group})")
             print(f"      {entry['sourceUrl']}")
-    if updated:
-        print(f'Zaktualizowano {len(updated)} istniejących wpisów:')
-        for entry in updated:
-            print(f"  ~ {entry['date']}  {entry['company']}  ({entry['source']})")
+    else:
+        print('Brak nowych wpisów.')
+    if skipped:
+        print(f'Pominięto {len(skipped)} prawdopodobnych duplikatów (ten sam incydent jest już opisany):')
+        for entry, duplicate in skipped:
+            print(f"  = {entry['date']}  {entry['company']}  ({entry['source']})"
+                  f"  ~ {duplicate['date']}  {duplicate['company']}  ({duplicate['source']})")
 
 
 def main():
@@ -228,14 +261,14 @@ def main():
     logger.info(f'Found {len(hibp_attacks)} haveibeenpwned.com entries.')
 
     existing = load_existing()
-    merged = merge_and_dedupe(existing, ransomware_attacks + leak_attacks + hibp_attacks)
+    merged, added, skipped = merge_and_dedupe(existing, ransomware_attacks + leak_attacks + hibp_attacks)
 
     with open(ATTACKS_JSON_PATH, 'w', encoding='utf-8') as f:
         json.dump(merged, f, ensure_ascii=False, indent=2)
         f.write('\n')
 
     logger.info(f'Wrote {len(merged)} total entries to {ATTACKS_JSON_PATH}')
-    print_summary(existing, merged)
+    print_summary(added, skipped)
 
 
 if __name__ == '__main__':
