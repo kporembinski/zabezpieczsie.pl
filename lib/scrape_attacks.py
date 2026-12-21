@@ -176,11 +176,38 @@ def load_existing():
 def merge_and_dedupe(existing, new_entries):
     by_key = {}
     for entry in existing + new_entries:
-        key = (entry['company'], entry['date'], entry['source'])
-        by_key[key] = entry
+        by_key[entry_key(entry)] = entry
     merged = list(by_key.values())
     merged.sort(key=lambda entry: entry['date'], reverse=True)
     return merged
+
+
+def entry_key(entry):
+    return (entry['company'], entry['date'], entry['source'])
+
+
+def print_summary(existing, merged):
+    existing_by_key = {entry_key(entry): entry for entry in existing}
+    added = [entry for entry in merged if entry_key(entry) not in existing_by_key]
+    updated = [
+        entry for entry in merged
+        if entry_key(entry) in existing_by_key and existing_by_key[entry_key(entry)] != entry
+    ]
+
+    print()
+    if not added and not updated:
+        print('Brak zmian - nic nowego nie dodano.')
+        return
+    if added:
+        print(f'Dodano {len(added)} nowych wpisów:')
+        for entry in added:
+            group = f" [{entry['group']}]" if entry.get('group') else ''
+            print(f"  + {entry['date']}  {entry['company']}  ({entry['source']}{group})")
+            print(f"      {entry['sourceUrl']}")
+    if updated:
+        print(f'Zaktualizowano {len(updated)} istniejących wpisów:')
+        for entry in updated:
+            print(f"  ~ {entry['date']}  {entry['company']}  ({entry['source']})")
 
 
 def main():
@@ -208,6 +235,7 @@ def main():
         f.write('\n')
 
     logger.info(f'Wrote {len(merged)} total entries to {ATTACKS_JSON_PATH}')
+    print_summary(existing, merged)
 
 
 if __name__ == '__main__':
