@@ -1,5 +1,5 @@
-import { component$, useStore } from "@builder.io/qwik";
-import type { Attack, AttackType } from "~/types/Attack";
+import { $, component$, useStore } from "@builder.io/qwik";
+import type { Attack, AttackType, DataType } from "~/types/Attack";
 import { DATA_TYPE_LABELS, SENSITIVE_DATA_TYPES, sortDataTypes } from "~/data/attack-labels";
 
 const TYPE_LABELS: Record<AttackType, string> = {
@@ -61,38 +61,55 @@ const groupByMonth = (attacks: Attack[]): Group[] => {
 const MONTHS_PER_PAGE = 6;
 
 export default component$((props: { attacks: Attack[] }) => {
-  const filterState = useStore<{ type: 'all' | AttackType; visibleMonths: number }>({
-    type: 'all',
+  const filterState = useStore<{ dataType: 'all' | DataType; visibleMonths: number }>({
+    dataType: 'all',
     visibleMonths: MONTHS_PER_PAGE,
   });
 
   const sorted = [...props.attacks].sort(compareAttacks);
   const filtered = sorted.filter(
-    (attack) => filterState.type === 'all' || attack.type === filterState.type
+    (attack) => filterState.dataType === 'all' || attack.dataTypes?.includes(filterState.dataType)
   );
   const allGroups = groupByMonth(filtered);
   const groups = allGroups.slice(0, filterState.visibleMonths);
   const hasMore = allGroups.length > groups.length;
 
-  const filterButtons: { value: 'all' | AttackType; label: string }[] = [
-    { value: 'all', label: 'Wszystkie' },
-    { value: 'ransomware', label: 'Ransomware' },
-    { value: 'wyciek_danych', label: 'Wyciek danych' },
-  ];
+  const counts = new Map<DataType, number>();
+  for (const attack of props.attacks) {
+    for (const dataType of attack.dataTypes ?? []) {
+      counts.set(dataType, (counts.get(dataType) ?? 0) + 1);
+    }
+  }
+  const filterTypes = sortDataTypes([...counts.keys()].filter((dataType) => dataType !== 'inne'));
+  const selectDataType = $((value: 'all' | DataType) => {
+    filterState.dataType = filterState.dataType === value ? 'all' : value;
+    filterState.visibleMonths = MONTHS_PER_PAGE;
+  });
 
   return (
     <div>
-      <div class="flex gap-2 my-4">
-        {filterButtons.map((button) => (
+      <div class="flex flex-wrap items-center gap-2 my-4">
+        <span class="text-sm opacity-70 mr-1">Co wyciekło:</span>
+        <button
+          class={`btn btn-sm ${filterState.dataType === 'all' ? 'btn-primary' : ''}`}
+          onClick$={() => selectDataType('all')}
+        >
+          Wszystkie
+        </button>
+        {filterTypes.map((dataType) => (
           <button
-            key={button.value}
-            class={`btn btn-sm ${filterState.type === button.value ? 'btn-primary' : ''}`}
-            onClick$={() => {
-              filterState.type = button.value;
-              filterState.visibleMonths = MONTHS_PER_PAGE;
-            }}
+            key={dataType}
+            class={`btn btn-sm ${
+              filterState.dataType === dataType
+                ? 'btn-primary'
+                : SENSITIVE_DATA_TYPES.has(dataType)
+                  ? 'btn-outline btn-error'
+                  : ''
+            }`}
+            aria-pressed={filterState.dataType === dataType}
+            onClick$={() => selectDataType(dataType)}
           >
-            {button.label}
+            {DATA_TYPE_LABELS[dataType]} ({counts.get(dataType)})
           </button>
         ))}
       </div>
