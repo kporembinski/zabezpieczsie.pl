@@ -75,6 +75,42 @@ def translate_sector(sector):
     return translated
 
 
+# HIBP DataClasses -> our dataTypes vocabulary (web/src/types/Attack.ts).
+# 'Passwords' is resolved separately: HIBP doesn't say whether they were hashed.
+HIBP_DATA_CLASSES = {
+    'Names': 'imie_nazwisko',
+    'Email addresses': 'email',
+    'Phone numbers': 'telefon',
+    'Physical addresses': 'adres',
+    'Dates of birth': 'data_urodzenia',
+    'Government issued IDs': 'dowod',
+    'Passport numbers': 'dowod',
+    'Usernames': 'login',
+    'IP addresses': 'ip',
+    'Credit cards': 'karta',
+    'Partial credit card data': 'karta',
+    'Bank account numbers': 'rachunek',
+    'Purchases': 'dane_zamowien',
+    'Health records': 'dane_medyczne',
+}
+PLAINTEXT_PASSWORD_PATTERN = re.compile(r'plain ?text|cracked', re.IGNORECASE)
+# Unresolved Next.js RSC references like "$23" leak into descriptions.
+RSC_REFERENCE_PATTERN = re.compile(r'^\$[0-9a-zA-Z]+$')
+
+
+def hibp_data_types(breach):
+    types = []
+    for data_class in breach.get('DataClasses', []):
+        if data_class == 'Passwords':
+            plain = PLAINTEXT_PASSWORD_PATTERN.search(breach.get('Description') or '')
+            data_type = 'haslo_jawne' if plain else 'haslo_hash'
+        else:
+            data_type = HIBP_DATA_CLASSES.get(data_class, 'inne')
+        if data_type not in types:
+            types.append(data_type)
+    return types
+
+
 # The site's JSON proxy now answers 403 "Endpoint forbidden" to direct calls,
 # but the leak list is server-rendered into the page as a Next.js RSC payload.
 NEXT_F_PUSH_PATTERN = re.compile(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)')
@@ -94,6 +130,8 @@ def strip_html(text):
 
 def sanitize_description(text):
     if not text:
+        return None
+    if RSC_REFERENCE_PATTERN.match(text.strip()):
         return None
     text = ONION_URL_PATTERN.sub('[link ukryty]', text)
     text = ' '.join(text.split())
@@ -203,6 +241,7 @@ def fetch_hibp():
             'source': 'haveibeenpwned.com',
             'sourceUrl': f"https://haveibeenpwned.com/PwnedWebsites#{breach['Name']}",
             'verified': bool(breach['IsVerified']),
+            'dataTypes': hibp_data_types(breach),
         }
         description = sanitize_description(strip_html(breach.get('Description')))
         if description:
@@ -270,7 +309,7 @@ def merge_and_dedupe(existing, new_entries):
     return merged, added, skipped
 
 
-def print_summary(added, skipped):
+def print_summary(added, skipped, merged):
     print()
     if added:
         print(f'Dodano {len(added)} nowych wpisów:')
@@ -285,6 +324,12 @@ def print_summary(added, skipped):
         for entry, duplicate in skipped:
             print(f"  = {entry['date']}  {entry['company']}  ({entry['source']})"
                   f"  ~ {duplicate['date']}  {duplicate['company']}  ({duplicate['source']})")
+    no_data_types = [e for e in merged if e['type'] == 'wyciek_danych' and 'dataTypes' not in e]
+    if no_data_types:
+        print(f'UWAGA: {len(no_data_types)} wycieków bez dataTypes - uzupełnij ręcznie'
+              f' (pusta lista [] = zakres nieustalony):')
+        for entry in no_data_types:
+            print(f"  ! {entry['date']}  {entry['company']}  ({entry['source']})")
 
 
 def main():
@@ -312,7 +357,7 @@ def main():
         f.write('\n')
 
     logger.info(f'Wrote {len(merged)} total entries to {ATTACKS_JSON_PATH}')
-    print_summary(added, skipped)
+    print_summary(added, skipped, merged)
 
 
 if __name__ == '__main__':

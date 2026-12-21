@@ -3049,7 +3049,6 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "$23",
     "dataTypes": [
       "login",
       "haslo_jawne"
