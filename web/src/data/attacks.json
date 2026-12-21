@@ -7,7 +7,16 @@
     "sourceUrl": "https://cyberfolks.pl/kontakt/",
     "verified": true,
     "sector": "Technology",
-    "description": "Drugi w grudniu incydent u hostingodawcy cyberFolks. 20 grudnia 2026 r. o 11:54 firma wykryła nieuprawniony dostęp do swojej infrastruktury, a atakujący miał go co najmniej od 00:42 tej nocy. Według cyberFolks była to celowa akcja z użyciem ofensywnych narzędzi AI, a jej prawdopodobnym celem było przejęcie stron www klientów, czemu zapobiegnięto. Atakujący mógł przejrzeć i pobrać dane klientów: identyfikator konta, login do hostingu, rodzaj usługi, imię i nazwisko, e-mail, telefon i adres, a przy kontach firmowych także nazwę firmy, NIP i REGON. Nie ma dowodów, że dane skopiowano. PESEL, dane dowodu osobistego i dane kart nie wyciekły. Firma zgłasza sprawę do UODO i zgłosiła ją do CSIRT NASK. Jeśli masz usługi w cyberFolks, uważaj na maile, SMS-y i telefony „od cyberFolks”, np. o odnowieniu domeny lub zaległej płatności, sprawdzaj dokładnie domenę nadawcy i loguj się do panelu, wpisując adres samodzielnie. Płatności sprawdzaj w Panelu Klienta i włącz tam kod antyphishingowy, którym firma podpisuje swoje maile. Każdą prośbę o zmianę numeru konta lub nietypową fakturę potwierdź pod znanym numerem."
+    "description": "Drugi w grudniu incydent u hostingodawcy cyberFolks. 20 grudnia 2026 r. o 11:54 firma wykryła nieuprawniony dostęp do swojej infrastruktury, a atakujący miał go co najmniej od 00:42 tej nocy. Według cyberFolks była to celowa akcja z użyciem ofensywnych narzędzi AI, a jej prawdopodobnym celem było przejęcie stron www klientów, czemu zapobiegnięto. Atakujący mógł przejrzeć i pobrać dane klientów: identyfikator konta, login do hostingu, rodzaj usługi, imię i nazwisko, e-mail, telefon i adres, a przy kontach firmowych także nazwę firmy, NIP i REGON. Nie ma dowodów, że dane skopiowano. PESEL, dane dowodu osobistego i dane kart nie wyciekły. Firma zgłasza sprawę do UODO i zgłosiła ją do CSIRT NASK. Jeśli masz usługi w cyberFolks, uważaj na maile, SMS-y i telefony „od cyberFolks”, np. o odnowieniu domeny lub zaległej płatności, sprawdzaj dokładnie domenę nadawcy i loguj się do panelu, wpisując adres samodzielnie. Płatności sprawdzaj w Panelu Klienta i włącz tam kod antyphishingowy, którym firma podpisuje swoje maile. Każdą prośbę o zmianę numeru konta lub nietypową fakturę potwierdź pod znanym numerem.",
+    "dataTypes": [
+      "login",
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "adres",
+      "nip",
+      "regon"
+    ]
   },
   {
     "company": "QSR24h",
@@ -30,7 +39,13 @@
     "verified": true,
     "sector": "Manufacturing",
     "description": "Grupa przestępcza Alduin opublikowała 18 grudnia 2026 r. na swojej stronie z wyciekami plik JSONL o rozmiarze ok. 78 MB, który według niej zawiera dane klientów biznesowych Carlsberg Polska, producenta piwa (m.in. Okocim, Kasztelan, Harnaś): imiona i nazwiska, adresy e-mail, numery telefonów i dane handlowe. Dzień później, 19 grudnia, Carlsberg Polska potwierdził w komunikacie incydent dotyczący danych części klientów biznesowych. Firma otrzymała sygnały o możliwym wycieku i po analizie potwierdziła problem. Nie podała, jak doszło do incydentu ani ilu firm dotyczy, a jego źródło i zakres wciąż wyjaśnia. Jeśli Twoja firma współpracuje z Carlsberg Polska (np. sklep, hurtownia, lokal gastronomiczny), uważaj na fałszywe faktury, wezwania do zapłaty i prośby o zmianę numeru konta „od Carlsberga”. Przestępcy znają nazwiska i telefony osób kontaktowych, więc wiadomość lub telefon mogą wyglądać wiarygodnie. Każdą taką prośbę potwierdź pod znanym numerem opiekuna handlowego, a numery rachunków sprawdzaj na białej liście podatników VAT.",
-    "group": "Alduin"
+    "group": "Alduin",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "inne"
+    ]
   },
   {
     "company": "FOTC (Fly On The Cloud)",
@@ -40,7 +55,15 @@
     "sourceUrl": "https://fotc.com/",
     "verified": true,
     "sector": "Technology",
-    "description": "Wrocławska firma FOTC, partner Google Cloud i Google Workspace, poinformowała klientów o incydencie w Panelu Klienta FOTC. 18 grudnia 2026 r. między 16:22 a 17:12 atakujący, według firmy masowo i z użyciem zautomatyzowanych narzędzi AI, dostał się do danych zapisanych w panelu. Zablokowano wtedy jedno konto administracyjne. Wyciekły dane firm (nazwa, NIP, domena, kontaktowy e-mail) oraz dane użytkowników: imiona i nazwiska, loginy, e-maile, telefony i stanowiska, a także dane z zaproszeń i wniosków, w tym adresy i e-maile do faktur. Hasła nie wyciekły. Części użytkowników wysłano e-maile o resecie hasła; FOTC dezaktywowało linki z tych wiadomości, a panel jest czasowo wyłączony. Jeśli Twoja firma korzysta z usług FOTC, spodziewaj się phishingu podszywającego się pod FOTC lub Google, nie klikaj linków do „resetu hasła” i sprawdzaj adres strony przed zalogowaniem. Każdą prośbę o zmianę numeru konta lub nietypowy przelew potwierdź telefonicznie pod znanym numerem, a numery rachunków sprawdzaj na białej liście podatników VAT."
+    "description": "Wrocławska firma FOTC, partner Google Cloud i Google Workspace, poinformowała klientów o incydencie w Panelu Klienta FOTC. 18 grudnia 2026 r. między 16:22 a 17:12 atakujący, według firmy masowo i z użyciem zautomatyzowanych narzędzi AI, dostał się do danych zapisanych w panelu. Zablokowano wtedy jedno konto administracyjne. Wyciekły dane firm (nazwa, NIP, domena, kontaktowy e-mail) oraz dane użytkowników: imiona i nazwiska, loginy, e-maile, telefony i stanowiska, a także dane z zaproszeń i wniosków, w tym adresy i e-maile do faktur. Hasła nie wyciekły. Części użytkowników wysłano e-maile o resecie hasła; FOTC dezaktywowało linki z tych wiadomości, a panel jest czasowo wyłączony. Jeśli Twoja firma korzysta z usług FOTC, spodziewaj się phishingu podszywającego się pod FOTC lub Google, nie klikaj linków do „resetu hasła” i sprawdzaj adres strony przed zalogowaniem. Każdą prośbę o zmianę numeru konta lub nietypowy przelew potwierdź telefonicznie pod znanym numerem, a numery rachunków sprawdzaj na białej liście podatników VAT.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "adres",
+      "nip",
+      "login"
+    ]
   },
   {
     "company": "Vorwerk Portugal (Thermomix)",
@@ -50,7 +73,13 @@
     "sourceUrl": "https://www.fakt.pl/pieniadze/thermomix-wyciekly-dane-klientow-vorwerk-jakie-informacje-skradziono/13f8615",
     "verified": true,
     "sector": "Manufacturing",
-    "description": "Vorwerk, producent Thermomiksa, potwierdził cyberatak na swoją portugalską spółkę. Ktoś bez uprawnień dostał się do lokalnej aplikacji komputerowej Vorwerk Portugal, skopiował z niej dane i je opublikował. Według firmy chodzi o imiona i nazwiska, adresy zamieszkania, adresy e-mail i numery telefonów klientów, a także dane przedstawicieli handlowych. Portugalski dziennik Correio da Manhã pisze o 4,68 mln rekordów i danych o transakcjach, ale firma tych informacji nie potwierdziła. Na razie nic nie wskazuje, żeby incydent objął polskich klientów, a śledztwo trwa. Klienci Thermomiksa powinni uważać na nieoczekiwane SMS-y, e-maile i telefony „od Vorwerk”, nie klikać nieznanych linków, nie podawać haseł, kodów ani danych finansowych, zmienić hasło do Cookidoo, jeśli używają go też gdzie indziej, i włączyć weryfikację dwuetapową."
+    "description": "Vorwerk, producent Thermomiksa, potwierdził cyberatak na swoją portugalską spółkę. Ktoś bez uprawnień dostał się do lokalnej aplikacji komputerowej Vorwerk Portugal, skopiował z niej dane i je opublikował. Według firmy chodzi o imiona i nazwiska, adresy zamieszkania, adresy e-mail i numery telefonów klientów, a także dane przedstawicieli handlowych. Portugalski dziennik Correio da Manhã pisze o 4,68 mln rekordów i danych o transakcjach, ale firma tych informacji nie potwierdziła. Na razie nic nie wskazuje, żeby incydent objął polskich klientów, a śledztwo trwa. Klienci Thermomiksa powinni uważać na nieoczekiwane SMS-y, e-maile i telefony „od Vorwerk”, nie klikać nieznanych linków, nie podawać haseł, kodów ani danych finansowych, zmienić hasło do Cookidoo, jeśli używają go też gdzie indziej, i włączyć weryfikację dwuetapową.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "adres",
+      "email",
+      "telefon"
+    ]
   },
   {
     "company": "Triverna.pl",
@@ -60,7 +89,11 @@
     "sourceUrl": "https://www.triverna.pl/",
     "verified": true,
     "sector": "Retail & E-Commerce",
-    "description": "Serwis rezerwacji hoteli Triverna.pl poinformował klientów o ataku hakerskim, który według firmy był wspomagany narzędziami AI. 16 grudnia 2026 r. nieuprawniona osoba uzyskała dostęp do części danych o rezerwacjach i je skopiowała. Wykorzystaną podatność usunięto 18 grudnia. Wykradzione dane już posłużyły do wysyłki fałszywych wiadomości przez WhatsApp – oszuści, znając szczegóły rezerwacji, podszywają się pod serwis lub hotel. Jeśli rezerwowałeś przez Triverna.pl, nie klikaj w linki i nie dokonuj żadnych dopłat ani „potwierdzeń płatności” na prośbę z WhatsAppa, SMS-a czy e-maila. Status rezerwacji sprawdzaj samodzielnie na stronie serwisu lub bezpośrednio w hotelu, a podejrzane wiadomości zgłaszaj na incydent.cert.pl lub SMS-em pod 8080."
+    "description": "Serwis rezerwacji hoteli Triverna.pl poinformował klientów o ataku hakerskim, który według firmy był wspomagany narzędziami AI. 16 grudnia 2026 r. nieuprawniona osoba uzyskała dostęp do części danych o rezerwacjach i je skopiowała. Wykorzystaną podatność usunięto 18 grudnia. Wykradzione dane już posłużyły do wysyłki fałszywych wiadomości przez WhatsApp – oszuści, znając szczegóły rezerwacji, podszywają się pod serwis lub hotel. Jeśli rezerwowałeś przez Triverna.pl, nie klikaj w linki i nie dokonuj żadnych dopłat ani „potwierdzeń płatności” na prośbę z WhatsAppa, SMS-a czy e-maila. Status rezerwacji sprawdzaj samodzielnie na stronie serwisu lub bezpośrednio w hotelu, a podejrzane wiadomości zgłaszaj na incydent.cert.pl lub SMS-em pod 8080.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "dane_zamowien"
+    ]
   },
   {
     "company": "Pepper.pl",
@@ -70,7 +103,12 @@
     "sourceUrl": "https://www.pepper.pl/",
     "verified": true,
     "sector": "Technology",
-    "description": "Serwis z okazjami Pepper.pl poinformował użytkowników o włamaniu do części swoich systemów. Atakujący dostał się do nich w nocy z 3 na 4 grudnia 2026 r. przez narzędzie zewnętrznego dostawcy używane wewnętrznie przez firmę i mógł skopiować dane z bazy użytkowników. Incydent wykryto dopiero 16 grudnia podczas audytu bezpieczeństwa. Wyciec mogły nazwy użytkowników, adresy e-mail, wewnętrzne ID, hashe haseł, a w części przypadków data rejestracji. Hasła nie wyciekły jawnym tekstem, ale słabe i popularne hasła da się odgadnąć z hasha. Firma wyłączyła narzędzie, zmieniła hasła i klucze dostępu do systemów i zgłosiła sprawę do bawarskiego organu ochrony danych (BayLDA). Jeśli masz konto na Pepper.pl, zmień hasło (awatar → Ustawienia → Profil → Zmień hasło), a jeśli używałeś tego samego hasła gdzie indziej – zmień je również tam. Spodziewaj się phishingu podszywającego się pod Pepper.pl – serwis nigdy nie prosi o hasło, dane płatnicze, instalację programów ani udostępnienie ekranu."
+    "description": "Serwis z okazjami Pepper.pl poinformował użytkowników o włamaniu do części swoich systemów. Atakujący dostał się do nich w nocy z 3 na 4 grudnia 2026 r. przez narzędzie zewnętrznego dostawcy używane wewnętrznie przez firmę i mógł skopiować dane z bazy użytkowników. Incydent wykryto dopiero 16 grudnia podczas audytu bezpieczeństwa. Wyciec mogły nazwy użytkowników, adresy e-mail, wewnętrzne ID, hashe haseł, a w części przypadków data rejestracji. Hasła nie wyciekły jawnym tekstem, ale słabe i popularne hasła da się odgadnąć z hasha. Firma wyłączyła narzędzie, zmieniła hasła i klucze dostępu do systemów i zgłosiła sprawę do bawarskiego organu ochrony danych (BayLDA). Jeśli masz konto na Pepper.pl, zmień hasło (awatar → Ustawienia → Profil → Zmień hasło), a jeśli używałeś tego samego hasła gdzie indziej – zmień je również tam. Spodziewaj się phishingu podszywającego się pod Pepper.pl – serwis nigdy nie prosi o hasło, dane płatnicze, instalację programów ani udostępnienie ekranu.",
+    "dataTypes": [
+      "login",
+      "email",
+      "haslo_hash"
+    ]
   },
   {
     "company": "Flaconi.pl",
@@ -80,7 +118,12 @@
     "sourceUrl": "https://www.yotpo.com/blog/notice-of-security-incident",
     "verified": true,
     "sector": "Retail",
-    "description": "Perfumeria internetowa Flaconi.pl poinformowała klientów o incydencie u swojego dostawcy – firmy Yotpo (opinie klientów i program lojalnościowy). Według Yotpo ktoś nieuprawniony dostał się do jej wewnętrznego systemu i pobrał z niego dane. Mogły wyciec imiona i nazwiska, adresy e-mail, kraj zakupu oraz szczegóły zamówień i kupionych produktów. Dane płatnicze i hasła do kont nie wyciekły, a systemy samego sklepu nie zostały naruszone. Flaconi zgłosiło sprawę do organu ochrony danych i dodatkowo zabezpieczyło dostęp do zamówień – sam e-mail i numer zamówienia już nie wystarczą, by zobaczyć szczegóły. Jeśli kupowałeś we Flaconi, spodziewaj się fałszywych maili i SMS-ów z prawdziwymi szczegółami Twoich zamówień. Sklep pisze tylko z adresów @flaconi.pl i @flaconi.com i nigdy nie prosi o hasło ani dane płatnicze – nie klikaj w linki ani załączniki, a zamówienie sprawdzaj w aplikacji lub wpisując adres sklepu ręcznie. Dla bezpieczeństwa zmień hasło, zwłaszcza jeśli używasz go też gdzie indziej. Podejrzane SMS-y przesyłaj na 8080."
+    "description": "Perfumeria internetowa Flaconi.pl poinformowała klientów o incydencie u swojego dostawcy – firmy Yotpo (opinie klientów i program lojalnościowy). Według Yotpo ktoś nieuprawniony dostał się do jej wewnętrznego systemu i pobrał z niego dane. Mogły wyciec imiona i nazwiska, adresy e-mail, kraj zakupu oraz szczegóły zamówień i kupionych produktów. Dane płatnicze i hasła do kont nie wyciekły, a systemy samego sklepu nie zostały naruszone. Flaconi zgłosiło sprawę do organu ochrony danych i dodatkowo zabezpieczyło dostęp do zamówień – sam e-mail i numer zamówienia już nie wystarczą, by zobaczyć szczegóły. Jeśli kupowałeś we Flaconi, spodziewaj się fałszywych maili i SMS-ów z prawdziwymi szczegółami Twoich zamówień. Sklep pisze tylko z adresów @flaconi.pl i @flaconi.com i nigdy nie prosi o hasło ani dane płatnicze – nie klikaj w linki ani załączniki, a zamówienie sprawdzaj w aplikacji lub wpisując adres sklepu ręcznie. Dla bezpieczeństwa zmień hasło, zwłaszcza jeśli używasz go też gdzie indziej. Podejrzane SMS-y przesyłaj na 8080.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "dane_zamowien"
+    ]
   },
   {
     "company": "Edenred",
@@ -90,7 +133,8 @@
     "sourceUrl": "https://x.com/Sekurak/status/2133849896394309827",
     "verified": true,
     "sector": "Financial Services",
-    "description": "Edenred, dostawca kart płatniczych i bonów, na które wiele polskich firm wypłaca pracownikom premie i świadczenia, poinformował o krytycznym incydencie w swoim systemie płatności. Według globalnego komunikatu firmy ktoś bez uprawnień dostał się do części systemów obsługujących przetwarzanie faktur i płatności oraz integracje z partnerami. Systemy wyłączono, a firma sprawdza, czy naruszono dane osobowe i dane kart. Niebezpiecznik dostał zgłoszenie o obciążeniu nowej, nigdzie nieużywanej karty cyfrowej Edenred, co wskazuje na problem po stronie infrastruktury. Polski oddział zapewnia, że systemy działają normalnie, nie trzeba blokować kart i na razie nie stwierdzono wycieku danych osobowych. Jeśli masz kartę Edenred, sprawdź historię transakcji, a w razie podejrzanych obciążeń zablokuj kartę i zgłoś reklamację. Uważaj na SMS-y i e-maile „od Edenred” z linkami do „odblokowania” lub „weryfikacji” karty."
+    "description": "Edenred, dostawca kart płatniczych i bonów, na które wiele polskich firm wypłaca pracownikom premie i świadczenia, poinformował o krytycznym incydencie w swoim systemie płatności. Według globalnego komunikatu firmy ktoś bez uprawnień dostał się do części systemów obsługujących przetwarzanie faktur i płatności oraz integracje z partnerami. Systemy wyłączono, a firma sprawdza, czy naruszono dane osobowe i dane kart. Niebezpiecznik dostał zgłoszenie o obciążeniu nowej, nigdzie nieużywanej karty cyfrowej Edenred, co wskazuje na problem po stronie infrastruktury. Polski oddział zapewnia, że systemy działają normalnie, nie trzeba blokować kart i na razie nie stwierdzono wycieku danych osobowych. Jeśli masz kartę Edenred, sprawdź historię transakcji, a w razie podejrzanych obciążeń zablokuj kartę i zgłoś reklamację. Uważaj na SMS-y i e-maile „od Edenred” z linkami do „odblokowania” lub „weryfikacji” karty.",
+    "dataTypes": []
   },
   {
     "company": "Faktura.pl",
@@ -100,7 +144,14 @@
     "sourceUrl": "https://www.faktura.pl/",
     "verified": true,
     "sector": "Technology",
-    "description": "Serwis do wystawiania faktur Faktura.pl poinformował o incydencie bezpieczeństwa. 17 grudnia 2026 r. wykryto i usunięto błąd, który pozwolił nieuprawnionej osobie pobrać część dokumentów z serwisu – 94% pobranych plików pochodziło z lat 2008–2022. Według firmy incydent nie objął faktur z 2026 r., haseł, danych kart płatniczych ani certyfikatów KSeF. Faktury zawierają jednak dane kontrahentów, adresy, numery NIP i rachunków bankowych, co ułatwia oszustwa na „zmianę numeru konta” i podszywanie się pod kontrahentów. Poszkodowani użytkownicy dostali e-mail ze szczegółami – jeśli adres podany przy rejestracji już nie istnieje, wiadomość mogła nie dotrzeć. Uważaj na wiadomości o rzekomych zaległych płatnościach lub zmianie rachunku i weryfikuj je telefonicznie u kontrahenta. Pytania można kierować pod numer +48 732 142 147."
+    "description": "Serwis do wystawiania faktur Faktura.pl poinformował o incydencie bezpieczeństwa. 17 grudnia 2026 r. wykryto i usunięto błąd, który pozwolił nieuprawnionej osobie pobrać część dokumentów z serwisu – 94% pobranych plików pochodziło z lat 2008–2022. Według firmy incydent nie objął faktur z 2026 r., haseł, danych kart płatniczych ani certyfikatów KSeF. Faktury zawierają jednak dane kontrahentów, adresy, numery NIP i rachunków bankowych, co ułatwia oszustwa na „zmianę numeru konta” i podszywanie się pod kontrahentów. Poszkodowani użytkownicy dostali e-mail ze szczegółami – jeśli adres podany przy rejestracji już nie istnieje, wiadomość mogła nie dotrzeć. Uważaj na wiadomości o rzekomych zaległych płatnościach lub zmianie rachunku i weryfikuj je telefonicznie u kontrahenta. Pytania można kierować pod numer +48 732 142 147.",
+    "dataTypes": [
+      "dokumenty",
+      "imie_nazwisko",
+      "adres",
+      "nip",
+      "rachunek"
+    ]
   },
   {
     "company": "Ministerstwo Finansów i Gospodarki (dane.biznes.gov.pl)",
@@ -110,7 +161,13 @@
     "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-dane-z-rzadowego-systemu-danebiznesgovpl",
     "verified": true,
     "sector": "Government & Defense",
-    "description": "17 grudnia 2026 r. Minister Finansów i Gospodarki, administrator danych w Hurtowni Danych rządowego serwisu dane.biznes.gov.pl, zaczął wysyłać komunikaty o naruszeniu ochrony danych osobowych: osoby nieuprawnione uzyskały część powiadomień wysyłanych przez system Hurtowni Danych. Mogły w nich być imiona i nazwiska, numery PESEL, adresy e-mail oraz tokeny dostępu do Hurtowni Danych. Nie podano, ile osób to dotyczy ani jak doszło do wycieku. Osoby, których sprawa dotyczy, mają dostać wiadomość z komunikatem – i właśnie dlatego spodziewaj się też fałszywych maili „z ministerstwa” lub „z biznes.gov.pl” z prośbą o zalogowanie się, „odnowienie tokenu” czy zapłatę. Nie klikaj w linki z takich wiadomości, wchodź na dane.biznes.gov.pl wpisując adres ręcznie. Jeśli korzystasz z Hurtowni Danych, unieważnij i wygeneruj na nowo swoje tokeny dostępu. Zastrzeż PESEL w aplikacji mObywatel, obserwuj BIK pod kątem wniosków kredytowych na Twoje dane, a podejrzane SMS-y przesyłaj na 8080."
+    "description": "17 grudnia 2026 r. Minister Finansów i Gospodarki, administrator danych w Hurtowni Danych rządowego serwisu dane.biznes.gov.pl, zaczął wysyłać komunikaty o naruszeniu ochrony danych osobowych: osoby nieuprawnione uzyskały część powiadomień wysyłanych przez system Hurtowni Danych. Mogły w nich być imiona i nazwiska, numery PESEL, adresy e-mail oraz tokeny dostępu do Hurtowni Danych. Nie podano, ile osób to dotyczy ani jak doszło do wycieku. Osoby, których sprawa dotyczy, mają dostać wiadomość z komunikatem – i właśnie dlatego spodziewaj się też fałszywych maili „z ministerstwa” lub „z biznes.gov.pl” z prośbą o zalogowanie się, „odnowienie tokenu” czy zapłatę. Nie klikaj w linki z takich wiadomości, wchodź na dane.biznes.gov.pl wpisując adres ręcznie. Jeśli korzystasz z Hurtowni Danych, unieważnij i wygeneruj na nowo swoje tokeny dostępu. Zastrzeż PESEL w aplikacji mObywatel, obserwuj BIK pod kątem wniosków kredytowych na Twoje dane, a podejrzane SMS-y przesyłaj na 8080.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "pesel",
+      "email",
+      "inne"
+    ]
   },
   {
     "company": "Axpo Polska",
@@ -120,7 +177,8 @@
     "sourceUrl": "https://www.axpo.com/pl/pl.html",
     "verified": true,
     "sector": "Energy",
-    "description": "Kolejna w grudniu 2026 r. spółka energetyczna z incydentem: Axpo Polska – od 25 lat na polskim rynku, jeden z największych niezależnych odbiorców zielonej energii i sprzedawca prądu i gazu dla biznesu – potwierdziła, że padła ofiarą cyberataku, który dotknął kilka spółek grupy Axpo w różnych krajach. Firma powiadomiła właściwe organy i wyjaśnia okoliczności; dostawy energii elektrycznej i gazu odbywają się bez zakłóceń. Nie podano, czy wyciekły dane klientów. Prewencyjnie Axpo Polska usunęła linki do płatności z wysyłanych e-maili z rozliczeniami, które dotąd były ich standardowym elementem. Jeśli Twoja firma jest klientem Axpo, każdy e-mail „od Axpo” z linkiem do zapłaty traktuj jako oszustwo. Nie klikaj, płać wyłącznie na numer rachunku z faktury lub umowy, a każdą prośbę o zmianę numeru konta czy pilną dopłatę potwierdzaj telefonicznie u swojego opiekuna, na numer, który już znasz. Uprzedź o tym dział księgowości."
+    "description": "Kolejna w grudniu 2026 r. spółka energetyczna z incydentem: Axpo Polska – od 25 lat na polskim rynku, jeden z największych niezależnych odbiorców zielonej energii i sprzedawca prądu i gazu dla biznesu – potwierdziła, że padła ofiarą cyberataku, który dotknął kilka spółek grupy Axpo w różnych krajach. Firma powiadomiła właściwe organy i wyjaśnia okoliczności; dostawy energii elektrycznej i gazu odbywają się bez zakłóceń. Nie podano, czy wyciekły dane klientów. Prewencyjnie Axpo Polska usunęła linki do płatności z wysyłanych e-maili z rozliczeniami, które dotąd były ich standardowym elementem. Jeśli Twoja firma jest klientem Axpo, każdy e-mail „od Axpo” z linkiem do zapłaty traktuj jako oszustwo. Nie klikaj, płać wyłącznie na numer rachunku z faktury lub umowy, a każdą prośbę o zmianę numeru konta czy pilną dopłatę potwierdzaj telefonicznie u swojego opiekuna, na numer, który już znasz. Uprzedź o tym dział księgowości.",
+    "dataTypes": []
   },
   {
     "company": "TAURON Sprzedaż / TAURON Sprzedaż GZE",
@@ -130,7 +188,8 @@
     "sourceUrl": "https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze",
     "verified": true,
     "sector": "Energy",
-    "description": "17 grudnia 2026 r. TAURON Sprzedaż i TAURON Sprzedaż GZE poinformowały o incydencie cyberbezpieczeństwa, który może dotyczyć danych, w tym danych osobowych klientów. Według dotychczasowych ustaleń mogło dojść do nieuprawnionego pozyskania danych osobowych znacznej części bazy klientów – spółka nie podała jeszcze, jakie dokładnie dane wyciekły ani ilu osób to dotyczy. Wprowadzono dodatkowe zabezpieczenia i ograniczono dostęp do części funkcji systemów (niektóre serwisy obsługi klienta mogą być czasowo niedostępne), a incydent zgłoszono do CSIRT i UODO. Klienci, których dane faktycznie wyciekły, mają zostać o tym powiadomieni. Jeśli jesteś klientem Taurona, spodziewaj się wiarygodnych SMS-ów i maili „od Taurona” – o niedopłacie, „groźbie odcięcia prądu”, zwrocie nadpłaty czy konieczności „aktualizacji danych” w eBOK – a także telefonów od fałszywych konsultantów. Nie klikaj w linki i nie podawaj danych logowania ani karty; płać wyłącznie na numer konta z faktury i sprawdzaj informacje na oficjalnej stronie tauron.pl. Zmień hasło do eBOK (i wszędzie tam, gdzie używałeś tego samego), rozważ zastrzeżenie numeru PESEL w aplikacji mObywatel, a podejrzane SMS-y przesyłaj na 8080."
+    "description": "17 grudnia 2026 r. TAURON Sprzedaż i TAURON Sprzedaż GZE poinformowały o incydencie cyberbezpieczeństwa, który może dotyczyć danych, w tym danych osobowych klientów. Według dotychczasowych ustaleń mogło dojść do nieuprawnionego pozyskania danych osobowych znacznej części bazy klientów – spółka nie podała jeszcze, jakie dokładnie dane wyciekły ani ilu osób to dotyczy. Wprowadzono dodatkowe zabezpieczenia i ograniczono dostęp do części funkcji systemów (niektóre serwisy obsługi klienta mogą być czasowo niedostępne), a incydent zgłoszono do CSIRT i UODO. Klienci, których dane faktycznie wyciekły, mają zostać o tym powiadomieni. Jeśli jesteś klientem Taurona, spodziewaj się wiarygodnych SMS-ów i maili „od Taurona” – o niedopłacie, „groźbie odcięcia prądu”, zwrocie nadpłaty czy konieczności „aktualizacji danych” w eBOK – a także telefonów od fałszywych konsultantów. Nie klikaj w linki i nie podawaj danych logowania ani karty; płać wyłącznie na numer konta z faktury i sprawdzaj informacje na oficjalnej stronie tauron.pl. Zmień hasło do eBOK (i wszędzie tam, gdzie używałeś tego samego), rozważ zastrzeżenie numeru PESEL w aplikacji mObywatel, a podejrzane SMS-y przesyłaj na 8080.",
+    "dataTypes": []
   },
   {
     "company": "ORLEN",
@@ -150,7 +209,11 @@
     "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/bookingcom-ostrzega-przed-wyciekiem-selfie-i-danych-z-paszportow",
     "verified": true,
     "sector": "Technology",
-    "description": "Od 16 grudnia 2026 r. Booking.com powiadamia część użytkowników o wycieku danych z systemów zewnętrznego dostawcy usług weryfikacji tożsamości. Booking.com nie podał jego nazwy, a jego własne systemy według firmy nie zostały naruszone. Mogły wyciec dane z dokumentów tożsamości (paszportów i dowodów osobistych), zdjęcia przesłane przy weryfikacji, w tym selfie, oraz wyniki weryfikacji. Nie wiadomo, ilu osób to dotyczy ani czy wśród nich są Polacy. Francuski serwis Cyberattaque.org wiąże sprawę z izraelską firmą AU10TIX, która 5 grudnia potwierdziła włamanie wykryte 25 listopada (z tego samego powodu Saxo Bank ostrzegał swoich klientów), ale nie zostało to publicznie potwierdzone. Numeru dokumentu ani twarzy nie zmienisz jak hasła, więc jeśli weryfikowałeś tożsamość w Booking.com, sprawdź powiadomienie wyłącznie w aplikacji lub na koncie Booking.com, a nie przez link z maila. Spodziewaj się wiadomości z prośbą o „ponowną weryfikację tożsamości”, ponowne przesłanie dokumentu lub dopłatę – nie klikaj i niczego nie wysyłaj. Zastrzeż dowód osobisty w mObywatelu lub w banku (System DOKUMENTY ZASTRZEŻONE), zastrzeż PESEL, obserwuj BIK pod kątem wniosków kredytowych na Twoje dane, a w razie użycia dokumentu przez oszustów zgłoś sprawę na policję."
+    "description": "Od 16 grudnia 2026 r. Booking.com powiadamia część użytkowników o wycieku danych z systemów zewnętrznego dostawcy usług weryfikacji tożsamości. Booking.com nie podał jego nazwy, a jego własne systemy według firmy nie zostały naruszone. Mogły wyciec dane z dokumentów tożsamości (paszportów i dowodów osobistych), zdjęcia przesłane przy weryfikacji, w tym selfie, oraz wyniki weryfikacji. Nie wiadomo, ilu osób to dotyczy ani czy wśród nich są Polacy. Francuski serwis Cyberattaque.org wiąże sprawę z izraelską firmą AU10TIX, która 5 grudnia potwierdziła włamanie wykryte 25 listopada (z tego samego powodu Saxo Bank ostrzegał swoich klientów), ale nie zostało to publicznie potwierdzone. Numeru dokumentu ani twarzy nie zmienisz jak hasła, więc jeśli weryfikowałeś tożsamość w Booking.com, sprawdź powiadomienie wyłącznie w aplikacji lub na koncie Booking.com, a nie przez link z maila. Spodziewaj się wiadomości z prośbą o „ponowną weryfikację tożsamości”, ponowne przesłanie dokumentu lub dopłatę – nie klikaj i niczego nie wysyłaj. Zastrzeż dowód osobisty w mObywatelu lub w banku (System DOKUMENTY ZASTRZEŻONE), zastrzeż PESEL, obserwuj BIK pod kątem wniosków kredytowych na Twoje dane, a w razie użycia dokumentu przez oszustów zgłoś sprawę na policję.",
+    "dataTypes": [
+      "dowod",
+      "dokumenty"
+    ]
   },
   {
     "company": "Hotres",
@@ -159,7 +222,13 @@
     "source": "hotres.pl",
     "sourceUrl": "https://hotres.pl",
     "verified": true,
-    "description": "Drugi w tym roku incydent w systemie rezerwacji Hotres, z którego korzystają tysiące polskich hoteli i pensjonatów. 16 grudnia 2026 r. w godz. 5:57–12:22 automatyczny atak z setek tysięcy adresów IP masowo zgadywał numery rezerwacji i kody dostępu do stron z podglądem rezerwacji w serwisie booking.hotres.pl – części rezerwacji trafił. Atakujący mógł zobaczyć imię i nazwisko gościa, e-mail, telefon, termin pobytu, liczbę osób, rodzaj pokoju, kwotę i status płatności oraz uwagi do rezerwacji. Pełnych danych kart i haseł tam nie było. Hotres nie widzi oznak włamania do baz danych ani serwerów, zablokował atak i ustala, których obiektów to dotyczy. Jeśli nocowałeś lub masz zarezerwowany pobyt w obiekcie z rezerwacją przez Hotres, spodziewaj się wiarygodnych wiadomości (WhatsApp, SMS, e-mail) „od hotelu” z prawdziwymi szczegółami pobytu i prośbą o dopłatę, „weryfikację karty” lub płatność przez link. Nie klikaj, nie płać i nie podawaj danych karty – zadzwoń do hotelu na numer z jego oficjalnej strony. Jeśli już zapłaciłeś, od razu dzwoń do banku i zgłoś sprawę na policję; podejrzane SMS-y przesyłaj na 8080."
+    "description": "Drugi w tym roku incydent w systemie rezerwacji Hotres, z którego korzystają tysiące polskich hoteli i pensjonatów. 16 grudnia 2026 r. w godz. 5:57–12:22 automatyczny atak z setek tysięcy adresów IP masowo zgadywał numery rezerwacji i kody dostępu do stron z podglądem rezerwacji w serwisie booking.hotres.pl – części rezerwacji trafił. Atakujący mógł zobaczyć imię i nazwisko gościa, e-mail, telefon, termin pobytu, liczbę osób, rodzaj pokoju, kwotę i status płatności oraz uwagi do rezerwacji. Pełnych danych kart i haseł tam nie było. Hotres nie widzi oznak włamania do baz danych ani serwerów, zablokował atak i ustala, których obiektów to dotyczy. Jeśli nocowałeś lub masz zarezerwowany pobyt w obiekcie z rezerwacją przez Hotres, spodziewaj się wiarygodnych wiadomości (WhatsApp, SMS, e-mail) „od hotelu” z prawdziwymi szczegółami pobytu i prośbą o dopłatę, „weryfikację karty” lub płatność przez link. Nie klikaj, nie płać i nie podawaj danych karty – zadzwoń do hotelu na numer z jego oficjalnej strony. Jeśli już zapłaciłeś, od razu dzwoń do banku i zgłoś sprawę na policję; podejrzane SMS-y przesyłaj na 8080.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "dane_zamowien"
+    ]
   },
   {
     "company": "Lampy.pl",
@@ -168,7 +237,14 @@
     "source": "yotpo.com",
     "sourceUrl": "https://www.yotpo.com/blog/notice-of-security-incident",
     "verified": true,
-    "description": "Sklep Lampy.pl poinformował klientów o incydencie u swojego dostawcy usług – firmy Yotpo (opinie i programy lojalnościowe dla sklepów internetowych). Według Yotpo ktoś nieuprawniony dostał się do jej wewnętrznego systemu i pobrał z niego dane o zamówieniach złożonych w sklepach korzystających z tej usługi. Mogły wyciec imiona i nazwiska, adresy e-mail, numery telefonów, adresy rozliczeniowe i dostawy oraz informacje o zamówieniach i produktach. Jeśli robiłeś zakupy w Lampy.pl, spodziewaj się fałszywych maili i SMS-ów o „Twoim zamówieniu” – mogą zawierać prawdziwe szczegóły zakupu, żeby wyglądać wiarygodnie. Nie klikaj w linki, nie otwieraj załączników i nie dopłacaj do przesyłek; w razie wątpliwości sprawdź zamówienie, wchodząc na stronę sklepu samodzielnie."
+    "description": "Sklep Lampy.pl poinformował klientów o incydencie u swojego dostawcy usług – firmy Yotpo (opinie i programy lojalnościowe dla sklepów internetowych). Według Yotpo ktoś nieuprawniony dostał się do jej wewnętrznego systemu i pobrał z niego dane o zamówieniach złożonych w sklepach korzystających z tej usługi. Mogły wyciec imiona i nazwiska, adresy e-mail, numery telefonów, adresy rozliczeniowe i dostawy oraz informacje o zamówieniach i produktach. Jeśli robiłeś zakupy w Lampy.pl, spodziewaj się fałszywych maili i SMS-ów o „Twoim zamówieniu” – mogą zawierać prawdziwe szczegóły zakupu, żeby wyglądać wiarygodnie. Nie klikaj w linki, nie otwieraj załączników i nie dopłacaj do przesyłek; w razie wątpliwości sprawdź zamówienie, wchodząc na stronę sklepu samodzielnie.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "adres",
+      "dane_zamowien"
+    ]
   },
   {
     "company": "cyberFolks",
@@ -177,7 +253,11 @@
     "source": "cyberdefence24.pl",
     "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-z-uzyciem-ai-na-polskiego-hostingodawce-incydent-w-cyberfolks",
     "verified": true,
-    "description": "W nocy z 12 na 13 grudnia 2026 r. włamano się na jeden z serwerów hostingowych cyberFolks przez lukę w popularnym oprogramowaniu open-source z dodatkami, używanym przez klientów. Według firmy atak był wspierany przez AI. Atakujący mieli dostęp do plików i danych na kontach klientów, przeszukiwali skrzynki pocztowe pod kątem kodów i voucherów (np. do gier) i przygotowali zrzuty części baz danych – kradzieży nie potwierdzono, ale w kilku przypadkach próbowano kopiować dane. Serwer odtworzono z kopii zapasowej, a klientów, których to dotyczy, powiadomiono e-mailem. Jeśli masz usługi w cyberFolks, sprawdź pocztę od firmy, zmień hasła do skrzynek, FTP, baz danych i paneli stron, zaktualizuj CMS i wtyczki oraz unieważnij kody i vouchery trzymane w mailach."
+    "description": "W nocy z 12 na 13 grudnia 2026 r. włamano się na jeden z serwerów hostingowych cyberFolks przez lukę w popularnym oprogramowaniu open-source z dodatkami, używanym przez klientów. Według firmy atak był wspierany przez AI. Atakujący mieli dostęp do plików i danych na kontach klientów, przeszukiwali skrzynki pocztowe pod kątem kodów i voucherów (np. do gier) i przygotowali zrzuty części baz danych – kradzieży nie potwierdzono, ale w kilku przypadkach próbowano kopiować dane. Serwer odtworzono z kopii zapasowej, a klientów, których to dotyczy, powiadomiono e-mailem. Jeśli masz usługi w cyberFolks, sprawdź pocztę od firmy, zmień hasła do skrzynek, FTP, baz danych i paneli stron, zaktualizuj CMS i wtyczki oraz unieważnij kody i vouchery trzymane w mailach.",
+    "dataTypes": [
+      "dokumenty",
+      "inne"
+    ]
   },
   {
     "company": "Sklepmuzyczny.pl",
@@ -186,7 +266,14 @@
     "source": "sklepmuzyczny.pl",
     "sourceUrl": "https://www.sklepmuzyczny.pl",
     "verified": true,
-    "description": "23 listopada 2026 r. sklep wykrył, że ktoś nieuprawniony dostał się do części systemu z danymi klientów. Mogły wyciec imiona i nazwiska, adresy, adresy e-mail i numery telefonów. Hasła były szyfrowane, ale sklep nie wyklucza prób ich odtworzenia. Sprawę zgłoszono do Prezesa UODO. Jeśli masz konto w Sklepmuzyczny.pl, zmień hasło, a jeśli to samo hasło masz gdzie indziej, zmień je też tam. Spodziewaj się więcej spamu i fałszywych wiadomości podszywających się pod sklep, kuriera lub bank – nie klikaj w podejrzane linki i nie podawaj danych ani kodów."
+    "description": "23 listopada 2026 r. sklep wykrył, że ktoś nieuprawniony dostał się do części systemu z danymi klientów. Mogły wyciec imiona i nazwiska, adresy, adresy e-mail i numery telefonów. Hasła były szyfrowane, ale sklep nie wyklucza prób ich odtworzenia. Sprawę zgłoszono do Prezesa UODO. Jeśli masz konto w Sklepmuzyczny.pl, zmień hasło, a jeśli to samo hasło masz gdzie indziej, zmień je też tam. Spodziewaj się więcej spamu i fałszywych wiadomości podszywających się pod sklep, kuriera lub bank – nie klikaj w podejrzane linki i nie podawaj danych ani kodów.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "adres",
+      "email",
+      "telefon",
+      "haslo_hash"
+    ]
   },
   {
     "company": "Action S.A.",
@@ -195,7 +282,11 @@
     "source": "action.pl",
     "sourceUrl": "https://www.action.pl",
     "verified": true,
-    "description": "Nieznany sprawca uzyskał dostęp do części systemów Action S.A. (action.pl), dystrybutora IT i centrum dystrybucji e-commerce – nie mylić z siecią sklepów Action. Mógł zobaczyć imiona, nazwiska i adresy e-mail, a firma nie wyklucza, że skopiował je poza jej sieć. Action odciął mu dostęp i zmienia dane logowania. Jeśli masz konto na action.pl, od razu zmień hasło, a jeśli to samo hasło masz gdzie indziej, zmień je też tam. Uważaj na nietypowe maile, SMS-y i telefony z prośbą o dane, hasła lub płatności i nie otwieraj podejrzanych linków ani załączników."
+    "description": "Nieznany sprawca uzyskał dostęp do części systemów Action S.A. (action.pl), dystrybutora IT i centrum dystrybucji e-commerce – nie mylić z siecią sklepów Action. Mógł zobaczyć imiona, nazwiska i adresy e-mail, a firma nie wyklucza, że skopiował je poza jej sieć. Action odciął mu dostęp i zmienia dane logowania. Jeśli masz konto na action.pl, od razu zmień hasło, a jeśli to samo hasło masz gdzie indziej, zmień je też tam. Uważaj na nietypowe maile, SMS-y i telefony z prośbą o dane, hasła lub płatności i nie otwieraj podejrzanych linków ani załączników.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email"
+    ]
   },
   {
     "company": "Vienna Life TU na Życie",
@@ -204,7 +295,15 @@
     "source": "money.pl",
     "sourceUrl": "https://www.money.pl/biznes/cyberatak-na-vienna-life-wyciekly-numery-pesel-i-dowodow-osobistych-klientow-7361996140750880a.html",
     "verified": true,
-    "description": "Cyberatak na systemy ubezpieczyciela (podejrzaną aktywność wykryto 5 grudnia, atak potwierdzono 8 grudnia). Mogły wyciec imię i nazwisko, PESEL, data urodzenia, numer dowodu osobistego, telefon i e-mail. Zakres danych jest różny dla różnych osób i wciąż ustalany. Firma wyłączyła portal Vienna Life Online i zgłosiła incydent do UODO i CSIRT KNF. Jeśli jesteś klientem Vienna Life, zastrzeż PESEL (w mObywatelu) i dowód osobisty, sprawdź, czy nikt nie wziął na Ciebie kredytu, i uważaj na podejrzane maile, SMS-y i telefony."
+    "description": "Cyberatak na systemy ubezpieczyciela (podejrzaną aktywność wykryto 5 grudnia, atak potwierdzono 8 grudnia). Mogły wyciec imię i nazwisko, PESEL, data urodzenia, numer dowodu osobistego, telefon i e-mail. Zakres danych jest różny dla różnych osób i wciąż ustalany. Firma wyłączyła portal Vienna Life Online i zgłosiła incydent do UODO i CSIRT KNF. Jeśli jesteś klientem Vienna Life, zastrzeż PESEL (w mObywatelu) i dowód osobisty, sprawdź, czy nikt nie wziął na Ciebie kredytu, i uważaj na podejrzane maile, SMS-y i telefony.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "pesel",
+      "data_urodzenia",
+      "dowod",
+      "telefon",
+      "email"
+    ]
   },
   {
     "company": "OLX",
@@ -214,7 +313,11 @@
     "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/olx-informuje-o-wycieku-danych-obejmuje-nip-y",
     "verified": true,
     "sector": "Technology",
-    "description": "Serwis ogłoszeniowy OLX poinformował użytkowników o wycieku danych. 14 grudnia 2026 r. nieuprawniona osoba uzyskała dostęp do kont OLX i danych przechowywanych w chmurze, a dzień później okazało się, że część danych pobrała. Według OLX wyciekły imiona i nazwiska oraz numery NIP, a na razie nic nie wskazuje na wyciek innych danych. Firma nie podała, ilu użytkowników to dotyczy ani jak doszło do włamania. OLX odciął atakującemu dostęp, wdrożył środki zaradcze i prowadzi audyt. Jeśli sprzedajesz na OLX jako firma, uważaj na fałszywe faktury, wezwania do zapłaty i wiadomości „od OLX” lub „od kupującego” z linkami do „odbioru płatności” czy „weryfikacji konta”. OLX nie wysyła takich linków poza serwisem, nie podawaj w nich danych karty ani kodów BLIK. Sprawdź aktywność na swoim koncie OLX, ustaw unikalne hasło i włącz weryfikację dwuetapową, a podejrzaną aktywność zgłaszaj do OLX."
+    "description": "Serwis ogłoszeniowy OLX poinformował użytkowników o wycieku danych. 14 grudnia 2026 r. nieuprawniona osoba uzyskała dostęp do kont OLX i danych przechowywanych w chmurze, a dzień później okazało się, że część danych pobrała. Według OLX wyciekły imiona i nazwiska oraz numery NIP, a na razie nic nie wskazuje na wyciek innych danych. Firma nie podała, ilu użytkowników to dotyczy ani jak doszło do włamania. OLX odciął atakującemu dostęp, wdrożył środki zaradcze i prowadzi audyt. Jeśli sprzedajesz na OLX jako firma, uważaj na fałszywe faktury, wezwania do zapłaty i wiadomości „od OLX” lub „od kupującego” z linkami do „odbioru płatności” czy „weryfikacji konta”. OLX nie wysyła takich linków poza serwisem, nie podawaj w nich danych karty ani kodów BLIK. Sprawdź aktywność na swoim koncie OLX, ustaw unikalne hasło i włącz weryfikację dwuetapową, a podejrzaną aktywność zgłaszaj do OLX.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "nip"
+    ]
   },
   {
     "company": "Bomba Pizza (bombapizza.pl)",
@@ -224,7 +327,16 @@
     "sourceUrl": "https://x.com/Sekurak/status/2133644743502684540",
     "verified": true,
     "sector": "Retail & E-Commerce",
-    "description": "Właściciele pizzerii Bomba Pizza poinformowali, że 14 grudnia 2026 r. wykryli naruszenie bezpieczeństwa sklepu internetowego bombapizza.pl. Atakujący miał dostęp od 30 listopada do 14 grudnia, ale incydent może obejmować też starsze dane, które były przechowywane w bazie sklepu. Mogły wyciec imiona i nazwiska, adresy e-mail, numery telefonów, adresy dostawy, historia i uwagi do zamówień, adresy IP, korespondencja oraz dane używane do logowania. Jeśli zamawiałeś przez bombapizza.pl, zmień hasło do konta, a jeśli używałeś tego samego hasła w innych serwisach, zmień je również tam. Uważaj na SMS-y, e-maile i telefony podszywające się pod pizzerię lub kuriera, np. z prośbą o „dopłatę do zamówienia” – oszuści znają Twój adres i historię zamówień, więc wiadomość może wyglądać wiarygodnie."
+    "description": "Właściciele pizzerii Bomba Pizza poinformowali, że 14 grudnia 2026 r. wykryli naruszenie bezpieczeństwa sklepu internetowego bombapizza.pl. Atakujący miał dostęp od 30 listopada do 14 grudnia, ale incydent może obejmować też starsze dane, które były przechowywane w bazie sklepu. Mogły wyciec imiona i nazwiska, adresy e-mail, numery telefonów, adresy dostawy, historia i uwagi do zamówień, adresy IP, korespondencja oraz dane używane do logowania. Jeśli zamawiałeś przez bombapizza.pl, zmień hasło do konta, a jeśli używałeś tego samego hasła w innych serwisach, zmień je również tam. Uważaj na SMS-y, e-maile i telefony podszywające się pod pizzerię lub kuriera, np. z prośbą o „dopłatę do zamówienia” – oszuści znają Twój adres i historię zamówień, więc wiadomość może wyglądać wiarygodnie.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "adres",
+      "dane_zamowien",
+      "ip",
+      "login"
+    ]
   },
   {
     "company": "PLL LOT (zewnętrzny dostawca systemu reklamacji)",
@@ -233,7 +345,8 @@
     "source": "businessinsider.com.pl",
     "sourceUrl": "https://businessinsider.com.pl/technologie/nowe-technologie/cyberatak-na-lot-hakerzy-wykradli-dane-narodowego-przewoznik/nef7ztm",
     "verified": true,
-    "description": "Cyberatak na zewnętrzną firmę obsługującą systemy reklamacyjne LOT-u. Sprawcy zalogowali się danymi przejętymi u tego dostawcy i pobrali część danych, zanim zablokowano dostęp. Nie wiadomo jeszcze, jakie dane wyciekły ani ilu osób dotyczy incydent. Zgłoszono go do UODO. Jeśli składałeś reklamację w LOT, uważaj na wiadomości o odszkodowaniach i zwrotach."
+    "description": "Cyberatak na zewnętrzną firmę obsługującą systemy reklamacyjne LOT-u. Sprawcy zalogowali się danymi przejętymi u tego dostawcy i pobrali część danych, zanim zablokowano dostęp. Nie wiadomo jeszcze, jakie dane wyciekły ani ilu osób dotyczy incydent. Zgłoszono go do UODO. Jeśli składałeś reklamację w LOT, uważaj na wiadomości o odszkodowaniach i zwrotach.",
+    "dataTypes": []
   },
   {
     "company": "EVE Online (Fenris Creations, dawniej CCP Games)",
@@ -243,7 +356,13 @@
     "sourceUrl": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
     "verified": true,
     "sector": "Technology",
-    "description": "Islandzkie studio Fenris Creations (dawniej CCP Games) potwierdziło wyciek danych kont EVE Online i EVE Vanguard, z których korzystają też gracze z Polski. Atakujący miał dostęp od 5 grudnia 2026 r., włamanie wykryto 9 grudnia i tego samego dnia wymieniono wykorzystane dane dostępowe. Wyciekły adresy e-mail, nazwy użytkowników i nazwy postaci, a przy części kont, głównie założonych przed czerwcem 2019 r., także imiona i nazwiska oraz daty urodzenia. Hasła i dane płatnicze nie wyciekły, a postacie, przedmioty i ISK nie zostały naruszone. Gracze obawiają się, że dane pozwolą powiązać postacie z prawdziwymi osobami i ze sobą nawzajem. Uważaj na phishing podszywający się pod EVE Online, nie loguj się z linków w mailach i włącz weryfikację dwuetapową na koncie."
+    "description": "Islandzkie studio Fenris Creations (dawniej CCP Games) potwierdziło wyciek danych kont EVE Online i EVE Vanguard, z których korzystają też gracze z Polski. Atakujący miał dostęp od 5 grudnia 2026 r., włamanie wykryto 9 grudnia i tego samego dnia wymieniono wykorzystane dane dostępowe. Wyciekły adresy e-mail, nazwy użytkowników i nazwy postaci, a przy części kont, głównie założonych przed czerwcem 2019 r., także imiona i nazwiska oraz daty urodzenia. Hasła i dane płatnicze nie wyciekły, a postacie, przedmioty i ISK nie zostały naruszone. Gracze obawiają się, że dane pozwolą powiązać postacie z prawdziwymi osobami i ze sobą nawzajem. Uważaj na phishing podszywający się pod EVE Online, nie loguj się z linków w mailach i włącz weryfikację dwuetapową na koncie.",
+    "dataTypes": [
+      "email",
+      "login",
+      "imie_nazwisko",
+      "data_urodzenia"
+    ]
   },
   {
     "company": "Gumtree (Wielka Brytania)",
@@ -253,7 +372,13 @@
     "sourceUrl": "https://cypro.co.uk/insights/cyber-bulletins/gumtree-data-breach-emails-and-passwords-copied/",
     "verified": true,
     "sector": "Technology",
-    "description": "Brytyjski serwis ogłoszeniowy Gumtree poinformował 11 grudnia 2026 r., że zatrzymał nieuprawniony dostęp do części swoich systemów. Skopiowano imiona i nazwiska, adresy e-mail, część numerów telefonów oraz hashe haseł. Dane finansowe nie wyciekły. Firma nie podała, ilu kont to dotyczy. 9 grudnia grupa ransomware N0n wpisała Gumtree na swoją stronę z wyciekami, ale tego nie potwierdzono. Polski Gumtree.pl został zamknięty w 2022 r., więc incydent dotyczy kont w brytyjskim serwisie, w tym Polaków mieszkających w Wielkiej Brytanii. Jeśli dostałeś e-mail od Gumtree o incydencie, zmień hasło, wchodząc na stronę lub do aplikacji samodzielnie, i zmień je też w innych serwisach, gdzie było takie samo. Gumtree zapowiada, że jego komunikaty nie będą zawierać linków do resetu hasła ani logowania."
+    "description": "Brytyjski serwis ogłoszeniowy Gumtree poinformował 11 grudnia 2026 r., że zatrzymał nieuprawniony dostęp do części swoich systemów. Skopiowano imiona i nazwiska, adresy e-mail, część numerów telefonów oraz hashe haseł. Dane finansowe nie wyciekły. Firma nie podała, ilu kont to dotyczy. 9 grudnia grupa ransomware N0n wpisała Gumtree na swoją stronę z wyciekami, ale tego nie potwierdzono. Polski Gumtree.pl został zamknięty w 2022 r., więc incydent dotyczy kont w brytyjskim serwisie, w tym Polaków mieszkających w Wielkiej Brytanii. Jeśli dostałeś e-mail od Gumtree o incydencie, zmień hasło, wchodząc na stronę lub do aplikacji samodzielnie, i zmień je też w innych serwisach, gdzie było takie samo. Gumtree zapowiada, że jego komunikaty nie będą zawierać linków do resetu hasła ani logowania.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "haslo_hash"
+    ]
   },
   {
     "company": "Paymove",
@@ -263,7 +388,12 @@
     "sourceUrl": "https://paymove.io",
     "verified": true,
     "sector": "Financial Services",
-    "description": "11 grudnia 2026 r. operator płatności Paymove potwierdził nieautoryzowany dostęp do danych płatników w sklepach i usługach (m.in. parkingowych) obsługiwanych przez jego rozwiązania. Wyciekły: adres e-mail, kwota, nazwa sklepu lub lokalizacja parkingu, numer zamówienia, a przy parkowaniu także numer rejestracyjny pojazdu. Dane kart (numer, CVV, data ważności, PIN) nie zostały naruszone – Paymove ich nie przechowuje, więc nie trzeba zastrzegać karty. Firma zablokowała dostęp, wymieniła klucze i hasła, zgłosiła sprawę do CSIRT KNF, UODO i CBZC i powiadamia poszkodowanych e-mailem – jej wiadomości przychodzą tylko z domeny paymove.io i nie zawierają linków ani załączników. Spodziewaj się fałszywych SMS-ów i maili „od Paymove”, sklepu lub zarządcy parkingu z prawdziwymi danymi transakcji albo Twojego auta, np. o karze za parkowanie, dopłacie czy przedłużeniu postoju. Paymove nigdy nie wysyła wiadomości o karach – nie klikaj, a status płatności sprawdzaj tylko w e-mailowym potwierdzeniu lub na paymove.io, wpisując adres ręcznie. Połączenie numeru rejestracyjnego z lokalizacją parkingu może zdradzić, gdzie pracujesz lub mieszkasz – zwracaj uwagę na swoje auto. Jeśli podałeś dane karty na podejrzanej stronie, od razu dzwoń do banku; podejrzane SMS-y przesyłaj na 8080."
+    "description": "11 grudnia 2026 r. operator płatności Paymove potwierdził nieautoryzowany dostęp do danych płatników w sklepach i usługach (m.in. parkingowych) obsługiwanych przez jego rozwiązania. Wyciekły: adres e-mail, kwota, nazwa sklepu lub lokalizacja parkingu, numer zamówienia, a przy parkowaniu także numer rejestracyjny pojazdu. Dane kart (numer, CVV, data ważności, PIN) nie zostały naruszone – Paymove ich nie przechowuje, więc nie trzeba zastrzegać karty. Firma zablokowała dostęp, wymieniła klucze i hasła, zgłosiła sprawę do CSIRT KNF, UODO i CBZC i powiadamia poszkodowanych e-mailem – jej wiadomości przychodzą tylko z domeny paymove.io i nie zawierają linków ani załączników. Spodziewaj się fałszywych SMS-ów i maili „od Paymove”, sklepu lub zarządcy parkingu z prawdziwymi danymi transakcji albo Twojego auta, np. o karze za parkowanie, dopłacie czy przedłużeniu postoju. Paymove nigdy nie wysyła wiadomości o karach – nie klikaj, a status płatności sprawdzaj tylko w e-mailowym potwierdzeniu lub na paymove.io, wpisując adres ręcznie. Połączenie numeru rejestracyjnego z lokalizacją parkingu może zdradzić, gdzie pracujesz lub mieszkasz – zwracaj uwagę na swoje auto. Jeśli podałeś dane karty na podejrzanej stronie, od razu dzwoń do banku; podejrzane SMS-y przesyłaj na 8080.",
+    "dataTypes": [
+      "email",
+      "dane_zamowien",
+      "inne"
+    ]
   },
   {
     "company": "Ryanair (operator płatności APEXX)",
@@ -272,7 +402,13 @@
     "source": "pasazer.com",
     "sourceUrl": "https://www.pasazer.com/news/471370/ryanair,potwierdza,wyciek,danych,500,tys,pasazerow,ujawniono,numery,rezerwacji.html",
     "verified": true,
-    "description": "Włamanie do zewnętrznego operatora płatności APEXX, z którego korzystał Ryanair. Wyciekły dane ok. 500 tys. pasażerów: imiona i nazwiska, dane kontaktowe i numery rezerwacji. Według linii dane kart i paszportów nie wyciekły. Uważaj na maile, SMS-y i telefony powołujące się na Twoją rezerwację."
+    "description": "Włamanie do zewnętrznego operatora płatności APEXX, z którego korzystał Ryanair. Wyciekły dane ok. 500 tys. pasażerów: imiona i nazwiska, dane kontaktowe i numery rezerwacji. Według linii dane kart i paszportów nie wyciekły. Uważaj na maile, SMS-y i telefony powołujące się na Twoją rezerwację.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "dane_zamowien"
+    ]
   },
   {
     "company": "KKG Legal (Kubas Kos Gałkowski i Wspólnicy)",
@@ -291,7 +427,11 @@
     "source": "pasazer.com",
     "sourceUrl": "https://www.pasazer.com/news/471373/hakerzy,zaatakowali,wizz,air,linia,apeluje,do,pasazerow,o,zmiane,hasel.html",
     "verified": true,
-    "description": "Nieuprawniony dostęp do kont klientów na wizzair.com. Wyciekły adresy e-mail i hashe haseł. Według linii dane kart płatniczych nie wyciekły. Zmień hasło do konta Wizz Air (i wszędzie tam, gdzie używasz tego samego) i uważaj na podejrzane maile."
+    "description": "Nieuprawniony dostęp do kont klientów na wizzair.com. Wyciekły adresy e-mail i hashe haseł. Według linii dane kart płatniczych nie wyciekły. Zmień hasło do konta Wizz Air (i wszędzie tam, gdzie używasz tego samego) i uważaj na podejrzane maile.",
+    "dataTypes": [
+      "email",
+      "haslo_hash"
+    ]
   },
   {
     "company": "Forum GG (Gadu-Gadu, Fintecom)",
@@ -300,7 +440,11 @@
     "source": "spidersweb.pl",
     "sourceUrl": "https://spidersweb.pl/2026/12/gadu-gadu-wyciek-danych-hasla-hash-forum-gg.html",
     "verified": true,
-    "description": "Podejrzenie wycieku adresów e-mail i haseł (w postaci hashy) użytkowników starego Forum GG. Konta na forum zostały prewencyjnie zablokowane, odblokowanie wymaga ustawienia nowego hasła. Jeśli używałeś tego hasła gdzie indziej, zmień je. Uważaj na maile z linkiem „odblokuj konto GG” – prawdziwy komunikat nie zawiera linku do resetu hasła."
+    "description": "Podejrzenie wycieku adresów e-mail i haseł (w postaci hashy) użytkowników starego Forum GG. Konta na forum zostały prewencyjnie zablokowane, odblokowanie wymaga ustawienia nowego hasła. Jeśli używałeś tego hasła gdzie indziej, zmień je. Uważaj na maile z linkiem „odblokuj konto GG” – prawdziwy komunikat nie zawiera linku do resetu hasła.",
+    "dataTypes": [
+      "email",
+      "haslo_hash"
+    ]
   },
   {
     "company": "Las Odkrywców (lasodkrywcow.pl)",
@@ -309,7 +453,15 @@
     "source": "lasodkrywcow.pl",
     "sourceUrl": "https://lasodkrywcow.pl",
     "verified": true,
-    "description": "Błąd w oprogramowaniu do sprzedaży biletów od zewnętrznego wykonawcy: dane z zamówień zapisywały się w niezabezpieczonym pliku, który był pobierany. Mogły wyciec imię i nazwisko, e-mail, telefon, dane zamówienia, dane do faktury (adres, NIP) oraz dane z biletów sezonowych. Numery kart i hasła nie wyciekły. Uważaj na wiadomości o dopłatach do biletów lub zwrotach i nie podawaj nikomu kodów BLIK."
+    "description": "Błąd w oprogramowaniu do sprzedaży biletów od zewnętrznego wykonawcy: dane z zamówień zapisywały się w niezabezpieczonym pliku, który był pobierany. Mogły wyciec imię i nazwisko, e-mail, telefon, dane zamówienia, dane do faktury (adres, NIP) oraz dane z biletów sezonowych. Numery kart i hasła nie wyciekły. Uważaj na wiadomości o dopłatach do biletów lub zwrotach i nie podawaj nikomu kodów BLIK.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "adres",
+      "nip",
+      "dane_zamowien"
+    ]
   },
   {
     "company": "Douglas",
@@ -318,7 +470,13 @@
     "source": "x.com/niebezpiecznik",
     "sourceUrl": "https://x.com/niebezpiecznik/status/2132096356269383873",
     "verified": true,
-    "description": "Nieuprawniony dostęp do platformy z danymi klientów sieci perfumerii. Mogły wyciec imię i nazwisko, dane kontaktowe i inne informacje z profilu klienta. Firma twierdzi, że dane płatnicze i hasła są bezpieczne, ale Niebezpiecznik podaje, że hasła też wyciekły. Jeśli masz konto w Douglas, zmień hasło (i wszędzie tam, gdzie używasz tego samego) i uważaj na maile podszywające się pod sklep."
+    "description": "Nieuprawniony dostęp do platformy z danymi klientów sieci perfumerii. Mogły wyciec imię i nazwisko, dane kontaktowe i inne informacje z profilu klienta. Firma twierdzi, że dane płatnicze i hasła są bezpieczne, ale Niebezpiecznik podaje, że hasła też wyciekły. Jeśli masz konto w Douglas, zmień hasło (i wszędzie tam, gdzie używasz tego samego) i uważaj na maile podszywające się pod sklep.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "haslo_hash"
+    ]
   },
   {
     "company": "Perfect Blue (perfectblue.pl)",
@@ -328,7 +486,8 @@
     "sourceUrl": "https://x.com/Sekurak/status/2134187377644237307",
     "verified": true,
     "sector": "Retail & E-Commerce",
-    "description": "Sklep Perfect Blue poinformował, że 8 grudnia 2026 r. wykrył na swoim serwerze nieautoryzowane oprogramowanie. Najwcześniejszy ślad włamania pochodzi z 29 maja 2026 r., więc atakujący mógł mieć dostęp do serwera przez ponad pół roku. Według analizy technicznej złośliwe oprogramowanie mocno obciążało serwer, co wskazuje na koparkę kryptowalut. Sklep zaznacza jednak, że nie może tego jednoznacznie potwierdzić, a więc nie da się wykluczyć, że przy okazji wykradziono dane klientów. Jeśli robiłeś zakupy w Perfect Blue, uważaj na wiadomości e-mail, SMS i WhatsApp podszywające się pod sklep. Nie klikaj w linki do „dopłat” czy „zwrotów”, a jeśli hasło do konta w sklepie było takie samo jak gdzie indziej, zmień je wszędzie."
+    "description": "Sklep Perfect Blue poinformował, że 8 grudnia 2026 r. wykrył na swoim serwerze nieautoryzowane oprogramowanie. Najwcześniejszy ślad włamania pochodzi z 29 maja 2026 r., więc atakujący mógł mieć dostęp do serwera przez ponad pół roku. Według analizy technicznej złośliwe oprogramowanie mocno obciążało serwer, co wskazuje na koparkę kryptowalut. Sklep zaznacza jednak, że nie może tego jednoznacznie potwierdzić, a więc nie da się wykluczyć, że przy okazji wykradziono dane klientów. Jeśli robiłeś zakupy w Perfect Blue, uważaj na wiadomości e-mail, SMS i WhatsApp podszywające się pod sklep. Nie klikaj w linki do „dopłat” czy „zwrotów”, a jeśli hasło do konta w sklepie było takie samo jak gdzie indziej, zmień je wszędzie.",
+    "dataTypes": []
   },
   {
     "company": "WebWave",
@@ -338,7 +497,14 @@
     "sourceUrl": "https://tabletowo.pl/ataki-hakerskie-na-booking-action-pl",
     "verified": true,
     "sector": "Technology",
-    "description": "7 grudnia 2026 r. polski kreator stron internetowych WebWave wykrył incydent bezpieczeństwa w swojej aplikacji: osoba nieuprawniona uzyskała dostęp do panelu administracyjnego i bazy danych, pobrała część danych i zmieniła dane na niektórych kontach. Wyciekły dane do faktury klientów WebWave – nazwa firmy albo imię i nazwisko, adres zamieszkania lub prowadzenia działalności, NIP, numer telefonu i adres e-mail – a w wybranych przypadkach także dane płatnika zapisane w panelu klienta. Jeśli masz stronę na WebWave, zaloguj się (wpisując adres ręcznie), zmień hasło, włącz dostępne zabezpieczenia i sprawdź, czy ktoś nie zmienił danych konta, adresu e-mail, domeny ani danych do faktur. Zmień też hasło wszędzie tam, gdzie używałeś tego samego. Spodziewaj się fałszywych maili i SMS-ów „od WebWave”, rejestratora domen lub „biura rachunkowego” z Twoimi prawdziwymi danymi firmy – np. o nieopłaconej fakturze, wygasającej domenie, blokadzie strony czy konieczności weryfikacji płatności. Nie klikaj linków, płatności sprawdzaj tylko w panelu WebWave, a każdą prośbę o przelew na nowy numer konta potwierdzaj telefonicznie i na Białej liście VAT. Podejrzane SMS-y przesyłaj na 8080."
+    "description": "7 grudnia 2026 r. polski kreator stron internetowych WebWave wykrył incydent bezpieczeństwa w swojej aplikacji: osoba nieuprawniona uzyskała dostęp do panelu administracyjnego i bazy danych, pobrała część danych i zmieniła dane na niektórych kontach. Wyciekły dane do faktury klientów WebWave – nazwa firmy albo imię i nazwisko, adres zamieszkania lub prowadzenia działalności, NIP, numer telefonu i adres e-mail – a w wybranych przypadkach także dane płatnika zapisane w panelu klienta. Jeśli masz stronę na WebWave, zaloguj się (wpisując adres ręcznie), zmień hasło, włącz dostępne zabezpieczenia i sprawdź, czy ktoś nie zmienił danych konta, adresu e-mail, domeny ani danych do faktur. Zmień też hasło wszędzie tam, gdzie używałeś tego samego. Spodziewaj się fałszywych maili i SMS-ów „od WebWave”, rejestratora domen lub „biura rachunkowego” z Twoimi prawdziwymi danymi firmy – np. o nieopłaconej fakturze, wygasającej domenie, blokadzie strony czy konieczności weryfikacji płatności. Nie klikaj linków, płatności sprawdzaj tylko w panelu WebWave, a każdą prośbę o przelew na nowy numer konta potwierdzaj telefonicznie i na Białej liście VAT. Podejrzane SMS-y przesyłaj na 8080.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "adres",
+      "nip",
+      "telefon",
+      "email"
+    ]
   },
   {
     "company": "Comarch (BI Point)",
@@ -348,7 +514,15 @@
     "sourceUrl": "https://bipoint.comarch.pl",
     "verified": true,
     "sector": "Technology",
-    "description": "Comarch powiadamia część klientów o incydencie w chmurowej platformie analitycznej Comarch BI Point, z której korzystają firmy na Comarch ERP (m.in. Optima). 7 grudnia 2026 r. wykryto i zatrzymano nieuprawniony dostęp – intruz działał w tabelach z danymi o kontrahentach, sprzedaży i zakupach. Comarch nie potwierdził, że dane zostały pobrane, ale nie może tego wykluczyć; serwis jest wyłączony („Usługa jest tymczasowo wyłączona”). Zagrożone obszary to: kontrahenci (nazwa, NIP, e-mail, telefon, adres, opiekun), sprzedaż według kontrahenta, dokumenty sprzedaży (numer, wartość, data, produkt) oraz księgowość – księga handlowa, rejestry VAT, należności, płatności, deklaracje, środki trwałe i magazyn. To idealny materiał do oszustw „na fakturę”: przestępca zna Twoich klientów i dostawców, numery i kwoty faktur. Jeśli Twoja firma używała BI Point, uprzedź księgowość i kontrahentów, że każdą prośbę o zmianę numeru rachunku, „korektę” faktury czy pilną płatność trzeba potwierdzić telefonicznie, na znany wcześniej numer. Sprawdzaj rachunki na Białej liście VAT przed przelewem, zmień hasła do BI Point i powiązanych kont Comarch, a jeśli w danych były informacje o osobach fizycznych (np. jednoosobowych firmach), oceń z IOD obowiązek zgłoszenia do UODO."
+    "description": "Comarch powiadamia część klientów o incydencie w chmurowej platformie analitycznej Comarch BI Point, z której korzystają firmy na Comarch ERP (m.in. Optima). 7 grudnia 2026 r. wykryto i zatrzymano nieuprawniony dostęp – intruz działał w tabelach z danymi o kontrahentach, sprzedaży i zakupach. Comarch nie potwierdził, że dane zostały pobrane, ale nie może tego wykluczyć; serwis jest wyłączony („Usługa jest tymczasowo wyłączona”). Zagrożone obszary to: kontrahenci (nazwa, NIP, e-mail, telefon, adres, opiekun), sprzedaż według kontrahenta, dokumenty sprzedaży (numer, wartość, data, produkt) oraz księgowość – księga handlowa, rejestry VAT, należności, płatności, deklaracje, środki trwałe i magazyn. To idealny materiał do oszustw „na fakturę”: przestępca zna Twoich klientów i dostawców, numery i kwoty faktur. Jeśli Twoja firma używała BI Point, uprzedź księgowość i kontrahentów, że każdą prośbę o zmianę numeru rachunku, „korektę” faktury czy pilną płatność trzeba potwierdzić telefonicznie, na znany wcześniej numer. Sprawdzaj rachunki na Białej liście VAT przed przelewem, zmień hasła do BI Point i powiązanych kont Comarch, a jeśli w danych były informacje o osobach fizycznych (np. jednoosobowych firmach), oceń z IOD obowiązek zgłoszenia do UODO.",
+    "dataTypes": [
+      "nip",
+      "email",
+      "telefon",
+      "adres",
+      "dane_zamowien",
+      "dokumenty"
+    ]
   },
   {
     "company": "GreenWay Polska",
@@ -358,7 +532,8 @@
     "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/ladujesz-elektryka-na-greenway-cyberprzestepcy-nabijaja-rachunek",
     "verified": true,
     "sector": "Energy",
-    "description": "Operator stacji ładowania samochodów elektrycznych GreenWay poinformował o przejęciu części kont klientów. Przestępca użył loginów i haseł z innych wycieków (credential stuffing), licząc na to, że ludzie mają jedno hasło w wielu serwisach. Po zalogowaniu uruchamiał ładowanie na partnerskich stacjach za granicą, w roamingu, na koszt właściciela konta. Według GreenWay sesje przerwano wieczorem 6 grudnia 2026 r., zagrożone konta zablokowano, a danych z systemów firmy nie wykradziono. Poszkodowani mają dostać zwrot pieniędzy. Jeśli masz konto GreenWay, sprawdź historię sesji ładowania w aplikacji, ustaw unikalne hasło (najlepiej z menedżera haseł) i nie używaj go nigdzie indziej."
+    "description": "Operator stacji ładowania samochodów elektrycznych GreenWay poinformował o przejęciu części kont klientów. Przestępca użył loginów i haseł z innych wycieków (credential stuffing), licząc na to, że ludzie mają jedno hasło w wielu serwisach. Po zalogowaniu uruchamiał ładowanie na partnerskich stacjach za granicą, w roamingu, na koszt właściciela konta. Według GreenWay sesje przerwano wieczorem 6 grudnia 2026 r., zagrożone konta zablokowano, a danych z systemów firmy nie wykradziono. Poszkodowani mają dostać zwrot pieniędzy. Jeśli masz konto GreenWay, sprawdź historię sesji ładowania w aplikacji, ustaw unikalne hasło (najlepiej z menedżera haseł) i nie używaj go nigdzie indziej.",
+    "dataTypes": []
   },
   {
     "company": "KFC / Pizza Hut (AmRest, dostawy Stuart Polska)",
@@ -367,7 +542,13 @@
     "source": "sekurak.pl",
     "sourceUrl": "https://sekurak.pl/wyciek-danych-z-kfc-pizza-hut/",
     "verified": true,
-    "description": "Nieuprawniony dostęp do baz danych firmy Stuart, która dowozi zamówienia z restauracji KFC i Pizza Hut. Dane klientów skopiowano na zewnętrzny serwer. Dotyczy zamówień z dostawą od 5 grudnia 2025 r. do 6 grudnia 2026 r.: imię lub nazwisko, adres dostawy, e-mail i numer telefonu. Uważaj na SMS-y i maile podszywające się pod kuriera lub restaurację."
+    "description": "Nieuprawniony dostęp do baz danych firmy Stuart, która dowozi zamówienia z restauracji KFC i Pizza Hut. Dane klientów skopiowano na zewnętrzny serwer. Dotyczy zamówień z dostawą od 5 grudnia 2025 r. do 6 grudnia 2026 r.: imię lub nazwisko, adres dostawy, e-mail i numer telefonu. Uważaj na SMS-y i maile podszywające się pod kuriera lub restaurację.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "adres",
+      "email",
+      "telefon"
+    ]
   },
   {
     "company": "Certum (Asseco)",
@@ -376,7 +557,8 @@
     "source": "sekurak.pl",
     "sourceUrl": "https://sekurak.pl/cyberatak-na-certum-zapewniajacej-m-in-uslugi-potwierdzajacej-tozsamosc-w-internecie/",
     "verified": true,
-    "description": "Wielowektorowy atak z użyciem AI na systemy usług zaufania Certum, w tym system wnioskowania o wydanie i odnowienie podpisu elektronicznego (3–6 grudnia 2026 r.). Dotyczy mniej niż 0,1% użytkowników, którzy dostali indywidualne powiadomienia. Według firmy certyfikaty, podpisy elektroniczne i warstwa kryptograficzna są bezpieczne."
+    "description": "Wielowektorowy atak z użyciem AI na systemy usług zaufania Certum, w tym system wnioskowania o wydanie i odnowienie podpisu elektronicznego (3–6 grudnia 2026 r.). Dotyczy mniej niż 0,1% użytkowników, którzy dostali indywidualne powiadomienia. Według firmy certyfikaty, podpisy elektroniczne i warstwa kryptograficzna są bezpieczne.",
+    "dataTypes": []
   },
   {
     "company": "tatromaniak.pl",
@@ -385,7 +567,15 @@
     "source": "x.com/sekurak",
     "sourceUrl": "https://x.com/sekurak",
     "verified": true,
-    "description": "Błąd w dodatku do oprogramowania sklepu wykorzystany w masowym ataku. Wyciekły dane klientów, historia zamówień, NIP przy zakupach firmowych i zaszyfrowane hasła. Dane kart nie wyciekły."
+    "description": "Błąd w dodatku do oprogramowania sklepu wykorzystany w masowym ataku. Wyciekły dane klientów, historia zamówień, NIP przy zakupach firmowych i zaszyfrowane hasła. Dane kart nie wyciekły.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "adres",
+      "dane_zamowien",
+      "nip",
+      "haslo_hash"
+    ]
   },
   {
     "company": "JYSK",
@@ -394,7 +584,13 @@
     "source": "jysk.pl",
     "sourceUrl": "https://jysk.pl",
     "verified": true,
-    "description": "Atak na część sklepu internetowego dla klientów biznesowych (B2B). Pobrano dane klientów i osób kontaktowych: imię i nazwisko, e-mail, telefon oraz kopie faktur. Ryzyko fałszywych wezwań do zapłaty i podmienionych numerów kont podszywających się pod JYSK."
+    "description": "Atak na część sklepu internetowego dla klientów biznesowych (B2B). Pobrano dane klientów i osób kontaktowych: imię i nazwisko, e-mail, telefon oraz kopie faktur. Ryzyko fałszywych wezwań do zapłaty i podmienionych numerów kont podszywających się pod JYSK.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "dokumenty"
+    ]
   },
   {
     "company": "Thulium",
@@ -403,7 +599,10 @@
     "source": "x.com/sekurak",
     "sourceUrl": "https://x.com/Sekurak/status/2128208325955449024",
     "verified": true,
-    "description": "Automatyczny atak na wewnętrzny panel administracyjny dostawcy oprogramowania do call center, przejęte techniczne konto administratora. Wykradziono podstawowe dane firm współpracujących z Thulium (klientów B2B). Według firmy dane klientów tych firm nie wyciekły."
+    "description": "Automatyczny atak na wewnętrzny panel administracyjny dostawcy oprogramowania do call center, przejęte techniczne konto administratora. Wykradziono podstawowe dane firm współpracujących z Thulium (klientów B2B). Według firmy dane klientów tych firm nie wyciekły.",
+    "dataTypes": [
+      "inne"
+    ]
   },
   {
     "company": "ACORD",
@@ -424,7 +623,14 @@
     "source": "cyberdefence24.pl",
     "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/dane-sklepu-motoryzacyjnego-zagrozone-iparts-informuje-o-cyberataku",
     "verified": true,
-    "description": "Sklep z częściami samochodowymi iParts.pl poinformował, że 1 grudnia 2026 r. osoba nieuprawniona uzyskała dostęp do API serwisu i aplikacji mobilnej Ucando. Według doniesień umożliwiły to słabo zabezpieczone dane uwierzytelniające zapisane w kodzie aplikacji. Wyciekły dane z archiwalnej bazy klientów sprzed 2019 r.: imiona i nazwiska, adresy, adresy e-mail, numery telefonów, a w przypadku firm także nazwy firm i numery NIP. Według sklepu hasła i dane płatnicze nie wyciekły. Jeśli kupowałeś w iParts.pl przed 2019 r., uważaj na e-maile, SMS-y i telefony podszywające się pod sklep, kuriera lub kontrahenta, np. z „fakturą do zapłaty” albo prośbą o dopłatę. Firmy powinny szczególnie uważać na fałszywe faktury i prośby o zmianę numeru konta."
+    "description": "Sklep z częściami samochodowymi iParts.pl poinformował, że 1 grudnia 2026 r. osoba nieuprawniona uzyskała dostęp do API serwisu i aplikacji mobilnej Ucando. Według doniesień umożliwiły to słabo zabezpieczone dane uwierzytelniające zapisane w kodzie aplikacji. Wyciekły dane z archiwalnej bazy klientów sprzed 2019 r.: imiona i nazwiska, adresy, adresy e-mail, numery telefonów, a w przypadku firm także nazwy firm i numery NIP. Według sklepu hasła i dane płatnicze nie wyciekły. Jeśli kupowałeś w iParts.pl przed 2019 r., uważaj na e-maile, SMS-y i telefony podszywające się pod sklep, kuriera lub kontrahenta, np. z „fakturą do zapłaty” albo prośbą o dopłatę. Firmy powinny szczególnie uważać na fałszywe faktury i prośby o zmianę numeru konta.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "adres",
+      "email",
+      "telefon",
+      "nip"
+    ]
   },
   {
     "company": "Grupa Impel",
@@ -434,7 +640,8 @@
     "sourceUrl": "https://impel.pl/aktualnosci/oswiadczenie-dotyczace-incydentu-cyberbezpieczenstwa/",
     "verified": true,
     "sector": "Professional Services",
-    "description": "Grupa Impel – duży polski dostawca usług outsourcingowych (ochrona osób i mienia, sprzątanie, BHP, catering, obsługa techniczna, opieka nad pacjentami) – potwierdziła 10 grudnia 2026 r. incydent cyberbezpieczeństwa: między 30 listopada a 2 grudnia 2026 r. ktoś miał nieuprawniony dostęp do jej infrastruktury IT. Zaatakowane serwery i stacje robocze odizolowano, wymuszono zmianę haseł wszystkich użytkowników i kont systemowych, a sprawę zgłoszono do UODO, CSIRT NASK i organów ścigania. Firma twierdzi, że nie ma informacji o wycieku danych klientów, ale analiza trwa, a osoby i podmioty, których incydent dotyczy, dostały już indywidualne powiadomienia – zakres wykradzionych danych nie jest publicznie znany. Jeśli pracujesz lub pracowałeś w Impelu albo Twoja firma korzysta z jego usług, uważaj na maile, SMS-y i telefony od osób podających się za pracowników Impela – zwłaszcza z prośbą o dane, logowanie, zmianę numeru konta czy pilną płatność. Prośby o przelew na nowy rachunek potwierdzaj telefonicznie na znany wcześniej numer i sprawdzaj na Białej liście VAT. Jeśli dostałeś powiadomienie, że Twoje dane (np. PESEL) mogły wyciec, zastrzeż PESEL w aplikacji mObywatel lub na gov.pl. Podejrzane SMS-y przesyłaj na 8080."
+    "description": "Grupa Impel – duży polski dostawca usług outsourcingowych (ochrona osób i mienia, sprzątanie, BHP, catering, obsługa techniczna, opieka nad pacjentami) – potwierdziła 10 grudnia 2026 r. incydent cyberbezpieczeństwa: między 30 listopada a 2 grudnia 2026 r. ktoś miał nieuprawniony dostęp do jej infrastruktury IT. Zaatakowane serwery i stacje robocze odizolowano, wymuszono zmianę haseł wszystkich użytkowników i kont systemowych, a sprawę zgłoszono do UODO, CSIRT NASK i organów ścigania. Firma twierdzi, że nie ma informacji o wycieku danych klientów, ale analiza trwa, a osoby i podmioty, których incydent dotyczy, dostały już indywidualne powiadomienia – zakres wykradzionych danych nie jest publicznie znany. Jeśli pracujesz lub pracowałeś w Impelu albo Twoja firma korzysta z jego usług, uważaj na maile, SMS-y i telefony od osób podających się za pracowników Impela – zwłaszcza z prośbą o dane, logowanie, zmianę numeru konta czy pilną płatność. Prośby o przelew na nowy rachunek potwierdzaj telefonicznie na znany wcześniej numer i sprawdzaj na Białej liście VAT. Jeśli dostałeś powiadomienie, że Twoje dane (np. PESEL) mogły wyciec, zastrzeż PESEL w aplikacji mObywatel lub na gov.pl. Podejrzane SMS-y przesyłaj na 8080.",
+    "dataTypes": []
   },
   {
     "company": "Narodowy Instytut Zdrowia Publicznego PZH-PIB",
@@ -443,7 +650,8 @@
     "source": "pzh.gov.pl",
     "sourceUrl": "https://www.pzh.gov.pl/komunikat-w-sprawie-incydentu-cyberbezpieczenstwa/",
     "verified": true,
-    "description": "Incydent cyberbezpieczeństwa w infrastrukturze IT instytutu. Zgłoszony do CBZC i UODO, odłączono integracje z systemami zewnętrznych instytucji. Zakres danych, których dotyczy incydent, jest wciąż analizowany."
+    "description": "Incydent cyberbezpieczeństwa w infrastrukturze IT instytutu. Zgłoszony do CBZC i UODO, odłączono integracje z systemami zewnętrznych instytucji. Zakres danych, których dotyczy incydent, jest wciąż analizowany.",
+    "dataTypes": []
   },
   {
     "company": "Proassist",
@@ -452,7 +660,14 @@
     "source": "alertmedyczny.pl",
     "sourceUrl": "https://alertmedyczny.pl/dreryk-mednote-healthicate-proassist-czarna-seria-incydentow-w-ochronie-zdrowia/",
     "verified": true,
-    "description": "Wyciekły PESEL i numery PWZ lekarzy i personelu, dane logowania, certyfikaty P1 i ZUS oraz dane dostępowe placówek do eWUŚ. Według firmy dane pacjentów nie wyciekły."
+    "description": "Wyciekły PESEL i numery PWZ lekarzy i personelu, dane logowania, certyfikaty P1 i ZUS oraz dane dostępowe placówek do eWUŚ. Według firmy dane pacjentów nie wyciekły.",
+    "dataTypes": [
+      "pesel",
+      "login",
+      "haslo_jawne",
+      "dokumenty",
+      "inne"
+    ]
   },
   {
     "company": "Urząd Transportu Kolejowego (UTK)",
@@ -461,7 +676,13 @@
     "source": "utk.gov.pl",
     "sourceUrl": "https://utk.gov.pl/pl/aktualnosci/23694,Informacja-o-incydencie-bezpieczenstwa-w-UTK.html",
     "verified": true,
-    "description": "Nieuprawniony dostęp do systemów urzędu. Pobrano pliki z danymi użytkowników systemu Kolejowe e-Bezpieczeństwo (KeB), część korespondencji e-mail, listę użytkowników poczty UTK oraz dane maszynistów z licencjami z 2016 r. (imię i nazwisko, PESEL, nr licencji). Warto zastrzec PESEL i uważać na podejrzane wiadomości."
+    "description": "Nieuprawniony dostęp do systemów urzędu. Pobrano pliki z danymi użytkowników systemu Kolejowe e-Bezpieczeństwo (KeB), część korespondencji e-mail, listę użytkowników poczty UTK oraz dane maszynistów z licencjami z 2016 r. (imię i nazwisko, PESEL, nr licencji). Warto zastrzec PESEL i uważać na podejrzane wiadomości.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "pesel",
+      "dokumenty",
+      "email"
+    ]
   },
   {
     "company": "BIURO RACHUNKOWE RACHEXPERT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
@@ -482,7 +703,15 @@
     "source": "superbiz.se.pl",
     "sourceUrl": "https://superbiz.se.pl/wiadomosci/nieupowaznione-osoby-uzyskaly-dostep-do-danych-klientow-sklepu-internetowego-deichmann-aa-4wuJ-dfcg-DXLW.html",
     "verified": true,
-    "description": "Luka w sklepach online Deichmann, Snipes i VanHaren dała dostęp do imion i nazwisk, adresów, faktur, e-maili, telefonów i metod płatności części klientów. Hasła i numery kart nie wyciekły. Oszuści mogą powoływać się na prawdziwe zamówienie, żeby wyłudzić zapłatę."
+    "description": "Luka w sklepach online Deichmann, Snipes i VanHaren dała dostęp do imion i nazwisk, adresów, faktur, e-maili, telefonów i metod płatności części klientów. Hasła i numery kart nie wyciekły. Oszuści mogą powoływać się na prawdziwe zamówienie, żeby wyłudzić zapłatę.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "adres",
+      "dokumenty",
+      "email",
+      "telefon",
+      "dane_zamowien"
+    ]
   },
   {
     "company": "Wildcamp",
@@ -491,7 +720,10 @@
     "source": "onetech.pl",
     "sourceUrl": "https://onetech.pl/wycieki-danych-polska-listopad-2026/",
     "verified": true,
-    "description": "Włamanie do sklepu internetowego z dostępem administracyjnym. Atakujący mógł przeglądać dane klientów i zamówienia, sklep nie potwierdził skopiowania bazy."
+    "description": "Włamanie do sklepu internetowego z dostępem administracyjnym. Atakujący mógł przeglądać dane klientów i zamówienia, sklep nie potwierdził skopiowania bazy.",
+    "dataTypes": [
+      "dane_zamowien"
+    ]
   },
   {
     "company": "CenterMed (Healthicate)",
@@ -500,7 +732,13 @@
     "source": "x.com/sekurak",
     "sourceUrl": "https://x.com/Sekurak/status/2126753701607932223",
     "verified": true,
-    "description": "Nieuprawniony dostęp do infrastruktury firmy Healthicate, która obsługuje telefonicznie pacjentów CenterMed. Mogły wyciec nagrania rozmów: numer telefonu, imię i nazwisko, PESEL i informacje o zdrowiu. Warto zastrzec PESEL i uważać na telefony podszywające się pod przychodnię."
+    "description": "Nieuprawniony dostęp do infrastruktury firmy Healthicate, która obsługuje telefonicznie pacjentów CenterMed. Mogły wyciec nagrania rozmów: numer telefonu, imię i nazwisko, PESEL i informacje o zdrowiu. Warto zastrzec PESEL i uważać na telefony podszywające się pod przychodnię.",
+    "dataTypes": [
+      "telefon",
+      "imie_nazwisko",
+      "pesel",
+      "dane_medyczne"
+    ]
   },
   {
     "company": "Hattrick",
@@ -509,7 +747,12 @@
     "source": "sekurak.pl",
     "sourceUrl": "https://sekurak.pl/przeglad-wyciekow-incydentow-bezpieczenstwa-z-ostatnich-10-dni-nie-jest-dobrze/",
     "verified": true,
-    "description": "Włamanie na serwery gry online. Wyciekły loginy, adresy e-mail i zaszyfrowane hasła. Wszystkich graczy wylogowano."
+    "description": "Włamanie na serwery gry online. Wyciekły loginy, adresy e-mail i zaszyfrowane hasła. Wszystkich graczy wylogowano.",
+    "dataTypes": [
+      "login",
+      "email",
+      "haslo_hash"
+    ]
   },
   {
     "company": "drEryk",
@@ -518,7 +761,13 @@
     "source": "dreryk.pl",
     "sourceUrl": "https://dreryk.pl/2026/11/25/informacja-dot-bezpieczenstwa/",
     "verified": true,
-    "description": "Atak na serwer modułu eRejestracji w drEryk Gabinet. Wyciekły dane 195 placówek (IP, nazwa, NIP, REGON) i około 80 tys. numerów PESEL pacjentów. Według firmy dane medyczne nie wyciekły."
+    "description": "Atak na serwer modułu eRejestracji w drEryk Gabinet. Wyciekły dane 195 placówek (IP, nazwa, NIP, REGON) i około 80 tys. numerów PESEL pacjentów. Według firmy dane medyczne nie wyciekły.",
+    "dataTypes": [
+      "pesel",
+      "ip",
+      "nip",
+      "regon"
+    ]
   },
   {
     "company": "medNote",
@@ -527,7 +776,12 @@
     "source": "rynekzdrowia.pl",
     "sourceUrl": "https://www.rynekzdrowia.pl/Finanse-i-zarzadzanie/Kolejny-cyberatak-na-dane-pacjentow-System-dla-lekarzy-zostal-wylaczony,291747,1.html",
     "verified": true,
-    "description": "Atak na system dokumentacji medycznej dla małych i średnich praktyk lekarskich. Wyciekły imiona, nazwiska i PESEL pacjentów oraz dane o stanie zdrowia z e-dokumentów wysłanych do P1."
+    "description": "Atak na system dokumentacji medycznej dla małych i średnich praktyk lekarskich. Wyciekły imiona, nazwiska i PESEL pacjentów oraz dane o stanie zdrowia z e-dokumentów wysłanych do P1.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "pesel",
+      "dane_medyczne"
+    ]
   },
   {
     "company": "Homla",
@@ -536,7 +790,14 @@
     "source": "onetech.pl",
     "sourceUrl": "https://onetech.pl/wycieki-danych-polska-listopad-2026/",
     "verified": true,
-    "description": "Atakujący wszedł przez środowisko zewnętrznego dostawcy i skopiował dane klientów: imię i nazwisko, e-mail, telefon, adres dostawy, historię zakupów i dane z reklamacji. Zawiadomienie wysłała spółka N2H."
+    "description": "Atakujący wszedł przez środowisko zewnętrznego dostawcy i skopiował dane klientów: imię i nazwisko, e-mail, telefon, adres dostawy, historię zakupów i dane z reklamacji. Zawiadomienie wysłała spółka N2H.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "adres",
+      "dane_zamowien"
+    ]
   },
   {
     "company": "Cykoria",
@@ -557,7 +818,8 @@
     "source": "onetech.pl",
     "sourceUrl": "https://onetech.pl/wycieki-danych-polska-listopad-2026/",
     "verified": true,
-    "description": "Włamanie u wspólnego dostawcy IT sklepów muno.pl, ftb.pl, rytmy.pl i ml.muno.pl. Atakujący miał dostęp do baz danych serwisów, firma nie wyklucza ich skopiowania."
+    "description": "Włamanie u wspólnego dostawcy IT sklepów muno.pl, ftb.pl, rytmy.pl i ml.muno.pl. Atakujący miał dostęp do baz danych serwisów, firma nie wyklucza ich skopiowania.",
+    "dataTypes": []
   },
   {
     "company": "smartSPOT",
@@ -566,7 +828,16 @@
     "source": "digitalnexus.pl",
     "sourceUrl": "https://digitalnexus.pl/polska/wyciek-w-smartspot-sklep-ostrzega-klientow-placacych-karta-w-listopadzie/",
     "verified": true,
-    "description": "Klienci płacący kartą w dniach 12–19.11 mogli stracić numer karty, datę ważności i CVV, a także dane osobowe, adres, numer rachunku, e-mail, telefon i historię zamówień. Sklep zaleca zastrzeżenie karty."
+    "description": "Klienci płacący kartą w dniach 12–19.11 mogli stracić numer karty, datę ważności i CVV, a także dane osobowe, adres, numer rachunku, e-mail, telefon i historię zamówień. Sklep zaleca zastrzeżenie karty.",
+    "dataTypes": [
+      "karta",
+      "imie_nazwisko",
+      "adres",
+      "rachunek",
+      "email",
+      "telefon",
+      "dane_zamowien"
+    ]
   },
   {
     "company": "Autopay",
@@ -575,7 +846,13 @@
     "source": "eska.pl",
     "sourceUrl": "https://www.eska.pl/news/biznes/cyberatak-na-operatora-platnosci-autopay-zagrozone-nawet-kody-cvv-z-kart-aa-rPmd-LUT4-XjXu.html",
     "verified": true,
-    "description": "Atak na infrastrukturę operatora płatności, według firmy wspierany przez AI. Wyciekły e-maile, adresy IP, telefony i dane kart z numerem, datą ważności i CVV, co firma potwierdziła w mailach do klientów. Banki zastrzegały karty."
+    "description": "Atak na infrastrukturę operatora płatności, według firmy wspierany przez AI. Wyciekły e-maile, adresy IP, telefony i dane kart z numerem, datą ważności i CVV, co firma potwierdziła w mailach do klientów. Banki zastrzegały karty.",
+    "dataTypes": [
+      "email",
+      "ip",
+      "telefon",
+      "karta"
+    ]
   },
   {
     "company": "Grupa ABS",
@@ -596,7 +873,11 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "W listopadzie 2026 roku doszło do nieuprawnionego dostępu do bazy danych kont użytkowników serwisu bilety.polregio.pl, w którym pasażerowie kupują bilety kolejowe POLREGIO. Dane, do których uzyskały dostęp osoby nieupoważnione, obejmują adresy e-mail oraz skróty haseł. Nie stwierdzono dostępu do danych dotyczących zakupionych biletów i realizowanych podróży. Potwierdzono pobranie danych z bazy serwisu, jednak do grudnia 2026 r. nie potwierdzono ich publikacji w internecie. Nie można wykluczyć, że dane te zostaną w przyszłości wykorzystane w próbach wyłudzenia informacji wrażliwych. Incydent objął część kont serwisu – około 5 750 użytkowników."
+    "description": "W listopadzie 2026 roku doszło do nieuprawnionego dostępu do bazy danych kont użytkowników serwisu bilety.polregio.pl, w którym pasażerowie kupują bilety kolejowe POLREGIO. Dane, do których uzyskały dostęp osoby nieupoważnione, obejmują adresy e-mail oraz skróty haseł. Nie stwierdzono dostępu do danych dotyczących zakupionych biletów i realizowanych podróży. Potwierdzono pobranie danych z bazy serwisu, jednak do grudnia 2026 r. nie potwierdzono ich publikacji w internecie. Nie można wykluczyć, że dane te zostaną w przyszłości wykorzystane w próbach wyłudzenia informacji wrażliwych. Incydent objął część kont serwisu – około 5 750 użytkowników.",
+    "dataTypes": [
+      "email",
+      "haslo_hash"
+    ]
   },
   {
     "company": "Livespace",
@@ -605,7 +886,11 @@
     "source": "sekurak.pl",
     "sourceUrl": "https://sekurak.pl/wyciek-z-aplikacji-livespace-crm-czesc-hasel-przechowywanych-bylo-w-formie-jawnej/",
     "verified": true,
-    "description": "Podatność w systemie rejestracji polskiego CRM pozwoliła odczytać dane uwierzytelniające, część haseł była zapisana jawnym tekstem. Atakujący uzyskał dostęp do aktywnych kont w 228 kontach firmowych."
+    "description": "Podatność w systemie rejestracji polskiego CRM pozwoliła odczytać dane uwierzytelniające, część haseł była zapisana jawnym tekstem. Atakujący uzyskał dostęp do aktywnych kont w 228 kontach firmowych.",
+    "dataTypes": [
+      "login",
+      "haslo_jawne"
+    ]
   },
   {
     "company": "Belmeb",
@@ -614,7 +899,15 @@
     "source": "sekurak.pl",
     "sourceUrl": "https://sekurak.pl/przeglad-wyciekow-incydentow-bezpieczenstwa-z-ostatnich-10-dni-nie-jest-dobrze/",
     "verified": true,
-    "description": "W dniach 25–26.10 atakujący wykorzystał lukę w zewnętrznym module sklepu z meblami i pobrał dane kont klientów i zamówień: imię i nazwisko, e-mail, telefon, adres dostawy oraz zahashowane hasła."
+    "description": "W dniach 25–26.10 atakujący wykorzystał lukę w zewnętrznym module sklepu z meblami i pobrał dane kont klientów i zamówień: imię i nazwisko, e-mail, telefon, adres dostawy oraz zahashowane hasła.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "adres",
+      "haslo_hash",
+      "dane_zamowien"
+    ]
   },
   {
     "company": "nowaszkola.com",
@@ -659,7 +952,13 @@
     "source": "fakturownia.pl",
     "sourceUrl": "https://fakturownia.pl/incydent",
     "verified": true,
-    "description": "Nieuprawniony dostęp do serwerów usługi do faktur. Wyciekły dane użytkowników i ich kontrahentów oraz faktury sprzed 2023 roku. Dane kart i certyfikaty KSeF nie wyciekły."
+    "description": "Nieuprawniony dostęp do serwerów usługi do faktur. Wyciekły dane użytkowników i ich kontrahentów oraz faktury sprzed 2023 roku. Dane kart i certyfikaty KSeF nie wyciekły.",
+    "dataTypes": [
+      "dokumenty",
+      "imie_nazwisko",
+      "adres",
+      "nip"
+    ]
   },
   {
     "company": "ENEL-MED",
@@ -668,7 +967,14 @@
     "source": "niebezpiecznik.pl",
     "sourceUrl": "https://niebezpiecznik.pl/post/enel-med-informuje-o-kradziezy-danych-pacjentow/",
     "verified": true,
-    "description": "Cyberatak na sieć placówek medycznych, atakujący pobrał dane pacjentów: imię i nazwisko, datę urodzenia, dane kontaktowe i dane dotyczące zdrowia. PESEL nie wyciekł."
+    "description": "Cyberatak na sieć placówek medycznych, atakujący pobrał dane pacjentów: imię i nazwisko, datę urodzenia, dane kontaktowe i dane dotyczące zdrowia. PESEL nie wyciekł.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "data_urodzenia",
+      "email",
+      "telefon",
+      "dane_medyczne"
+    ]
   },
   {
     "company": "Zdrowit",
@@ -689,7 +995,10 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "W firmie Qbusoft, która odpowiada za oprogramowanie Medyc doszło do nieuprawnionego dostępu do bazy danych systemu, z którego korzystają przychodnie lekarskie i gabinety. Fakt przełamania zabezpieczeń firmy jest potwierdzony, służby nie stwierdziły jak dotąd upublicznienia tych danych, jednak z uwagi na dobro obywateli – prewencyjnie przekazujemy informację, czyje numery PESEL znalazły się w wycieku. O zakresie danych informują pacjentów dotknięte incydentem placówki, natomiast w serwisie bezpieczedane.gov.pl istnieje jedynie możliwość sprawdzenia czy PESEL użytkownika znalazł się w wycieku. Ze względu na charakter danych przechowywanych w systemach Medyc rekomendujemy poniższe działania."
+    "description": "W firmie Qbusoft, która odpowiada za oprogramowanie Medyc doszło do nieuprawnionego dostępu do bazy danych systemu, z którego korzystają przychodnie lekarskie i gabinety. Fakt przełamania zabezpieczeń firmy jest potwierdzony, służby nie stwierdziły jak dotąd upublicznienia tych danych, jednak z uwagi na dobro obywateli – prewencyjnie przekazujemy informację, czyje numery PESEL znalazły się w wycieku. O zakresie danych informują pacjentów dotknięte incydentem placówki, natomiast w serwisie bezpieczedane.gov.pl istnieje jedynie możliwość sprawdzenia czy PESEL użytkownika znalazł się w wycieku. Ze względu na charakter danych przechowywanych w systemach Medyc rekomendujemy poniższe działania.",
+    "dataTypes": [
+      "pesel"
+    ]
   },
   {
     "company": "FELG Dent",
@@ -698,7 +1007,13 @@
     "source": "niebezpiecznik.pl",
     "sourceUrl": "https://niebezpiecznik.pl/post/kolejny-wyciek-danych-tym-razem-2-500-000-pacjentow/",
     "verified": true,
-    "description": "Włamanie do oprogramowania gabinetów stomatologicznych. Grupa Horus twierdzi, że ma dane 2,4 mln pacjentów (PESEL, adres, telefon), recepty i dokumentację wizyt. Firma potwierdziła incydent i szantaż, mówi o ok. 10% danych."
+    "description": "Włamanie do oprogramowania gabinetów stomatologicznych. Grupa Horus twierdzi, że ma dane 2,4 mln pacjentów (PESEL, adres, telefon), recepty i dokumentację wizyt. Firma potwierdziła incydent i szantaż, mówi o ok. 10% danych.",
+    "dataTypes": [
+      "pesel",
+      "adres",
+      "telefon",
+      "dane_medyczne"
+    ]
   },
   {
     "company": "LOG Systems",
@@ -767,7 +1082,10 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "W firmie MyDr doszło do nieuprawnionego dostępu do bazy danych systemu, z którego korzystają przychodnie lekarskie i gabinety. Fakt przełamania zabezpieczeń firmy MyDr jest potwierdzony, służby nie stwierdziły jak dotąd upublicznienia tych danych, z uwagi na dobro obywateli – prewencyjnie przekazujemy jednak informację, czyje numery PESEL znalazły się w wycieku. O zakresie danych informują pacjentów dotknięte incydentem placówki, natomiast w serwisie bezpieczedane.gov.pl istnieje jedynie możliwość sprawdzenia czy PESEL użytkownika znalazł się w wycieku. Ze względu na charakter danych przechowywanych w systemach MyDr rekomendujemy poniższe działania."
+    "description": "W firmie MyDr doszło do nieuprawnionego dostępu do bazy danych systemu, z którego korzystają przychodnie lekarskie i gabinety. Fakt przełamania zabezpieczeń firmy MyDr jest potwierdzony, służby nie stwierdziły jak dotąd upublicznienia tych danych, z uwagi na dobro obywateli – prewencyjnie przekazujemy jednak informację, czyje numery PESEL znalazły się w wycieku. O zakresie danych informują pacjentów dotknięte incydentem placówki, natomiast w serwisie bezpieczedane.gov.pl istnieje jedynie możliwość sprawdzenia czy PESEL użytkownika znalazł się w wycieku. Ze względu na charakter danych przechowywanych w systemach MyDr rekomendujemy poniższe działania.",
+    "dataTypes": [
+      "pesel"
+    ]
   },
   {
     "company": "Bater",
@@ -920,7 +1238,14 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "W lipcu 2026 roku doszło do nieuprawnionego dostępu do zasobów testowej instancji systemów wydawnictwa WAM (wydawnictwowam.pl). Dane testowe, do których uzyskały dostęp osoby nieupoważnione, stanowią kilka procent danych produkcyjnych z okresu 09.2016 - 08.2021 i obejmują imiona, nazwiska, numery telefonów, adresy e-mail, kody pocztowe oraz nazwy kont zarejestrowane w systemie wydawnictwa. Potwierdzono, że baza danych klientów serwisu została opublikowana do pobrania na jednym z forów dla cyberprzestępców. Incydent objął około 60 tysięcy unikalnych rekordów."
+    "description": "W lipcu 2026 roku doszło do nieuprawnionego dostępu do zasobów testowej instancji systemów wydawnictwa WAM (wydawnictwowam.pl). Dane testowe, do których uzyskały dostęp osoby nieupoważnione, stanowią kilka procent danych produkcyjnych z okresu 09.2016 - 08.2021 i obejmują imiona, nazwiska, numery telefonów, adresy e-mail, kody pocztowe oraz nazwy kont zarejestrowane w systemie wydawnictwa. Potwierdzono, że baza danych klientów serwisu została opublikowana do pobrania na jednym z forów dla cyberprzestępców. Incydent objął około 60 tysięcy unikalnych rekordów.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "telefon",
+      "email",
+      "adres",
+      "login"
+    ]
   },
   {
     "company": "Hotres",
@@ -929,7 +1254,13 @@
     "source": "niebezpiecznik.pl",
     "sourceUrl": "https://niebezpiecznik.pl/post/wyciek-danych-gosci-wielu-polskich-hoteli/",
     "verified": true,
-    "description": "SQL injection w systemie rezerwacji używanym przez ponad 2000 obiektów noclegowych. Wyciekły imiona i nazwiska, e-maile, telefony, daty i kwoty pobytów. Goście dostają fałszywe prośby o dopłatę za rezerwację."
+    "description": "SQL injection w systemie rezerwacji używanym przez ponad 2000 obiektów noclegowych. Wyciekły imiona i nazwiska, e-maile, telefony, daty i kwoty pobytów. Goście dostają fałszywe prośby o dopłatę za rezerwację.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "dane_zamowien"
+    ]
   },
   {
     "company": "Lidl",
@@ -938,7 +1269,13 @@
     "source": "niebezpiecznik.pl",
     "sourceUrl": "https://niebezpiecznik.pl/post/lidl-informuje-o-wycieku-danych-czesci-klientow/",
     "verified": true,
-    "description": "Incydent u dostawcy IT. Wyciekła część pliku z danymi klientów sklepu internetowego: imię i nazwisko, telefon, e-mail, data urodzenia i numer klienta. Hasła, adresy i dane płatnicze nie wyciekły."
+    "description": "Incydent u dostawcy IT. Wyciekła część pliku z danymi klientów sklepu internetowego: imię i nazwisko, telefon, e-mail, data urodzenia i numer klienta. Hasła, adresy i dane płatnicze nie wyciekły.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "telefon",
+      "email",
+      "data_urodzenia"
+    ]
   },
   {
     "company": "MakoLab",
@@ -1067,7 +1404,12 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "W maju 2026 roku ujawniono informację o wycieku danych pochodzących ze strony internetowej arbiko.pl. Potwierdzono, że baza danych klientów tego serwisu została opublikowana do pobrania na jednym z forów dla cyberprzestępców. Incydent objął ponad 4 tysiące unikalnych rekordów. Dane znajdujące się w wykradzionej bazie obejmują adresy e-mail, hasła przechowywane w postaci jawnego tekstu oraz niekiedy numery telefonów. Ze względu na fakt, że hasła nie zostały poddane procesowi hashowania, istnieje bezpośrednie ryzyko przeprowadzenia ataków polegających na przejęciu kont, w przypadku wykorzystywania tej samej kombinacji adresów e-mail i haseł w innych serwisach. Ponadto, biorąc pod uwagę profil działalności firmy ARBIKO, wykradzione dane kontaktowe mogą zostać wykorzystane do ukierunkowanych ataków socjotechnicznych na przedsiębiorstwa, takich jak fałszywe oferty sprzedaży czy oszustwa fakturowe."
+    "description": "W maju 2026 roku ujawniono informację o wycieku danych pochodzących ze strony internetowej arbiko.pl. Potwierdzono, że baza danych klientów tego serwisu została opublikowana do pobrania na jednym z forów dla cyberprzestępców. Incydent objął ponad 4 tysiące unikalnych rekordów. Dane znajdujące się w wykradzionej bazie obejmują adresy e-mail, hasła przechowywane w postaci jawnego tekstu oraz niekiedy numery telefonów. Ze względu na fakt, że hasła nie zostały poddane procesowi hashowania, istnieje bezpośrednie ryzyko przeprowadzenia ataków polegających na przejęciu kont, w przypadku wykorzystywania tej samej kombinacji adresów e-mail i haseł w innych serwisach. Ponadto, biorąc pod uwagę profil działalności firmy ARBIKO, wykradzione dane kontaktowe mogą zostać wykorzystane do ukierunkowanych ataków socjotechnicznych na przedsiębiorstwa, takich jak fałszywe oferty sprzedaży czy oszustwa fakturowe.",
+    "dataTypes": [
+      "email",
+      "haslo_jawne",
+      "telefon"
+    ]
   },
   {
     "company": "aliorbank.pl",
@@ -1172,7 +1514,12 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "W dniu 24 kwietnia 2026 roku pojawiły się informacje o nieautoryzowanym dostępie do danych użytkowników platformy Udemy. Z uzyskanych przez zespół informacji doszło do pozyskania bazy danych zawierającej około 1,4 miliona rekordów użytkowników. Zakres wykradzionych informacji dane użytkowników platformy, takie jak imię i nazwisko, adres e-mail oraz - w niektórych przypadkach - numer telefonu i inne dane kontaktowe powiązane z kontem użytkownika. Ustalono, że grupa odpowiedzialna za incydent udostępniła pozyskane dane do pobrania w Internecie, co istotnie zwiększa ryzyko ich dalszego rozpowszechniania oraz wykorzystania przez osoby trzecie. Ze względu na charakter pozyskanych danych incydent stwarza ryzyko ich wykorzystania w działaniach socjotechnicznych, w szczególności w kampaniach phishingowych oraz ukierunkowanych próbach wyłudzenia informacji."
+    "description": "W dniu 24 kwietnia 2026 roku pojawiły się informacje o nieautoryzowanym dostępie do danych użytkowników platformy Udemy. Z uzyskanych przez zespół informacji doszło do pozyskania bazy danych zawierającej około 1,4 miliona rekordów użytkowników. Zakres wykradzionych informacji dane użytkowników platformy, takie jak imię i nazwisko, adres e-mail oraz - w niektórych przypadkach - numer telefonu i inne dane kontaktowe powiązane z kontem użytkownika. Ustalono, że grupa odpowiedzialna za incydent udostępniła pozyskane dane do pobrania w Internecie, co istotnie zwiększa ryzyko ich dalszego rozpowszechniania oraz wykorzystania przez osoby trzecie. Ze względu na charakter pozyskanych danych incydent stwarza ryzyko ich wykorzystania w działaniach socjotechnicznych, w szczególności w kampaniach phishingowych oraz ukierunkowanych próbach wyłudzenia informacji.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon"
+    ]
   },
   {
     "company": "vegehome.pl i polskiekoldry.pl",
@@ -1181,7 +1528,14 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "W kwietniu 2026 roku doszło do włamania do systemów obsługujących sklepy internetowe: vegehome.pl oraz polskiekoldry.pl, w wyniku którego osoba nieuprawniona uzyskała dostęp do bazy danych tych serwisów. Na podstawie analizy materiału potwierdzono, że wśród wykradzionych danych znajdowała się baza klientów, która została opublikowana do pobrania na jednym z forów dla cyberprzestępców. Incydent objął ponad 100 000 klientów sklepu. Dane znajdujące się w wykradzionej bazie obejmują m.in. imię i nazwisko, adres e-mail, hash hasła (bcrypt z kosztem 10), w niektórych przypadkach numer telefonu, adres zamieszkania lub adres wysyłki. Ze względu na charakter pozyskanych informacji istnieje ryzyko wykorzystania ich do ataków socjotechnicznych, takich jak spersonalizowane próby wyłudzenia danych wrażliwych."
+    "description": "W kwietniu 2026 roku doszło do włamania do systemów obsługujących sklepy internetowe: vegehome.pl oraz polskiekoldry.pl, w wyniku którego osoba nieuprawniona uzyskała dostęp do bazy danych tych serwisów. Na podstawie analizy materiału potwierdzono, że wśród wykradzionych danych znajdowała się baza klientów, która została opublikowana do pobrania na jednym z forów dla cyberprzestępców. Incydent objął ponad 100 000 klientów sklepu. Dane znajdujące się w wykradzionej bazie obejmują m.in. imię i nazwisko, adres e-mail, hash hasła (bcrypt z kosztem 10), w niektórych przypadkach numer telefonu, adres zamieszkania lub adres wysyłki. Ze względu na charakter pozyskanych informacji istnieje ryzyko wykorzystania ich do ataków socjotechnicznych, takich jak spersonalizowane próby wyłudzenia danych wrażliwych.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "haslo_hash",
+      "telefon",
+      "adres"
+    ]
   },
   {
     "company": "polsat.pl",
@@ -1202,7 +1556,13 @@
     "source": "haveibeenpwned.com",
     "sourceUrl": "https://haveibeenpwned.com/PwnedWebsites#Paidwork",
     "verified": true,
-    "description": "In March 2026, hackers claimed they had obtained data from the gig economy platform Paidwork which they then listed for sale. Almost 11GB of data allegedly obtained from the platform was subsequently posted publicly in July and contained over 23M unique email addresses. The breach also included a broad range of other data relating to the operation of the platform including user profile data, banking information, payout history for workers and passwords stored as bcrypt hashes."
+    "description": "In March 2026, hackers claimed they had obtained data from the gig economy platform Paidwork which they then listed for sale. Almost 11GB of data allegedly obtained from the platform was subsequently posted publicly in July and contained over 23M unique email addresses. The breach also included a broad range of other data relating to the operation of the platform including user profile data, banking information, payout history for workers and passwords stored as bcrypt hashes.",
+    "dataTypes": [
+      "email",
+      "rachunek",
+      "haslo_hash",
+      "inne"
+    ]
   },
   {
     "company": "SYSTHERM INFO",
@@ -1258,7 +1618,12 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "W marcu 2026 roku doszło do nieuprawnionego dostępu do zasobów baz danych powiązanych z infrastrukturą sieciową Towarzystwa Opieki nad Ociemniałymi. W wyniku incydentu osoba nieuprawniona mogła uzyskać dostęp do baz zawierających dane osobowe, w tym dane kontaktowe oraz imię i nazwisko. Na podstawie dostępnych informacji ustalono, że wykradziona baza danych nie została na ten moment nigdzie opublikowana. Ze względu na zakres pozyskanych danych istnieje ryzyko ich wykorzystania w przyszłych próbach wyłudzeń oraz atakach socjotechnicznych. Ze względu na charakter pozyskanych informacji istnieje ryzyko wykorzystania ich do ataków socjotechnicznych, takich jak spersonalizowane próby wyłudzenia danych wrażliwych."
+    "description": "W marcu 2026 roku doszło do nieuprawnionego dostępu do zasobów baz danych powiązanych z infrastrukturą sieciową Towarzystwa Opieki nad Ociemniałymi. W wyniku incydentu osoba nieuprawniona mogła uzyskać dostęp do baz zawierających dane osobowe, w tym dane kontaktowe oraz imię i nazwisko. Na podstawie dostępnych informacji ustalono, że wykradziona baza danych nie została na ten moment nigdzie opublikowana. Ze względu na zakres pozyskanych danych istnieje ryzyko ich wykorzystania w przyszłych próbach wyłudzeń oraz atakach socjotechnicznych. Ze względu na charakter pozyskanych informacji istnieje ryzyko wykorzystania ich do ataków socjotechnicznych, takich jak spersonalizowane próby wyłudzenia danych wrażliwych.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon"
+    ]
   },
   {
     "company": "Keller Polska",
@@ -1432,7 +1797,15 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "W grudniu 2025 roku doszło do włamania do systemów obsługujących sklep internetowy abfoto.pl, należący do firmy Ab Foto Sp. z o.o., w wyniku którego osoba nieuprawniona uzyskała dostęp do bazy danych klientów. Na podstawie dostępnych informacji ustalono, że wykradziona baza danych nie została na ten moment nigdzie opublikowana. Incydent objął ponad 100 000 klientów sklepu. Ze względu na zakres pozyskanych danych istnieje ryzyko ich wykorzystania w przyszłych próbach wyłudzeń oraz atakach socjotechnicznych. Dane znajdujące się w wykradzionej bazie obejmują imię i nazwisko, adres e-mail, numer telefonu, adres zamieszkania lub adres wysyłki, dane firmy (w niektórych przypadkach), numer NIP firmy (w niektórych przypadkach), kwotę zamówienia, liczbę złożonych zamówień. Ze względu na charakter pozyskanych informacji istnieje ryzyko wykorzystania ich do ataków socjotechnicznych, takich jak spersonalizowane próby wyłudzenia danych wrażliwych."
+    "description": "W grudniu 2025 roku doszło do włamania do systemów obsługujących sklep internetowy abfoto.pl, należący do firmy Ab Foto Sp. z o.o., w wyniku którego osoba nieuprawniona uzyskała dostęp do bazy danych klientów. Na podstawie dostępnych informacji ustalono, że wykradziona baza danych nie została na ten moment nigdzie opublikowana. Incydent objął ponad 100 000 klientów sklepu. Ze względu na zakres pozyskanych danych istnieje ryzyko ich wykorzystania w przyszłych próbach wyłudzeń oraz atakach socjotechnicznych. Dane znajdujące się w wykradzionej bazie obejmują imię i nazwisko, adres e-mail, numer telefonu, adres zamieszkania lub adres wysyłki, dane firmy (w niektórych przypadkach), numer NIP firmy (w niektórych przypadkach), kwotę zamówienia, liczbę złożonych zamówień. Ze względu na charakter pozyskanych informacji istnieje ryzyko wykorzystania ich do ataków socjotechnicznych, takich jak spersonalizowane próby wyłudzenia danych wrażliwych.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "adres",
+      "nip",
+      "dane_zamowien"
+    ]
   },
   {
     "company": "wkdzik.pl",
@@ -1441,7 +1814,13 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "W grudniu 2025 roku doszło do włamania do systemów obsługujących sklep internetowy wkdzik.pl, w wyniku którego osoba nieuprawniona uzyskała dostęp do kilku baz danych prowadzonych przez firmę. Na podstawie analizy materiału oraz wewnętrznych ustaleń potwierdzono, że wykradziono bazę klientów oraz bazę kontrahentów. Dodatkowo, baza danych została wystawiona na sprzedaż przez osobę podającą się za atakującego, co zwiększa ryzyko jej dalszego rozpowszechnienia. Może to oznaczać, że dane te w przyszłości zostaną wykorzystane w próbach wyłudzenia danych wrażliwych. Dane znajdujące się w wykradzionych bazach obejmują: imię, nazwisko, adres e-mail, numer telefonu oraz adres dostawy. Ze względu na charakter pozyskanych informacji istnieje ryzyko wykorzystania ich do ataków socjotechnicznych, takich jak spersonalizowane próby wyłudzenia danych logowania, informacji finansowych lub innych wrażliwych danych."
+    "description": "W grudniu 2025 roku doszło do włamania do systemów obsługujących sklep internetowy wkdzik.pl, w wyniku którego osoba nieuprawniona uzyskała dostęp do kilku baz danych prowadzonych przez firmę. Na podstawie analizy materiału oraz wewnętrznych ustaleń potwierdzono, że wykradziono bazę klientów oraz bazę kontrahentów. Dodatkowo, baza danych została wystawiona na sprzedaż przez osobę podającą się za atakującego, co zwiększa ryzyko jej dalszego rozpowszechnienia. Może to oznaczać, że dane te w przyszłości zostaną wykorzystane w próbach wyłudzenia danych wrażliwych. Dane znajdujące się w wykradzionych bazach obejmują: imię, nazwisko, adres e-mail, numer telefonu oraz adres dostawy. Ze względu na charakter pozyskanych informacji istnieje ryzyko wykorzystania ich do ataków socjotechnicznych, takich jak spersonalizowane próby wyłudzenia danych logowania, informacji finansowych lub innych wrażliwych danych.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "adres"
+    ]
   },
   {
     "company": "Chemirol",
@@ -1522,7 +1901,13 @@
     "source": "niebezpiecznik.pl",
     "sourceUrl": "https://niebezpiecznik.pl/post/wyciekly-dane-osob-zamawiajacych-jedzenie-przez-internet/",
     "verified": true,
-    "description": "Serwis zamawiania jedzenia udostępniał bez logowania dane zamówień od 2011 roku: adresy dostawy, telefony, kody do domofonów i czasem e-maile. Nie wiadomo, czy ktoś je pobrał. Lukę zablokowano."
+    "description": "Serwis zamawiania jedzenia udostępniał bez logowania dane zamówień od 2011 roku: adresy dostawy, telefony, kody do domofonów i czasem e-maile. Nie wiadomo, czy ktoś je pobrał. Lukę zablokowano.",
+    "dataTypes": [
+      "adres",
+      "telefon",
+      "email",
+      "dane_zamowien"
+    ]
   },
   {
     "company": "ANIA KRUK",
@@ -1579,7 +1964,12 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "30 października 2025 roku w sieci pojawiła się oferta sprzedaży bazy danych klientów biura podróży Itaka. W opisie oferty mówi się o 2,2 miliona rekordów. Jako dowód sprzedający udostępnił próbkę danych około 10 000 rekordów. Itaka potwierdziła, że doszło do nieuprawnionego dostępu do części systemu „Strefy Klienta”. Firma wskazuje, że ujawniono dane takie jak adresy e-mail użytkowników, imiona i nazwiska oraz numery telefonów. Zaznaczono przy tym, że nie doszło do wycieku informacji o rezerwacjach np. danych finansowych ani numerów PESEL. Według komunikatów firmy, skala wycieku to co najmniej 10 000 osób, chociaż firma przyznaje, że może być większa. Co ważne: W publicznie dostępnej ofercie (sprzedaży) udostępniono jedynie próbkę 10 000 rekordów i tylko te dane są dostępne w serwisie bezpiecznedane.gov.pl. Osoby, które nie znalazły się w tej próbce, ale mają konto w Strefie Klienta Itaki, powinny skontaktować się bezpośrednio z firmą Itaka, by dowiedzieć się, czy ich dane mogły zostać objęte incydentem."
+    "description": "30 października 2025 roku w sieci pojawiła się oferta sprzedaży bazy danych klientów biura podróży Itaka. W opisie oferty mówi się o 2,2 miliona rekordów. Jako dowód sprzedający udostępnił próbkę danych około 10 000 rekordów. Itaka potwierdziła, że doszło do nieuprawnionego dostępu do części systemu „Strefy Klienta”. Firma wskazuje, że ujawniono dane takie jak adresy e-mail użytkowników, imiona i nazwiska oraz numery telefonów. Zaznaczono przy tym, że nie doszło do wycieku informacji o rezerwacjach np. danych finansowych ani numerów PESEL. Według komunikatów firmy, skala wycieku to co najmniej 10 000 osób, chociaż firma przyznaje, że może być większa. Co ważne: W publicznie dostępnej ofercie (sprzedaży) udostępniono jedynie próbkę 10 000 rekordów i tylko te dane są dostępne w serwisie bezpiecznedane.gov.pl. Osoby, które nie znalazły się w tej próbce, ale mają konto w Strefie Klienta Itaki, powinny skontaktować się bezpośrednio z firmą Itaka, by dowiedzieć się, czy ich dane mogły zostać objęte incydentem.",
+    "dataTypes": [
+      "email",
+      "imie_nazwisko",
+      "telefon"
+    ]
   },
   {
     "company": "supergrosz.pl",
@@ -1588,7 +1978,17 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "30 października 2025 roku w sieci pojawiła się oferta sprzedaży bazy danych klientów serwisu SuperGrosz.pl, a firma potwierdziła, że doszło do naruszenia bezpieczeństwa informacji. Wśród ujawnionych danych znajdowały się imię i nazwisko, adres zamieszkania lub pobytu, numer PESEL, adres e-mail, numery telefonów, dane dotyczące dowodu osobistego i dane do logowania. Hasła były zapisane w postaci hashy, ale można je próbować łamać offline metodami słownikowymi, co ułatwiają obecne w wycieku dane takie jak PESEL, e-mail i telefon. Istnieje realne ryzyko odtworzenia prostych haseł użytkowników."
+    "description": "30 października 2025 roku w sieci pojawiła się oferta sprzedaży bazy danych klientów serwisu SuperGrosz.pl, a firma potwierdziła, że doszło do naruszenia bezpieczeństwa informacji. Wśród ujawnionych danych znajdowały się imię i nazwisko, adres zamieszkania lub pobytu, numer PESEL, adres e-mail, numery telefonów, dane dotyczące dowodu osobistego i dane do logowania. Hasła były zapisane w postaci hashy, ale można je próbować łamać offline metodami słownikowymi, co ułatwiają obecne w wycieku dane takie jak PESEL, e-mail i telefon. Istnieje realne ryzyko odtworzenia prostych haseł użytkowników.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "adres",
+      "pesel",
+      "email",
+      "telefon",
+      "dowod",
+      "login",
+      "haslo_hash"
+    ]
   },
   {
     "company": "VTK Legal",
@@ -1620,7 +2020,11 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "We wrześniu 2025 roku na publicznym kanale czatu Telegram zostały opublikowane dane dostępowe w dużej skali. Analiza przeprowadzona przez CERT Polska wskazuje, że znaczna część wpisów to powtórzenia danych z wcześniejszych incydentów. Niemniej, wśród materiału pojawiają się także rekordy sugerujące, że część danych mogła pochodzić z nowych źródeł, nawet z 2025 roku. Łącznie znalazło się tam ponad 1,8 miliona wpisów: około 1,6 miliona w formie adres e-mail i hasło, około 200 tysięcy w formie adres strony, e-mail i hasło. Część z adresów i haseł powtarza się w innych, wcześniejszych wyciekach, co dodatkowo zwiększa ryzyko ich wykorzystania przez cyberprzestępców."
+    "description": "We wrześniu 2025 roku na publicznym kanale czatu Telegram zostały opublikowane dane dostępowe w dużej skali. Analiza przeprowadzona przez CERT Polska wskazuje, że znaczna część wpisów to powtórzenia danych z wcześniejszych incydentów. Niemniej, wśród materiału pojawiają się także rekordy sugerujące, że część danych mogła pochodzić z nowych źródeł, nawet z 2025 roku. Łącznie znalazło się tam ponad 1,8 miliona wpisów: około 1,6 miliona w formie adres e-mail i hasło, około 200 tysięcy w formie adres strony, e-mail i hasło. Część z adresów i haseł powtarza się w innych, wcześniejszych wyciekach, co dodatkowo zwiększa ryzyko ich wykorzystania przez cyberprzestępców.",
+    "dataTypes": [
+      "email",
+      "haslo_jawne"
+    ]
   },
   {
     "company": "Ekotrade",
@@ -1785,7 +2189,13 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "W marcu 2025 roku opublikowano wyciek danych zawierający dane około 600 tysięcy klientów sklepu babyhit.pl. Zespół CERT Polska przeanalizował dostępny materiał i stwierdził, że wyciekiem objęte zostały m.in.: imię, nazwisko, dane adresowe, miejse dostawy, adres e-mail oraz numer telefonu. W celu weryfikacji, czy Państwa dane znalazły się w wycieku, sugerujemy użycie w wyszukiwarce zarówno Państwa adresu e-mail, jak i numeru telefonu."
+    "description": "W marcu 2025 roku opublikowano wyciek danych zawierający dane około 600 tysięcy klientów sklepu babyhit.pl. Zespół CERT Polska przeanalizował dostępny materiał i stwierdził, że wyciekiem objęte zostały m.in.: imię, nazwisko, dane adresowe, miejse dostawy, adres e-mail oraz numer telefonu. W celu weryfikacji, czy Państwa dane znalazły się w wycieku, sugerujemy użycie w wyszukiwarce zarówno Państwa adresu e-mail, jak i numeru telefonu.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "adres",
+      "email",
+      "telefon"
+    ]
   },
   {
     "company": "HENRYKA.COM",
@@ -1855,7 +2265,15 @@
     "sourceUrl": "https://spidersweb.pl/2025/02/wyciek-danych-thermomix-przepisownia.html",
     "verified": true,
     "sector": "Manufacturing",
-    "description": "Vorwerk poinformował o wycieku danych z forum Przepisownia.pl, serwisu z przepisami dla użytkowników Thermomiksa. Od 30 stycznia do 3 lutego 2025 r. osoby trzecie nielegalnie korzystały z serwera pomocniczego należącego do zewnętrznego dostawcy usług i dostały się do części danych. Mogły wyciec imiona i nazwiska, adresy, daty urodzenia, numery telefonów, adresy e-mail oraz informacje o preferencjach kulinarnych i posiadanym urządzeniu Thermomix. Według firmy hasła nie zostały przejęte, a Cookidoo, sklepy internetowe i inne usługi Vorwerk nie zostały naruszone. Serwer odłączono. Pełne dane osobowe razem z informacją o posiadanym Thermomiksie to dobry materiał na wiarygodny phishing i fałszywe „promocje” lub „serwis urządzenia”. Nie odpowiadaj na podejrzane wiadomości i nie otwieraj linków ani załączników od nieznanych nadawców."
+    "description": "Vorwerk poinformował o wycieku danych z forum Przepisownia.pl, serwisu z przepisami dla użytkowników Thermomiksa. Od 30 stycznia do 3 lutego 2025 r. osoby trzecie nielegalnie korzystały z serwera pomocniczego należącego do zewnętrznego dostawcy usług i dostały się do części danych. Mogły wyciec imiona i nazwiska, adresy, daty urodzenia, numery telefonów, adresy e-mail oraz informacje o preferencjach kulinarnych i posiadanym urządzeniu Thermomix. Według firmy hasła nie zostały przejęte, a Cookidoo, sklepy internetowe i inne usługi Vorwerk nie zostały naruszone. Serwer odłączono. Pełne dane osobowe razem z informacją o posiadanym Thermomiksie to dobry materiał na wiarygodny phishing i fałszywe „promocje” lub „serwis urządzenia”. Nie odpowiadaj na podejrzane wiadomości i nie otwieraj linków ani załączników od nieznanych nadawców.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "adres",
+      "data_urodzenia",
+      "telefon",
+      "email",
+      "inne"
+    ]
   },
   {
     "company": "Zbiór danych logowania opublikowany na forum dla przestępców",
@@ -1864,7 +2282,11 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "Na początku lutego 2025 roku na jednym z forów dla cyberprzestępców opublikowano dużą listę danych. Analiza zebranego materiału przeprowadzona przez CERT Polska wykazała, że znacząca część z upublicznionych danych znajdowała się we wcześniejszych wyciekach - najstarsze z nich datowane są na 10 lat temu. W plikach znajdowało się 11 milionów unikalnych par w formacie: email i hasło."
+    "description": "Na początku lutego 2025 roku na jednym z forów dla cyberprzestępców opublikowano dużą listę danych. Analiza zebranego materiału przeprowadzona przez CERT Polska wykazała, że znacząca część z upublicznionych danych znajdowała się we wcześniejszych wyciekach - najstarsze z nich datowane są na 10 lat temu. W plikach znajdowało się 11 milionów unikalnych par w formacie: email i hasło.",
+    "dataTypes": [
+      "email",
+      "haslo_jawne"
+    ]
   },
   {
     "company": "www.eurocert.pl",
@@ -1957,7 +2379,12 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "Pod koniec grudnia 2024 roku doszło do wycieku danych osobowych około 10 000 adwokatów i aplikantów adwokackich z izb adwokackich w całej Polsce. 14 lutego 2025 roku NRA - Naczelna Rada Adwokacka poinformowała osoby dotknięte naruszeniem o wycieku ich danych. Wśród ujawnionych informacji znalazły się m.in.: imię, nazwisko, numer PESEL oraz hashe haseł."
+    "description": "Pod koniec grudnia 2024 roku doszło do wycieku danych osobowych około 10 000 adwokatów i aplikantów adwokackich z izb adwokackich w całej Polsce. 14 lutego 2025 roku NRA - Naczelna Rada Adwokacka poinformowała osoby dotknięte naruszeniem o wycieku ich danych. Wśród ujawnionych informacji znalazły się m.in.: imię, nazwisko, numer PESEL oraz hashe haseł.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "pesel",
+      "haslo_hash"
+    ]
   },
   {
     "company": "gureco.pl",
@@ -2026,7 +2453,13 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "W październiku 2024 roku doszło do wycieku danych klientów sieci Superpharm. Na podstawie zebranego materiału oraz współpracy z firmą, zespół CERT Polska stwierdził, że wyciekły dane dotyczące 1.6 miliona klientów internetowego sklepu superpharm.pl.Wśród danych objętych wyciekiem były: imię, nazwisko, email oraz hash hasła. Dla części użytkowników wyciekły także dane odnośnie płci czy daty urodzenia."
+    "description": "W październiku 2024 roku doszło do wycieku danych klientów sieci Superpharm. Na podstawie zebranego materiału oraz współpracy z firmą, zespół CERT Polska stwierdził, że wyciekły dane dotyczące 1.6 miliona klientów internetowego sklepu superpharm.pl.Wśród danych objętych wyciekiem były: imię, nazwisko, email oraz hash hasła. Dla części użytkowników wyciekły także dane odnośnie płci czy daty urodzenia.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "haslo_hash",
+      "data_urodzenia"
+    ]
   },
   {
     "company": "Okręgowa Izba Pielęgniarek i Położnych w Gdańsku",
@@ -2035,7 +2468,12 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "Na podstawie analizy zebranego materiału zespół CERT Polska stwierdził, że wyciekowi uległy dane z Okręgowej Izby Pielęgniarek i Położnych w Gdańsku. W opublikowanych plikach zawarte są dane osobowe ponad 800 osób. Wśród danych objętych wyciekiem można znaleźć imię, nazwisko, pesel oraz adres zamieszkania."
+    "description": "Na podstawie analizy zebranego materiału zespół CERT Polska stwierdził, że wyciekowi uległy dane z Okręgowej Izby Pielęgniarek i Położnych w Gdańsku. W opublikowanych plikach zawarte są dane osobowe ponad 800 osób. Wśród danych objętych wyciekiem można znaleźć imię, nazwisko, pesel oraz adres zamieszkania.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "pesel",
+      "adres"
+    ]
   },
   {
     "company": "www.law-taxes.pl",
@@ -2126,7 +2564,14 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "W połowie sierpnia 2024 roku doszło do wycieku danych ze sklepu internetowego sklepbaterie.pl. Analiza zebranego materiału przeprowadzona przez CERT Polska wykazała, że wyciek dotyczy ponad 200 tysięcy klientów. Wśród danych objętych wyciekiem były m.in.: imię, nazwisko, email, numer telefonu, skrót hasła oraz adres dostawy."
+    "description": "W połowie sierpnia 2024 roku doszło do wycieku danych ze sklepu internetowego sklepbaterie.pl. Analiza zebranego materiału przeprowadzona przez CERT Polska wykazała, że wyciek dotyczy ponad 200 tysięcy klientów. Wśród danych objętych wyciekiem były m.in.: imię, nazwisko, email, numer telefonu, skrót hasła oraz adres dostawy.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "telefon",
+      "haslo_hash",
+      "adres"
+    ]
   },
   {
     "company": "ALAB",
@@ -2135,7 +2580,13 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "Analiza wycieku wykazała, że doszło do kradzieży wyników badań osób, które badały się bezpośrednio w placówkach firmy Alab oraz w punktach medycznych, które z firmą współpracują (jednocześnie nie będąc częścią grupy Alab). Wśród danych, które można znaleźć w upublicznionych wynikach badań, znajdują się m.in.: imię, nazwisko, data urodzenia, numer PESEL osoby badanej. Osoba, której dane zostały upublicznione, powinna być przygotowana i świadoma, że cyberprzestępcy mogą te dane wykorzystać."
+    "description": "Analiza wycieku wykazała, że doszło do kradzieży wyników badań osób, które badały się bezpośrednio w placówkach firmy Alab oraz w punktach medycznych, które z firmą współpracują (jednocześnie nie będąc częścią grupy Alab). Wśród danych, które można znaleźć w upublicznionych wynikach badań, znajdują się m.in.: imię, nazwisko, data urodzenia, numer PESEL osoby badanej. Osoba, której dane zostały upublicznione, powinna być przygotowana i świadoma, że cyberprzestępcy mogą te dane wykorzystać.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "data_urodzenia",
+      "pesel",
+      "dane_medyczne"
+    ]
   },
   {
     "company": "pgd.pl",
@@ -2155,7 +2606,16 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "Na podstawie analizy zebranego materiału zespół CERT Polska stwierdził, że wyciekowi uległy dane użytkowników portalu megamodels.pl. Pomimo, że w wycieku znajdują się informacje o ponad 182 tysiącach kont, to ich znaczna część została założona przez automaty i dane nie należą do prawdziwych osób, przez co rzeczywista skala ataku jest mniejsza. Szacujemy, że liczba kont założonych na prawdziwe dane jest mniejsza niż 40 tysięcy. Wśród danych objętych wyciekiem można znaleźć m.in.: imię, nazwisko, adres mailowy, skróty haseł, wiek, numer telefonu, województwo i miasto zamieszkania, data urodzenia, wzrost, waga, obwód w talii, rozmiar biustu, kolor i długość włosów, rozmiar obuwia, odzieży oraz biustonosza, opis profilu, a także narodowość."
+    "description": "Na podstawie analizy zebranego materiału zespół CERT Polska stwierdził, że wyciekowi uległy dane użytkowników portalu megamodels.pl. Pomimo, że w wycieku znajdują się informacje o ponad 182 tysiącach kont, to ich znaczna część została założona przez automaty i dane nie należą do prawdziwych osób, przez co rzeczywista skala ataku jest mniejsza. Szacujemy, że liczba kont założonych na prawdziwe dane jest mniejsza niż 40 tysięcy. Wśród danych objętych wyciekiem można znaleźć m.in.: imię, nazwisko, adres mailowy, skróty haseł, wiek, numer telefonu, województwo i miasto zamieszkania, data urodzenia, wzrost, waga, obwód w talii, rozmiar biustu, kolor i długość włosów, rozmiar obuwia, odzieży oraz biustonosza, opis profilu, a także narodowość.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "haslo_hash",
+      "telefon",
+      "adres",
+      "data_urodzenia",
+      "inne"
+    ]
   },
   {
     "company": "P********.pl",
@@ -2438,7 +2898,11 @@
     "source": "haveibeenpwned.com",
     "sourceUrl": "https://haveibeenpwned.com/PwnedWebsites#PolishCredentials",
     "verified": true,
-    "description": "In May 2023, a credential stuffing list of 6.3M Polish email address and password pairs appeared on a local forum. Likely obtained by malware running on victims' machines, each record included an email address and plain text password alongside the website the credentials were used on. The data included 1.2M unique email addresses."
+    "description": "In May 2023, a credential stuffing list of 6.3M Polish email address and password pairs appeared on a local forum. Likely obtained by malware running on victims' machines, each record included an email address and plain text password alongside the website the credentials were used on. The data included 1.2M unique email addresses.",
+    "dataTypes": [
+      "email",
+      "haslo_jawne"
+    ]
   },
   {
     "company": "hk-finance.pl",
@@ -2471,7 +2935,11 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "W trakcie analizy zbioru danych, zespół CERT Polska wykazał, że dane znajdujące się w wycieku, są złączeniem wielu mniejszych zbiorów pozyskanych przez złośliwe oprogramowanie typu \"[information stealer] (https://cert.pl/posts/2023/02/information-stealer/)\". W związku z tym, przestępcy mogli mieć dostęp zarówno do haseł wpisywanych na klawiaturze i mieli dostęp do danych logowania zapisanych w przeglądarkach czy menedżerach haseł."
+    "description": "W trakcie analizy zbioru danych, zespół CERT Polska wykazał, że dane znajdujące się w wycieku, są złączeniem wielu mniejszych zbiorów pozyskanych przez złośliwe oprogramowanie typu \"[information stealer] (https://cert.pl/posts/2023/02/information-stealer/)\". W związku z tym, przestępcy mogli mieć dostęp zarówno do haseł wpisywanych na klawiaturze i mieli dostęp do danych logowania zapisanych w przeglądarkach czy menedżerach haseł.",
+    "dataTypes": [
+      "login",
+      "haslo_jawne"
+    ]
   },
   {
     "company": "piszcz.pl",
@@ -2527,7 +2995,11 @@
     "source": "haveibeenpwned.com",
     "sourceUrl": "https://haveibeenpwned.com/PwnedWebsites#CERTPolandPhish",
     "verified": true,
-    "description": "In August 2023, CERT Poland observed a phishing campaign that collected credentials from 68k victims. The campaign collected email addresses and passwords via a phishing email masquerading as a purchase order confirmation. CERT Poland identified a further 202 other phishing campaigns operating on the same C2 server, which has now been dismantled."
+    "description": "In August 2023, CERT Poland observed a phishing campaign that collected credentials from 68k victims. The campaign collected email addresses and passwords via a phishing email masquerading as a purchase order confirmation. CERT Poland identified a further 202 other phishing campaigns operating on the same C2 server, which has now been dismantled.",
+    "dataTypes": [
+      "email",
+      "haslo_jawne"
+    ]
   },
   {
     "company": "zagiel.pl",
@@ -2580,7 +3052,11 @@
     "source": "bezpiecznedane.gov.pl",
     "sourceUrl": "https://bezpiecznedane.gov.pl/historia-wyciekow",
     "verified": true,
-    "description": "$23"
+    "description": "$23",
+    "dataTypes": [
+      "login",
+      "haslo_jawne"
+    ]
   },
   {
     "company": "nowiny.pl",
@@ -2622,7 +3098,11 @@
     "source": "haveibeenpwned.com",
     "sourceUrl": "https://haveibeenpwned.com/PwnedWebsites#DevilTorrents",
     "verified": true,
-    "description": "In early 2021, the Polish torrents website Devil-Torrents.pl suffered a data breach. A subset of the data including 63k unique email addresses and cracked passwords were subsequently socialised on a popular data breach sharing service."
+    "description": "In early 2021, the Polish torrents website Devil-Torrents.pl suffered a data breach. A subset of the data including 63k unique email addresses and cracked passwords were subsequently socialised on a popular data breach sharing service.",
+    "dataTypes": [
+      "email",
+      "haslo_jawne"
+    ]
   },
   {
     "company": "AgusiQ-Torrents.pl",
@@ -2631,7 +3111,13 @@
     "source": "haveibeenpwned.com",
     "sourceUrl": "https://haveibeenpwned.com/PwnedWebsites#AgusiQTorrents",
     "verified": true,
-    "description": "In September 2019, Polish torrent site AgusiQ-Torrents.pl suffered a data breach. The incident exposed 90k member records including email and IP addresses, usernames and passwords stored as MD5 hashes."
+    "description": "In September 2019, Polish torrent site AgusiQ-Torrents.pl suffered a data breach. The incident exposed 90k member records including email and IP addresses, usernames and passwords stored as MD5 hashes.",
+    "dataTypes": [
+      "email",
+      "ip",
+      "login",
+      "haslo_hash"
+    ]
   },
   {
     "company": "Morele.net",
@@ -2640,7 +3126,13 @@
     "source": "haveibeenpwned.com",
     "sourceUrl": "https://haveibeenpwned.com/PwnedWebsites#MoreleNet",
     "verified": true,
-    "description": "In October 2018, the Polish e-commerce website Morele.net suffered a data breach. The incident exposed almost 2.5 million unique email addresses alongside phone numbers, names and passwords stored as md5crypt hashes."
+    "description": "In October 2018, the Polish e-commerce website Morele.net suffered a data breach. The incident exposed almost 2.5 million unique email addresses alongside phone numbers, names and passwords stored as md5crypt hashes.",
+    "dataTypes": [
+      "email",
+      "telefon",
+      "imie_nazwisko",
+      "haslo_hash"
+    ]
   },
   {
     "company": "Autocentrum.pl",
@@ -2649,7 +3141,11 @@
     "source": "haveibeenpwned.com",
     "sourceUrl": "https://haveibeenpwned.com/PwnedWebsites#Autocentrum",
     "verified": true,
-    "description": "In February 2018, data belonging to the Polish motoring website autocentrum.pl was found online. The data contained 144k email addresses and plain text passwords."
+    "description": "In February 2018, data belonging to the Polish motoring website autocentrum.pl was found online. The data contained 144k email addresses and plain text passwords.",
+    "dataTypes": [
+      "email",
+      "haslo_jawne"
+    ]
   },
   {
     "company": "CD Projekt RED",
@@ -2658,6 +3154,11 @@
     "source": "haveibeenpwned.com",
     "sourceUrl": "https://haveibeenpwned.com/PwnedWebsites#CDProjektRed",
     "verified": true,
-    "description": "In March 2016, Polish game developer CD Projekt RED suffered a data breach. The hack of their forum led to the exposure of almost 1.9 million accounts along with usernames, email addresses and salted SHA1 passwords."
+    "description": "In March 2016, Polish game developer CD Projekt RED suffered a data breach. The hack of their forum led to the exposure of almost 1.9 million accounts along with usernames, email addresses and salted SHA1 passwords.",
+    "dataTypes": [
+      "login",
+      "email",
+      "haslo_hash"
+    ]
   }
 ]

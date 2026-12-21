@@ -134,9 +134,12 @@ export default component$((props: { attacks: Attack[] }) => {
                 {attack.description && (
                   <p class="text-sm opacity-70 mt-2">{attack.description}</p>
                 )}
-                {attack.dataTypes && attack.dataTypes.length > 0 && (
+                {attack.dataTypes && (
                   <div class="flex flex-wrap items-center gap-1 mt-2">
                     <span class="text-xs opacity-60 mr-1">Wyciekło:</span>
+                    {attack.dataTypes.length === 0 && (
+                      <span class="text-xs opacity-60 italic">zakres nieustalony</span>
+                    )}
                     {sortDataTypes(attack.dataTypes).map((dataType) => (
                       <span
                         key={dataType}
