@@ -31,6 +31,50 @@ POLISH_BREACH_NAMES = {
     'PolishCredentials',
 }
 
+# ransomware.live reports sectors in English; the site shows them in Polish.
+# Keys are ransomware.live's values (plus a few seen in hand-added entries),
+# values are the only sectors allowed in attacks.json (see validate_attacks.py).
+SECTOR_PL = {
+    'Technology': 'Technologie',
+    'Manufacturing': 'Produkcja',
+    'Professional Services': 'Usługi profesjonalne',
+    'Retail & E-Commerce': 'Handel i e-commerce',
+    'Retail': 'Handel i e-commerce',
+    'Government & Defense': 'Administracja publiczna',
+    'Healthcare': 'Ochrona zdrowia',
+    'Transportation': 'Transport i logistyka',
+    'Financial Services': 'Finanse',
+    'Education': 'Edukacja',
+    'Energy': 'Energetyka',
+    'Energy & Utilities': 'Energetyka',
+    'Agriculture and Food Production': 'Rolnictwo i żywność',
+    'Hospitality': 'Hotelarstwo i gastronomia',
+    'Hospitality and Tourism': 'Hotelarstwo i gastronomia',
+    'Construction': 'Budownictwo',
+    'Telecommunication': 'Telekomunikacja',
+    'Media & Internet': 'Media',
+    'Business Services': 'Usługi profesjonalne',
+    'Consumer Services': 'Usługi konsumenckie',
+    'Public Sector': 'Administracja publiczna',
+    'Other': 'Inne',
+}
+POLISH_SECTORS = set(SECTOR_PL.values())
+# ransomware.live placeholders that mean "no sector"
+UNKNOWN_SECTORS = {'Not Found', 'Unknown', ''}
+
+
+def translate_sector(sector):
+    if not sector or sector in UNKNOWN_SECTORS:
+        return None
+    if sector in POLISH_SECTORS:
+        return sector
+    translated = SECTOR_PL.get(sector)
+    if not translated:
+        logger.warning(f'Unknown sector "{sector}" - add it to SECTOR_PL. Using "Inne".')
+        return 'Inne'
+    return translated
+
+
 # The site's JSON proxy now answers 403 "Endpoint forbidden" to direct calls,
 # but the leak list is server-rendered into the page as a Next.js RSC payload.
 NEXT_F_PUSH_PATTERN = re.compile(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)')
@@ -80,7 +124,7 @@ def fetch_ransomware_live(api_key):
             'verified': False,
         }
         description = truncate(sanitize_description(item.get('description')))
-        for key, value in (('sector', item.get('activity')), ('group', group_name), ('description', description)):
+        for key, value in (('sector', translate_sector(item.get('activity'))), ('group', group_name), ('description', description)):
             if value:
                 entry[key] = value
         discovered = item.get('discovered')
