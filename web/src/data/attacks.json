@@ -1,5 +1,15 @@
 [
   {
+    "company": "cyberFolks",
+    "date": "2026-12-20",
+    "type": "wyciek_danych",
+    "source": "cyberfolks.pl",
+    "sourceUrl": "https://cyberfolks.pl/kontakt/",
+    "verified": true,
+    "sector": "Technology",
+    "description": "Drugi w grudniu incydent u hostingodawcy cyberFolks. 20 grudnia 2026 r. o 11:54 firma wykryła nieuprawniony dostęp do swojej infrastruktury, a atakujący miał go co najmniej od 00:42 tej nocy. Według cyberFolks była to celowa akcja z użyciem ofensywnych narzędzi AI, a jej prawdopodobnym celem było przejęcie stron www klientów, czemu zapobiegnięto. Atakujący mógł przejrzeć i pobrać dane klientów: identyfikator konta, login do hostingu, rodzaj usługi, imię i nazwisko, e-mail, telefon i adres, a przy kontach firmowych także nazwę firmy, NIP i REGON. Nie ma dowodów, że dane skopiowano. PESEL, dane dowodu osobistego i dane kart nie wyciekły. Firma zgłasza sprawę do UODO i zgłosiła ją do CSIRT NASK. Jeśli masz usługi w cyberFolks, uważaj na maile, SMS-y i telefony „od cyberFolks”, np. o odnowieniu domeny lub zaległej płatności, sprawdzaj dokładnie domenę nadawcy i loguj się do panelu, wpisując adres samodzielnie. Płatności sprawdzaj w Panelu Klienta i włącz tam kod antyphishingowy, którym firma podpisuje swoje maile. Każdą prośbę o zmianę numeru konta lub nietypową fakturę potwierdź pod znanym numerem."
+  },
+  {
     "company": "QSR24h",
     "date": "2026-12-20",
     "type": "ransomware",
