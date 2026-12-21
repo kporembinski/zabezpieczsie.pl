@@ -258,6 +258,14 @@ def load_existing():
 
 
 DUPLICATE_WINDOW_DAYS = 7
+IGNORED_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'attacks_ignored.json')
+
+
+def load_ignored_urls():
+    if not os.path.exists(IGNORED_PATH):
+        return set()
+    with open(IGNORED_PATH, 'r', encoding='utf-8') as f:
+        return set(json.load(f).get('ignored', []))
 
 
 def entry_key(entry):
@@ -289,14 +297,17 @@ def find_duplicate(entry, existing):
     return None
 
 
-def merge_and_dedupe(existing, new_entries):
+def merge_and_dedupe(existing, new_entries, ignored_urls=()):
     # Existing entries win: hand edits (sector, description, merges) survive
     # re-scraping. Only entries with an unseen key are added.
     by_key = {entry_key(entry): entry for entry in existing}
+    # A ransomware.live permalink identifies a listing even after the entry was
+    # renamed, re-sourced (verified) or deliberately removed (ignore list).
+    known_urls = {entry['sourceUrl'] for entry in existing} | set(ignored_urls)
     added, skipped = [], []
     for entry in new_entries:
         key = entry_key(entry)
-        if key in by_key:
+        if key in by_key or entry['sourceUrl'] in known_urls:
             continue
         duplicate = find_duplicate(entry, existing)
         if duplicate:
@@ -350,7 +361,7 @@ def main():
     logger.info(f'Found {len(hibp_attacks)} haveibeenpwned.com entries.')
 
     existing = load_existing()
-    merged, added, skipped = merge_and_dedupe(existing, ransomware_attacks + leak_attacks + hibp_attacks)
+    merged, added, skipped = merge_and_dedupe(existing, ransomware_attacks + leak_attacks + hibp_attacks, load_ignored_urls())
 
     with open(ATTACKS_JSON_PATH, 'w', encoding='utf-8') as f:
         json.dump(merged, f, ensure_ascii=False, indent=2)

@@ -1044,18 +1044,6 @@
     "discovered": "2026-08-21T08:29:20.326445+00:00"
   },
   {
-    "company": "GB Group S.A",
-    "date": "2026-08-11",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/R0IgR3JvdXAgUy5BQGRyYWdvbmZvcmNl",
-    "verified": false,
-    "sector": "Finanse",
-    "group": "dragonforce",
-    "description": "GB Group is one of Haiti’s largest private industrial and trading conglomerates. Headquartered in Port-au-Prince, it operates across nine core industries including construction materials, consumer goods, and energy. Recently, the organization…",
-    "discovered": "2026-08-13T14:23:49.642302+00:00"
-  },
-  {
     "company": "ETICOD",
     "date": "2026-08-09",
     "type": "ransomware",
@@ -1317,15 +1305,15 @@
     "discovered": "2026-07-13T12:41:35.056759+00:00"
   },
   {
-    "company": "Kozminski University",
+    "company": "Akademia Leona Koźmińskiego",
     "date": "2026-06-15",
     "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/S296bWluc2tpIFVuaXZlcnNpdHlAdGhlZ2VudGxlbWVu",
-    "verified": false,
+    "source": "kozminski.edu.pl",
+    "sourceUrl": "https://www.kozminski.edu.pl/en/news/cybersecurity-incident-kozminski-university",
+    "verified": true,
     "sector": "Edukacja",
     "group": "thegentlemen",
-    "description": "***.edu.pl zoominfo.com/c/kozminski-university/372606592 Kozminski University, located in Warsaw, is Poland's premier private business school and a globally recognized academic institution holding the prestigious \"Triple Crown\" accreditation.…",
+    "description": "Uczelnia potwierdziła 8.06.2026 incydent cyberbezpieczeństwa. Grupa The Gentlemen wystawiła ją na swojej stronie z wyciekami. Studenci, absolwenci i pracownicy powinni uważać na podejrzane wiadomości podszywające się pod uczelnię i zmienić hasła, jeśli używali ich także gdzie indziej.",
     "discovered": "2026-06-15T12:57:09.815284+00:00"
   },
   {
@@ -1353,19 +1341,7 @@
     "discovered": "2026-05-24T09:01:17.495332+00:00"
   },
   {
-    "company": "tvnmedia.com",
-    "date": "2026-05-22",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/dHZubWVkaWEuY29tQGFwdDcz",
-    "verified": false,
-    "sector": "Technologie",
-    "group": "apt73",
-    "description": "TVN Media is a multimedia company from Panama, engaged in broadcasting, radio, digital media and ...",
-    "discovered": "2026-05-22T09:50:34.524704+00:00"
-  },
-  {
-    "company": "Wysza Szkoa Biznesu National Louis University",
+    "company": "Wyższa Szkoła Biznesu – National Louis University",
     "date": "2026-05-19",
     "type": "ransomware",
     "source": "ransomware.live",
@@ -1466,12 +1442,12 @@
     "company": "Uniwersytet Warszawski",
     "date": "2026-04-15",
     "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/VW5pd2Vyc3l0ZXQgV2Fyc3phd3NraUBpbnRlcmxvY2s",
-    "verified": false,
+    "source": "bankier.pl",
+    "sourceUrl": "https://www.bankier.pl/wiadomosc/Cyberatak-na-UW-Przechwycone-dane-nie-zostaly-zaszyfrowane-9121682.html",
+    "verified": true,
     "sector": "Edukacja",
     "group": "interlock",
-    "description": "The Faculty of Management at the University of Warsaw is a leading institution in the field of business education, offering a wide range of undergraduate and graduate programs that combine theory with practical experience. However, it is not known…",
+    "description": "Uczelnia i minister cyfryzacji potwierdzili cyberatak na Uniwersytet Warszawski. Grupa Interlock przyznała się do niego i opublikowała część wykradzionych danych. Według uczelni dane zostały skopiowane, ale nie zaszyfrowane. Studenci, pracownicy i absolwenci UW powinni uważać na phishing podszywający się pod uczelnię i USOS oraz rozważyć zastrzeżenie PESEL w mObywatelu.",
     "discovered": "2026-04-15T19:15:18.072523+00:00"
   },
   {
@@ -1497,30 +1473,6 @@
     "group": "nova",
     "description": "mkfoam.pl is the official website of M&K Foam Koło, a Polish manufacturer that specializes in sleep products like mattresses and beds - corp get in touch with us, thanks.",
     "discovered": "2026-04-05T19:16:17.800782+00:00"
-  },
-  {
-    "company": "asseco-ce.com",
-    "date": "2026-04-03",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/YXNzZWNvLWNlLmNvbUBBTFAtMDAx",
-    "verified": false,
-    "sector": "Technologie",
-    "group": "ALP-001",
-    "description": "Country: Slovakia , Revenue: $4.4 billion Storage: 230GB Description: Asseco Central Europe (Asseco CE) is one of the strongest software houses in Central and Eastern Europe. It is active in Slovakia, the Czech Republic, Hungary, Germany, Austria…",
-    "discovered": "2026-04-03T10:35:08.283527+00:00"
-  },
-  {
-    "company": "RAKS Sp. z o.o. b Leaked",
-    "date": "2026-04-02",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/UkFLUyBTcC4geiBvLm8uIGIgTGVha2VkQGNvaW5iYXNlY2FydGVs",
-    "verified": false,
-    "sector": "Produkcja",
-    "group": "coinbasecartel",
-    "description": "[AI generated] N/A",
-    "discovered": "2026-04-02T15:27:53.934817+00:00"
   },
   {
     "company": "Udemy",
@@ -1578,18 +1530,6 @@
       "haslo_hash",
       "inne"
     ]
-  },
-  {
-    "company": "SYSTHERM INFO",
-    "date": "2026-03-26",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/U1lTVEhFUk0gSU5GT0B0aGVnZW50bGVtZW4",
-    "verified": false,
-    "sector": "Technologie",
-    "group": "thegentlemen",
-    "description": "systherm-info.pl Systherm Info Sp. z o.o. is a Polish IT company headquartered in Poznan, founded in 1996. It specializes in GIS (Geographic Information Systems), IT solutions, and software security — most notably developing GEO-INFO, a leading land…",
-    "discovered": "2026-04-19T17:09:40.532673+00:00"
   },
   {
     "company": "Salag",
@@ -1664,7 +1604,7 @@
     "discovered": "2026-02-24T19:34:03.696979+00:00"
   },
   {
-    "company": "CROSS JEANS Zakrt",
+    "company": "Cross Jeans",
     "date": "2026-02-15",
     "type": "ransomware",
     "source": "ransomware.live",
@@ -1856,25 +1796,13 @@
     "company": "Chemirol",
     "date": "2025-11-27",
     "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/Q2hlbWlyb2xAcGF5b3V0c2tpbmc",
-    "verified": false,
+    "source": "pap.pl (komunikat firmy)",
+    "sourceUrl": "https://www.pap.pl/mediaroom/wazny-komunikat-przedsiebiorstwa-uslugowo-handlowego-chemirol-sp-z-oo-dotyczacy",
+    "verified": true,
     "sector": "Rolnictwo i żywność",
     "group": "payoutsking",
-    "description": "[AI generated] Chemirol is a Polish company acknowledged in the agricultural market for offering a wide variety of services including purchase of agricultural produce, supply of fertilizers, and fuel. It also engages in grain trading, milling, oil…",
+    "description": "Firma z Mogilna z branży rolniczej opublikowała w PAP komunikat o naruszeniu ochrony danych osobowych. Grupa PayoutsKing twierdzi, że wykradła 704 GB danych. Klienci i kontrahenci powinni uważać na fałszywe faktury i prośby o zmianę numeru konta.",
     "discovered": "2026-01-14T21:38:25.283934+00:00"
-  },
-  {
-    "company": "Marlex Human Capital",
-    "date": "2025-11-25",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/TWFybGV4IEh1bWFuIENhcGl0YWxAcmh5c2lkYQ",
-    "verified": false,
-    "sector": "Usługi profesjonalne",
-    "group": "rhysida",
-    "description": "Marlex Human Capital",
-    "discovered": "2025-11-25T09:49:54.494480+00:00"
   },
   {
     "company": "mToilet",
@@ -1913,7 +1841,7 @@
     "discovered": "2025-11-06T07:49:10.754767+00:00"
   },
   {
-    "company": "fabrity.local",
+    "company": "Fabrity",
     "date": "2025-11-01",
     "type": "ransomware",
     "source": "ransomware.live",
@@ -2059,12 +1987,12 @@
     "company": "Ekotrade",
     "date": "2025-08-29",
     "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/RWtvdHJhZGVAcWlsaW4",
-    "verified": false,
+    "source": "gov.pl",
+    "sourceUrl": "https://www.gov.pl/attachment/853ebb51-b2a8-42ae-978e-322e41ffd699",
+    "verified": true,
     "sector": "Usługi profesjonalne",
     "group": "qilin",
-    "description": "EKOTRADE was founded in 1991. It operates on the Polish market and is one of the leaders in the security industry. EKOTRADE offers extensive experience, knowledge, and the highest quality services available on the market. The diligence and pr ...",
+    "description": "Pełnomocnik Rządu ds. Cyberbezpieczeństwa potwierdził atak na firmę Ekotrade. Według CSIRT wyciekły m.in. dane dostępowe do kont serwisowych u klientów i specyfikacje techniczne projektów. Klienci powinni zablokować zdalny dostęp i VPN firmy Ekotrade, zmienić poświadczenia w powiązanych systemach i włączyć uwierzytelnianie dwuskładnikowe na kontach serwisowych. Do ataku przyznała się grupa Qilin.",
     "discovered": "2025-09-10T19:42:11.549813+00:00"
   },
   {
@@ -2090,18 +2018,6 @@
     "group": "everest",
     "description": "[AI generated] BRIJU.PL is a leading Polish company that specializes in the production and distribution of silver and gold jewelry. Their product range includes rings, necklaces, bracelets, earrings, and pendants, some of which are adorned with…",
     "discovered": "2025-08-15T15:09:07.948415+00:00"
-  },
-  {
-    "company": "Trans-Tex",
-    "date": "2025-08-12",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/VHJhbnMtVGV4QHJoeXNpZGE",
-    "verified": false,
-    "sector": "Produkcja",
-    "group": "rhysida",
-    "description": "Trans-Tex Trans-Tex has been the leader in narrow web dye sublimation printing for over 25 years.",
-    "discovered": "2025-08-12T05:42:27.699560+00:00"
   },
   {
     "company": "ELZAB",
@@ -2155,12 +2071,12 @@
     "company": "SMYK",
     "date": "2025-04-07",
     "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/U01ZS0Bha2lyYQ",
-    "verified": false,
+    "source": "android.com.pl",
+    "sourceUrl": "https://android.com.pl/tech/915143-smyk-cyberatak-wyciekly-dane-klientow",
+    "verified": true,
     "sector": "Handel i e-commerce",
     "group": "akira",
-    "description": "SMYK stores offer a wide selection of clothing and footwear, toys , baby accessories and other products for children aged 0-14. The SMYK chain’s advantage is the availability of a multitude of pro ducts of various categories for children aged 0-14…",
+    "description": "Sieć sklepów dla dzieci potwierdziła cyberatak z 17.03.2025 i wyciek danych klientów. Grupa Akira opublikowała firmę na swojej stronie z wyciekami. Klienci SMYK-a powinni uważać na e-maile i SMS-y o rzekomych zamówieniach, zwrotach i dopłatach.",
     "discovered": "2025-04-07T16:12:54.036170+00:00"
   },
   {
@@ -2318,15 +2234,15 @@
     ]
   },
   {
-    "company": "www.eurocert.pl",
+    "company": "EuroCert",
     "date": "2025-01-15",
     "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/d3d3LmV1cm9jZXJ0LnBsQHJhbnNvbWh1Yg",
-    "verified": false,
+    "source": "gov.pl",
+    "sourceUrl": "https://www.gov.pl/web/cyfryzacja/komunikat-pelnomocnika-rzadu-do-spraw-cyberbezpieczenstwa-ws-wycieku-danych-w-wyniku-cyberataku-wobec-firmy-eurocert-sp-z-oo",
+    "verified": true,
     "sector": "Usługi profesjonalne",
     "group": "ransomhub",
-    "description": "[AI generated] Eurocert.pl is a Polish company specializing in the auditing and certification of management systems. They provide a wide range of services including ISO certification for quality management, environmental management, and food safety…",
+    "description": "Dostawca podpisów kwalifikowanych potwierdził atak ransomware, a Pełnomocnik Rządu ds. Cyberbezpieczeństwa wydał komunikat o wycieku danych. Do ataku przyznała się grupa RansomHub. Klienci i firmy współpracujące z EuroCertem powinni zmienić dane logowania do systemów, w których korzystali z jego usług, i uważać na phishing.",
     "discovered": "2025-01-15T03:34:08.943268+00:00"
   },
   {
@@ -2340,30 +2256,6 @@
     "group": "qilin",
     "description": "The Wertex Group is committed in providing product utilizing the lastest innovative technologies in fabrics and fibers. It takes dedication to our craft, a commitment to quality and a genuine and ongoing understanding of our customers' needs ...",
     "discovered": "2025-04-07T15:54:48.120722+00:00"
-  },
-  {
-    "company": "ekome#####",
-    "date": "2024-12-24",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/ZWtvbWUjIyMjI0BjbG9w",
-    "verified": false,
-    "sector": "Ochrona zdrowia",
-    "group": "clop",
-    "description": "Presumed victim name: Ekomed Health - Cl0p announcement. We have data of many companies who use cleo. Our teams are reaching and calling your company and provide your special secret chat.",
-    "discovered": "2024-12-24T23:05:07.654325+00:00"
-  },
-  {
-    "company": "sklepbaterie.pl",
-    "date": "2024-12-20",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/c2tsZXBiYXRlcmllLnBsQGZ1bmtzZWM",
-    "verified": false,
-    "sector": "Handel i e-commerce",
-    "group": "funksec",
-    "description": "[AI generated] Sklepbaterie.pl is a Polish company specializing in the sale of batteries and related accessories. They offer a wide range of products, including batteries for various electronic devices, automotive batteries, and power solutions for…",
-    "discovered": "2024-12-20T04:25:41.725395+00:00"
   },
   {
     "company": "Polskie Wydawnictwo Muzyczne",
@@ -2440,15 +2332,15 @@
     "discovered": "2024-12-03T22:24:43.437837+00:00"
   },
   {
-    "company": "Atende Software's",
+    "company": "Atende",
     "date": "2024-10-20",
     "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/QXRlbmRlIFNvZnR3YXJlJ3NAaHVudGVycw",
-    "verified": false,
+    "source": "csoonline.com",
+    "sourceUrl": "https://www.csoonline.com/article/3593905/atende-refused-to-pay-the-ransom-and-now-pays-the-price.html",
+    "verified": true,
     "sector": "Technologie",
     "group": "hunters",
-    "description": "Country : Poland - Exfiltraded data : yes - Encrypted data : no",
+    "description": "Spółka ogłosiła incydent 4.10.2024. Odmówiła zapłaty okupu, więc grupa Hunters International opublikowała wykradzione dane, m.in. umowy i dane pracowników z jednego serwera plików. Atende ostrzegało przed phishingiem podszywającym się pod pracowników firmy.",
     "discovered": "2024-10-20T15:07:32.931357+00:00"
   },
   {
@@ -2467,13 +2359,18 @@
     "company": "AIUT",
     "date": "2024-10-08",
     "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/QUlVVEBodW50ZXJz",
-    "verified": false,
+    "source": "aiut.com",
+    "sourceUrl": "https://aiut.com/en/security-incident-additional-information/",
+    "verified": true,
     "sector": "Technologie",
     "group": "hunters",
-    "description": "Country : Poland - Exfiltraded data : yes - Encrypted data : yes",
-    "discovered": "2024-10-08T17:40:48.435304+00:00"
+    "description": "Firma z Gliwic potwierdziła nieuprawniony dostęp do systemów między 5 a 22.09.2024. Wyciekły m.in. imiona i nazwiska, numery PESEL i skany dokumentów tożsamości. Pełnomocnik Rządu zalecił klientom zablokowanie zdalnego dostępu kont serwisowych AIUT i zmianę haseł. Do ataku przyznała się grupa Hunters International. Osoby, których dane dotyczą, powinny zastrzec PESEL.",
+    "discovered": "2024-10-08T17:40:48.435304+00:00",
+    "dataTypes": [
+      "pesel",
+      "dowod",
+      "imie_nazwisko"
+    ]
   },
   {
     "company": "superpharm.pl",
@@ -2502,7 +2399,8 @@
       "imie_nazwisko",
       "pesel",
       "adres"
-    ]
+    ],
+    "group": "RansomHub"
   },
   {
     "company": "www.law-taxes.pl",
@@ -2517,27 +2415,15 @@
     "discovered": "2024-09-27T00:18:13.235165+00:00"
   },
   {
-    "company": "oipip.gda.pl",
-    "date": "2024-08-28",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/b2lwaXAuZ2RhLnBsQHJhbnNvbWh1Yg",
-    "verified": false,
-    "sector": "Administracja publiczna",
-    "group": "ransomhub",
-    "description": "The company \"oipip.gda.pl\" is associated with the Regional Chamber of Nurses and Midwives in Gdańsk, Poland. It focuses on the professional development, regulation, and representation of nurses and midwives within the region. The organization…",
-    "discovered": "2024-09-18T09:55:19.234794+00:00"
-  },
-  {
-    "company": "SuperDrob S.A.",
+    "company": "SuperDrob",
     "date": "2024-08-16",
     "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/U3VwZXJEcm9iIFMuQS5AaHVudGVycw",
-    "verified": false,
+    "source": "cert.orange.pl",
+    "sourceUrl": "https://cert.orange.pl/wp-content/uploads/2024/10/CERTOPL_CTI_Hunters_International.pdf",
+    "verified": true,
     "sector": "Rolnictwo i żywność",
     "group": "hunters",
-    "description": "Country : Poland - Exfiltraded data : yes - Encrypted data : yes",
+    "description": "Producent drobiu potwierdził atak. Grupa Hunters International opublikowała dane we wrześniu 2024, m.in. dane dostępowe do usług firmy, klucze licencyjne i nazwiska pracowników.",
     "discovered": "2024-08-16T16:53:37.264997+00:00"
   },
   {
@@ -2615,7 +2501,8 @@
       "data_urodzenia",
       "pesel",
       "dane_medyczne"
-    ]
+    ],
+    "group": "RA World"
   },
   {
     "company": "pgd.pl",
@@ -2645,18 +2532,6 @@
       "data_urodzenia",
       "inne"
     ]
-  },
-  {
-    "company": "P********.pl",
-    "date": "2024-06-30",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/UCoqKioqKioqLnBsQGNsb2Fr",
-    "verified": false,
-    "sector": "Usługi profesjonalne",
-    "group": "cloak",
-    "description": "Country: Poland",
-    "discovered": "2024-06-30T18:19:10.413616+00:00"
   },
   {
     "company": "mgops.sedziszow-mlp.pl",
@@ -2695,40 +2570,16 @@
     "discovered": "2024-05-06T13:30:25.644651+00:00"
   },
   {
-    "company": "CD Projekt!",
-    "date": "2024-04-19",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/Q0QgUHJvamVrdCFAaGVsbG9nb29raWU",
-    "verified": false,
-    "sector": "Technologie",
-    "group": "hellogookie",
-    "description": "How you doin? I just remembered some passwords... do you have it? ah, whatever... just leave it here... w3: oJX&S5678536Y8as%23 gwent: GyrS^&4A89x, w3rtx: NIh\\*AS^8x0Xppw thronebreaker: AN87*-2047UIOSh78^X magnet:?xt=urn:btih:44134E7ADE0F85E0...",
-    "discovered": "2024-04-19T08:12:15.965791+00:00"
-  },
-  {
     "company": "Starostwo Powiatowe w Świebodzinie",
     "date": "2024-04-11",
     "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/U3Rhcm9zdHdvIFBvd2lhdG93ZSB3IMWad2llYm9kemluaWVAcGxheQ",
-    "verified": false,
+    "source": "Dziennik Urzędowy Woj. Lubuskiego",
+    "sourceUrl": "https://www.inforlex.pl/download/akty_pdf,U71,2025,58,491.pdf",
+    "verified": true,
     "sector": "Administracja publiczna",
     "group": "play",
-    "description": "Poland",
+    "description": "Starosta potwierdził na posiedzeniu powiatowej komisji bezpieczeństwa 21.06.2024 cyberatak na starostwo w maju 2024. Według protokołu nikt nie zażądał okupu. Do ataku przyznała się grupa Play.",
     "discovered": "2024-05-22T00:58:45.911624+00:00"
-  },
-  {
-    "company": "Tbr Kowalczyk",
-    "date": "2024-03-27",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/VGJyIEtvd2FsY3p5a0BwbGF5",
-    "verified": false,
-    "sector": "Produkcja",
-    "group": "play",
-    "description": "Poland",
-    "discovered": "2024-03-27T14:57:43.300082+00:00"
   },
   {
     "company": "European Centre for Compensation",
@@ -2741,17 +2592,6 @@
     "group": "akira",
     "description": "Europejskie Centrum Odszkodowan is involved in claim payments from parties who may have caused to the accident or insured the loss. These guys decided to make their data available for everyone and we will help them. In the 72GB archive you will find…",
     "discovered": "2024-03-25T17:49:38.459214+00:00"
-  },
-  {
-    "company": "ALAB laboratoria",
-    "date": "2024-03-21",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/QUxBQiBsYWJvcmF0b3JpYUByYXdvcmxk",
-    "verified": false,
-    "sector": "Ochrona zdrowia",
-    "group": "raworld",
-    "discovered": "2024-03-21T00:23:08.545738+00:00"
   },
   {
     "company": "cdtmedicus.pl",
@@ -2814,7 +2654,7 @@
     "discovered": "2024-02-14T08:57:41.303767+00:00"
   },
   {
-    "company": "Sanok Rubber CompanySpólka Akcyjna",
+    "company": "Sanok Rubber Company S.A.",
     "date": "2024-02-13",
     "type": "ransomware",
     "source": "ransomware.live",
@@ -2826,18 +2666,7 @@
     "discovered": "2024-02-13T10:04:22.234533+00:00"
   },
   {
-    "company": "ALAB laboratoria ",
-    "date": "2023-11-26",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/QUxBQiBsYWJvcmF0b3JpYSBAcmF3b3JsZA",
-    "verified": false,
-    "sector": "Ochrona zdrowia",
-    "group": "raworld",
-    "discovered": "2023-11-26T05:36:24.320554+00:00"
-  },
-  {
-    "company": "Naftor and Grupa Pern (Naftoport/ SIARKOPOL/ SARMATIA/ NAFTOSERWIS) is the most dangerous ",
+    "company": "Naftor (Grupa PERN)",
     "date": "2023-11-14",
     "type": "ransomware",
     "source": "ransomware.live",
@@ -2871,18 +2700,6 @@
     "group": "8base",
     "description": "Maintaining the company’s effectiveness at an appropriate level requires strict control of the telecommunications network’s performance.Facing these needs, Notel offers a wide range of products and services that enable effective analysis,…",
     "discovered": "2023-09-28T05:35:22.745483+00:00"
-  },
-  {
-    "company": "The Polish AmericanAssociation",
-    "date": "2023-09-27",
-    "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/VGhlIFBvbGlzaCBBbWVyaWNhbkFzc29jaWF0aW9uQGFraXJh",
-    "verified": false,
-    "sector": "Administracja publiczna",
-    "group": "akira",
-    "description": "Have you ever been interested in the US-Poland friendship details? The Polish American Association is ready to share it's internallive secrets. 185GB SQL will be available for downloading soon. Who cares of immigrants, right?",
-    "discovered": "2023-09-27T13:11:07.362279+00:00"
   },
   {
     "company": "Polanglo",
@@ -2986,12 +2803,12 @@
     "company": "PESA Bydgoszcz",
     "date": "2023-04-11",
     "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/UEVTQSBCeWRnb3N6Y3pAcGxheQ",
-    "verified": false,
+    "source": "pesa.pl",
+    "sourceUrl": "https://pesa.pl/en/announcement-regarding-security-incident/",
+    "verified": true,
     "sector": "Produkcja",
     "group": "play",
-    "description": "Poland",
+    "description": "Producent pojazdów szynowych potwierdził atak na systemy IT z 2.04.2023. Według firmy incydent wykryto wcześnie, produkcja trwała, a systemy w pociągach i tramwajach nie były zagrożone. Do ataku przyznała się grupa Play.",
     "discovered": "2023-04-11T20:51:18.710044+00:00"
   },
   {
