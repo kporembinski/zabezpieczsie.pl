@@ -1044,6 +1044,18 @@
     "discovered": "2026-08-21T08:29:20.326445+00:00"
   },
   {
+    "company": "GB Group S.A",
+    "date": "2026-08-11",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/R0IgR3JvdXAgUy5BQGRyYWdvbmZvcmNl",
+    "verified": false,
+    "sector": "Finanse",
+    "group": "dragonforce",
+    "description": "GB Group is one of Haiti’s largest private industrial and trading conglomerates. Headquartered in Port-au-Prince, it operates across nine core industries including construction materials, consumer goods, and energy. Recently, the organization…",
+    "discovered": "2026-08-13T14:23:49.642302+00:00"
+  },
+  {
     "company": "ETICOD",
     "date": "2026-08-09",
     "type": "ransomware",
@@ -1341,6 +1353,18 @@
     "discovered": "2026-05-24T09:01:17.495332+00:00"
   },
   {
+    "company": "tvnmedia.com",
+    "date": "2026-05-22",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/dHZubWVkaWEuY29tQGFwdDcz",
+    "verified": false,
+    "sector": "Technologie",
+    "group": "apt73",
+    "description": "TVN Media is a multimedia company from Panama, engaged in broadcasting, radio, digital media and ...",
+    "discovered": "2026-05-22T09:50:34.524704+00:00"
+  },
+  {
     "company": "Wyższa Szkoła Biznesu – National Louis University",
     "date": "2026-05-19",
     "type": "ransomware",
@@ -1473,6 +1497,18 @@
     "group": "nova",
     "description": "mkfoam.pl is the official website of M&K Foam Koło, a Polish manufacturer that specializes in sleep products like mattresses and beds - corp get in touch with us, thanks.",
     "discovered": "2026-04-05T19:16:17.800782+00:00"
+  },
+  {
+    "company": "asseco-ce.com",
+    "date": "2026-04-03",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/YXNzZWNvLWNlLmNvbUBBTFAtMDAx",
+    "verified": false,
+    "sector": "Technologie",
+    "group": "ALP-001",
+    "description": "Country: Slovakia , Revenue: $4.4 billion Storage: 230GB Description: Asseco Central Europe (Asseco CE) is one of the strongest software houses in Central and Eastern Europe. It is active in Slovakia, the Czech Republic, Hungary, Germany, Austria…",
+    "discovered": "2026-04-03T10:35:08.283527+00:00"
   },
   {
     "company": "Udemy",
@@ -1805,6 +1841,18 @@
     "discovered": "2026-01-14T21:38:25.283934+00:00"
   },
   {
+    "company": "Marlex Human Capital",
+    "date": "2025-11-25",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/TWFybGV4IEh1bWFuIENhcGl0YWxAcmh5c2lkYQ",
+    "verified": false,
+    "sector": "Usługi profesjonalne",
+    "group": "rhysida",
+    "description": "Marlex Human Capital",
+    "discovered": "2025-11-25T09:49:54.494480+00:00"
+  },
+  {
     "company": "mToilet",
     "date": "2025-11-23",
     "type": "ransomware",
@@ -2018,6 +2066,18 @@
     "group": "everest",
     "description": "[AI generated] BRIJU.PL is a leading Polish company that specializes in the production and distribution of silver and gold jewelry. Their product range includes rings, necklaces, bracelets, earrings, and pendants, some of which are adorned with…",
     "discovered": "2025-08-15T15:09:07.948415+00:00"
+  },
+  {
+    "company": "Trans-Tex",
+    "date": "2025-08-12",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/VHJhbnMtVGV4QHJoeXNpZGE",
+    "verified": false,
+    "sector": "Produkcja",
+    "group": "rhysida",
+    "description": "Trans-Tex Trans-Tex has been the leader in narrow web dye sublimation printing for over 25 years.",
+    "discovered": "2025-08-12T05:42:27.699560+00:00"
   },
   {
     "company": "ELZAB",
@@ -2256,6 +2316,18 @@
     "group": "qilin",
     "description": "The Wertex Group is committed in providing product utilizing the lastest innovative technologies in fabrics and fibers. It takes dedication to our craft, a commitment to quality and a genuine and ongoing understanding of our customers' needs ...",
     "discovered": "2025-04-07T15:54:48.120722+00:00"
+  },
+  {
+    "company": "ekome#####",
+    "date": "2024-12-24",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/ZWtvbWUjIyMjI0BjbG9w",
+    "verified": false,
+    "sector": "Ochrona zdrowia",
+    "group": "clop",
+    "description": "Presumed victim name: Ekomed Health - Cl0p announcement. We have data of many companies who use cleo. Our teams are reaching and calling your company and provide your special secret chat.",
+    "discovered": "2024-12-24T23:05:07.654325+00:00"
   },
   {
     "company": "Polskie Wydawnictwo Muzyczne",
@@ -2534,6 +2606,18 @@
     ]
   },
   {
+    "company": "P********.pl",
+    "date": "2024-06-30",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/UCoqKioqKioqLnBsQGNsb2Fr",
+    "verified": false,
+    "sector": "Usługi profesjonalne",
+    "group": "cloak",
+    "description": "Country: Poland",
+    "discovered": "2024-06-30T18:19:10.413616+00:00"
+  },
+  {
     "company": "mgops.sedziszow-mlp.pl",
     "date": "2024-05-25",
     "type": "ransomware",
@@ -2700,6 +2784,18 @@
     "group": "8base",
     "description": "Maintaining the company’s effectiveness at an appropriate level requires strict control of the telecommunications network’s performance.Facing these needs, Notel offers a wide range of products and services that enable effective analysis,…",
     "discovered": "2023-09-28T05:35:22.745483+00:00"
+  },
+  {
+    "company": "The Polish AmericanAssociation",
+    "date": "2023-09-27",
+    "type": "ransomware",
+    "source": "ransomware.live",
+    "sourceUrl": "https://www.ransomware.live/id/VGhlIFBvbGlzaCBBbWVyaWNhbkFzc29jaWF0aW9uQGFraXJh",
+    "verified": false,
+    "sector": "Administracja publiczna",
+    "group": "akira",
+    "description": "Have you ever been interested in the US-Poland friendship details? The Polish American Association is ready to share it's internallive secrets. 185GB SQL will be available for downloading soon. Who cares of immigrants, right?",
+    "discovered": "2023-09-27T13:11:07.362279+00:00"
   },
   {
     "company": "Polanglo",

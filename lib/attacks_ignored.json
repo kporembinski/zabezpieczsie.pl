@@ -1,5 +1,5 @@
 {
-  "_comment": "Linki ransomware.live, których scraper nie dodaje ponownie: wpisy usunięte (duplikaty, podmioty niepolskie, nieczytelne nazwy) albo scalone z wpisem z innego źródła.",
+  "_comment": "Linki ransomware.live, których scraper nie dodaje ponownie: duplikaty usunięte z pliku albo wpisy scalone z wpisem z innego źródła.",
   "ignored": [
     "https://www.ransomware.live/id/Q0QgUHJvamVrdCFAaGVsbG9nb29raWU",
     "https://www.ransomware.live/id/Q2hlbWlyb2xAcGF5b3V0c2tpbmc",
@@ -7,26 +7,18 @@
     "https://www.ransomware.live/id/QUxBQiBsYWJvcmF0b3JpYSBAcmF3b3JsZA",
     "https://www.ransomware.live/id/QUxBQiBsYWJvcmF0b3JpYUByYXdvcmxk",
     "https://www.ransomware.live/id/QXRlbmRlIFNvZnR3YXJlJ3NAaHVudGVycw",
-    "https://www.ransomware.live/id/R0IgR3JvdXAgUy5BQGRyYWdvbmZvcmNl",
     "https://www.ransomware.live/id/RG9tIERldmVsb3BtZW50QHFpbGlu",
     "https://www.ransomware.live/id/RWtvdHJhZGVAcWlsaW4",
     "https://www.ransomware.live/id/S296bWluc2tpIFVuaXZlcnNpdHlAdGhlZ2VudGxlbWVu",
-    "https://www.ransomware.live/id/TWFybGV4IEh1bWFuIENhcGl0YWxAcmh5c2lkYQ",
     "https://www.ransomware.live/id/U01ZS0Bha2lyYQ",
     "https://www.ransomware.live/id/U1lTVEhFUk0gSU5GT0B0aGVnZW50bGVtZW4",
     "https://www.ransomware.live/id/U3Rhcm9zdHdvIFBvd2lhdG93ZSB3IMWad2llYm9kemluaWVAcGxheQ",
     "https://www.ransomware.live/id/U3VwZXJEcm9iIFMuQS5AaHVudGVycw",
-    "https://www.ransomware.live/id/UCoqKioqKioqLnBsQGNsb2Fr",
     "https://www.ransomware.live/id/UEVTQSBCeWRnb3N6Y3pAcGxheQ",
     "https://www.ransomware.live/id/UkFLUyBTcC4geiBvLm8uIGIgTGVha2VkQGNvaW5iYXNlY2FydGVs",
-    "https://www.ransomware.live/id/VGhlIFBvbGlzaCBBbWVyaWNhbkFzc29jaWF0aW9uQGFraXJh",
-    "https://www.ransomware.live/id/VHJhbnMtVGV4QHJoeXNpZGE",
     "https://www.ransomware.live/id/VW5pd2Vyc3l0ZXQgV2Fyc3phd3NraUBpbnRlcmxvY2s",
-    "https://www.ransomware.live/id/YXNzZWNvLWNlLmNvbUBBTFAtMDAx",
-    "https://www.ransomware.live/id/ZWtvbWUjIyMjI0BjbG9w",
     "https://www.ransomware.live/id/b2lwaXAuZ2RhLnBsQHJhbnNvbWh1Yg",
     "https://www.ransomware.live/id/c2tsZXBiYXRlcmllLnBsQGZ1bmtzZWM",
-    "https://www.ransomware.live/id/d3d3LmV1cm9jZXJ0LnBsQHJhbnNvbWh1Yg",
-    "https://www.ransomware.live/id/dHZubWVkaWEuY29tQGFwdDcz"
+    "https://www.ransomware.live/id/d3d3LmV1cm9jZXJ0LnBsQHJhbnNvbWh1Yg"
   ]
 }
