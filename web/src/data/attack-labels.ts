@@ -1,27 +1,28 @@
 import type { DataType } from "~/types/Attack";
 
-// Order here is the display order on the page.
+// Order here is the display order on the page: most dangerous first
+// (identity theft, emptying an account, account takeover), least at the end.
 export const DATA_TYPE_LABELS: Record<DataType, string> = {
   pesel: 'PESEL',
   dowod: 'Nr dowodu / dokumentu',
-  haslo_jawne: 'Hasło (jawny tekst)',
   karta: 'Dane karty',
+  haslo_jawne: 'Hasło (jawny tekst)',
   dane_medyczne: 'Dane medyczne',
-  haslo_hash: 'Hash hasła',
   rachunek: 'Nr rachunku',
-  imie_nazwisko: 'Imię i nazwisko',
-  email: 'E-mail',
-  telefon: 'Telefon',
-  adres: 'Adres',
+  haslo_hash: 'Hash hasła',
+  dokumenty: 'Dokumenty / pliki',
   data_urodzenia: 'Data urodzenia',
+  adres: 'Adres',
+  imie_nazwisko: 'Imię i nazwisko',
+  telefon: 'Telefon',
+  email: 'E-mail',
   nip: 'NIP',
   regon: 'REGON',
   login: 'Login',
   dane_zamowien: 'Dane zamówień',
-  dokumenty: 'Dokumenty / pliki',
   ip: 'Adres IP',
   inne: 'Inne',
-};
+}
 
 // Categories that let someone take a loan, empty an account or log in as you.
 export const SENSITIVE_DATA_TYPES: ReadonlySet<DataType> = new Set<DataType>([

@@ -99,13 +99,7 @@ export default component$((props: { attacks: Attack[] }) => {
         {filterTypes.map((dataType) => (
           <button
             key={dataType}
-            class={`btn btn-sm ${
-              filterState.dataType === dataType
-                ? 'btn-primary'
-                : SENSITIVE_DATA_TYPES.has(dataType)
-                  ? 'btn-outline btn-error'
-                  : ''
-            }`}
+            class={`btn btn-sm ${filterState.dataType === dataType ? 'btn-primary' : ''}`}
             aria-pressed={filterState.dataType === dataType}
             onClick$={() => selectDataType(dataType)}
           >
