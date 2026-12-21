@@ -1731,15 +1731,31 @@
     "discovered": "2026-01-02T18:16:43.084927+00:00"
   },
   {
-    "company": "Dom Development",
+    "company": "Dom Development S.A.",
     "date": "2025-12-27",
     "type": "ransomware",
-    "source": "ransomware.live",
-    "sourceUrl": "https://www.ransomware.live/id/RG9tIERldmVsb3BtZW50QHFpbGlu",
-    "verified": false,
-    "sector": "Inne",
-    "group": "qilin",
-    "discovered": "2025-12-27T18:22:46.809361+00:00"
+    "source": "domd.pl (zawiadomienie RODO)",
+    "sourceUrl": "https://www.domd.pl/getmedia/7671871f-7ab7-41c8-b5be-6bd67a83c729/Dom-Development-S-A-Tresc-zawiadomienia-osob-wersja-poziom-2.pdf",
+    "verified": true,
+    "sector": "Budownictwo",
+    "group": "Qilin",
+    "discovered": "2025-12-27T18:22:46.809361+00:00",
+    "description": "Deweloper potwierdził w zawiadomieniu RODO „zaawansowany cyberatak” na infrastrukturę IT i nieuprawnione pobranie danych z systemów. Grupa Qilin wystawiła firmę na swojej stronie z wyciekami 27.12.2025. Zakres jest bardzo szeroki: u klientów (także byłych i potencjalnych) m.in. imię i nazwisko, adresy, PESEL, numer, rodzaj i organ wydający dokument tożsamości, numer rachunku, e-mail, telefon, stan cywilny, numer księgi wieczystej, zadłużenie, informacje o kredytowaniu, dane transakcji, adres IP, a niekiedy dane o zdrowiu. Wyciekły też dane akcjonariuszy (w tym niekaralność i nr dowodu), kontrahentów (PESEL/NIP), członków zarządu i pełnomocników. Co zrobić: zastrzeż PESEL w mObywatelu, załóż konto w BIK, żeby widzieć wnioski kredytowe na Twoje dane, i uważaj na telefony z prośbą o „weryfikację tożsamości” albo dokumentu.",
+    "dataTypes": [
+      "pesel",
+      "dowod",
+      "dane_medyczne",
+      "rachunek",
+      "data_urodzenia",
+      "adres",
+      "imie_nazwisko",
+      "telefon",
+      "email",
+      "nip",
+      "dane_zamowien",
+      "ip",
+      "inne"
+    ]
   },
   {
     "company": "polhun.pl",
