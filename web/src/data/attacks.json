@@ -1,5 +1,15 @@
 [
   {
+    "company": "Carlsberg Polska",
+    "date": "2026-12-19",
+    "type": "wyciek_danych",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/carlsberg-polska-potwierdza-incydent-dotyczacy-danych",
+    "verified": true,
+    "sector": "Manufacturing",
+    "description": "Carlsberg Polska, producent piwa (m.in. Okocim, Kasztelan, Harnaś), potwierdził w komunikacie z 19 grudnia 2026 r. incydent bezpieczeństwa dotyczący danych części swoich klientów biznesowych. Firma otrzymała sygnały o możliwym wycieku i po analizie potwierdziła problem. Nie wiadomo, kiedy i jak doszło do incydentu, jakie dane wyciekły ani ilu firm to dotyczy, a Carlsberg wyjaśnia jego źródło i zakres. Jeśli Twoja firma współpracuje z Carlsberg Polska (np. sklep, hurtownia, lokal gastronomiczny), uważaj na fałszywe faktury, wezwania do zapłaty i prośby o zmianę numeru konta „od Carlsberga”. Każdą taką prośbę potwierdź telefonicznie pod znanym numerem opiekuna handlowego, a numery rachunków sprawdzaj na białej liście podatników VAT."
+  },
+  {
     "company": "FOTC (Fly On The Cloud)",
     "date": "2026-12-18",
     "type": "wyciek_danych",
