@@ -1,5 +1,15 @@
 [
   {
+    "company": "FOTC (Fly On The Cloud)",
+    "date": "2026-12-18",
+    "type": "wyciek_danych",
+    "source": "fotc.com",
+    "sourceUrl": "https://fotc.com/",
+    "verified": true,
+    "sector": "Technology",
+    "description": "Wrocławska firma FOTC, partner Google Cloud i Google Workspace, poinformowała klientów o incydencie w Panelu Klienta FOTC. 18 grudnia 2026 r. między 16:22 a 17:12 atakujący, według firmy masowo i z użyciem zautomatyzowanych narzędzi AI, dostał się do danych zapisanych w panelu. Zablokowano wtedy jedno konto administracyjne. Wyciekły dane firm (nazwa, NIP, domena, kontaktowy e-mail) oraz dane użytkowników: imiona i nazwiska, loginy, e-maile, telefony i stanowiska, a także dane z zaproszeń i wniosków, w tym adresy i e-maile do faktur. Hasła nie wyciekły. Części użytkowników wysłano e-maile o resecie hasła; FOTC dezaktywowało linki z tych wiadomości, a panel jest czasowo wyłączony. Jeśli Twoja firma korzysta z usług FOTC, spodziewaj się phishingu podszywającego się pod FOTC lub Google, nie klikaj linków do „resetu hasła” i sprawdzaj adres strony przed zalogowaniem. Każdą prośbę o zmianę numeru konta lub nietypowy przelew potwierdź telefonicznie pod znanym numerem, a numery rachunków sprawdzaj na białej liście podatników VAT."
+  },
+  {
     "company": "Vorwerk Portugal (Thermomix)",
     "date": "2026-12-18",
     "type": "wyciek_danych",
