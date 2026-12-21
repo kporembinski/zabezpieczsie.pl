@@ -1,5 +1,21 @@
 [
   {
+    "company": "Trivago Deals",
+    "date": "2026-12-21",
+    "type": "wyciek_danych",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/trivago-deals-potwierdza-kradziez-danych-uzytkownikow",
+    "verified": true,
+    "sector": "Hotelarstwo i gastronomia",
+    "description": "Trivago potwierdziło w wiadomości do klientów, że nieuprawniona osoba dostała się do jednego z systemów Trivago Deals, platformy rezerwacji należącej do Trivago, i do części danych o rezerwacjach. Według niemieckiego Heise wyciekły nazwiska, telefony, e-maile, nazwy hoteli i daty pobytów. Dane płatnicze i hasła według firmy nie wyciekły. Nie wiadomo, kiedy doszło do ataku, ilu klientów dotyczy ani czy są wśród nich Polacy. Klienci już dostają phishing z prawdziwymi danymi swoich rezerwacji. Co zrobić: nie płać niczego i nie podawaj danych karty na prośbę z e-maila, SMS-a ani WhatsAppa, nawet jeśli wiadomość zna Twój hotel i termin. Rezerwację sprawdzaj bezpośrednio w serwisie albo w hotelu.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "telefon",
+      "email",
+      "dane_zamowien"
+    ]
+  },
+  {
     "company": "cyberFolks",
     "date": "2026-12-20",
     "type": "wyciek_danych",
