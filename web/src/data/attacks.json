@@ -31,6 +31,24 @@
     ]
   },
   {
+    "company": "Naszeokleiny.pl (ASKOL)",
+    "date": "2026-12-20",
+    "type": "wyciek_danych",
+    "source": "naszeokleiny.pl",
+    "sourceUrl": "https://naszeokleiny.pl/",
+    "verified": true,
+    "sector": "Handel i e-commerce",
+    "description": "Sklep internetowy naszeokleiny.pl zawiadomił klientów o naruszeniu danych. W dniach 19–20 grudnia 2026 r. ktoś nieuprawniony zalogował się do panelu administracyjnego przez jedno z kont pracowniczych, dostał się do bazy danych i zmienił pliki sklepu, w tym obsługę strony płatności. Analiza powłamaniowa wykazała, że odczytywał dane klientów. Nie da się ustalić, czyje dane pobrano, dlatego sklep zawiadamia wszystkich. Mogły wyciec: imię i nazwisko, adres zamieszkania i dostawy, e-mail, telefon, informacje o zamówieniach oraz dane do faktury, w tym NIP. Sklep podaje, że nie przechowuje danych kart ani numerów rachunków, a wszystkie płatności za zamówienia dotarły prawidłowo. Osoby kupujące bez zakładania konta sklep zapewnia, że zdarzenie nie dotyczy hasła. Co zrobić: jeśli masz konto w sklepie, na wszelki wypadek zmień hasło, także tam, gdzie używasz takiego samego. Jeśli płaciłeś w sklepie w dniach 19–20 grudnia, sprawdź historię rachunku i karty. Uważaj na wiadomości o „dopłacie” do zamówienia i fałszywe faktury.",
+    "dataTypes": [
+      "adres",
+      "imie_nazwisko",
+      "telefon",
+      "email",
+      "nip",
+      "dane_zamowien"
+    ]
+  },
+  {
     "company": "cyberFolks",
     "date": "2026-12-20",
     "type": "wyciek_danych",
