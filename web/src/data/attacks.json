@@ -175,6 +175,26 @@
     ]
   },
   {
+    "company": "Muziker",
+    "date": "2026-12-17",
+    "type": "wyciek_danych",
+    "source": "bitdefender.com",
+    "sourceUrl": "https://www.bitdefender.com/en-us/blog/hotforsecurity/muziker-data-breach",
+    "verified": true,
+    "sector": "Handel i e-commerce",
+    "description": "Słowacki sklep muzyczny Muziker, działający też pod adresem muziker.pl, zawiadomił klientów, że 17 grudnia 2026 r. ktoś z zewnątrz dostał się do jego systemów i części danych klientów. Naruszenie objęło imiona i nazwiska, dane kontaktowe, adresy i dane zamówień. Zależnie od używanych usług mogły wyciec także dane konta, hasła zapisane w nieczytelnej postaci, numery rachunków podane przy zwrotach lub reklamacjach, dane firmowe, korespondencja z obsługą i SMS-y o odbiorze paczek. Karty płatnicze według firmy nie są zagrożone. Muziker wylogował klientów, unieważnił linki do resetu haseł i wymienił PIN-y do odbioru paczek. Nie wiadomo, ilu osób dotyczy wyciek, jak doszło do włamania ani czy są wśród poszkodowanych klienci z Polski. Co zrobić: zmień hasło w Muzikerze i wszędzie tam, gdzie używasz takiego samego. Nieoczekiwane wiadomości o zwrocie pieniędzy lub dostawie sprawdzaj przez oficjalny kontakt sklepu i obserwuj historię rachunku.",
+    "dataTypes": [
+      "rachunek",
+      "haslo_hash",
+      "adres",
+      "imie_nazwisko",
+      "telefon",
+      "email",
+      "dane_zamowien",
+      "inne"
+    ]
+  },
+  {
     "company": "Ivanti (chmurowa platforma ITSM)",
     "date": "2026-12-17",
     "type": "wyciek_danych",
