@@ -1,5 +1,20 @@
 [
   {
+    "company": "IKEA Family",
+    "date": "2026-12-21",
+    "type": "wyciek_danych",
+    "source": "money.pl",
+    "sourceUrl": "https://www.money.pl/biznes/wyciekly-dane-uczestnikow-programu-ikea-family-7364111091788192a.html",
+    "verified": true,
+    "sector": "Handel i e-commerce",
+    "description": "IKEA potwierdziła wyciek danych części uczestników programu IKEA Family, także z Polski. Włamano się nie do samej IKEA, lecz do zewnętrznego dostawcy systemu ocen i opinii o produktach. Dotyczy osób, które oceniały produkty do końca sierpnia 2024 r. Według norweskiej telewizji NRK wyciekły imiona lub loginy oraz adresy e-mail. IKEA Retail w Polsce zapewnia, że nie wyciekły hasła, dane płatnicze, adresy ani numery telefonów. Firma nie podała liczby poszkodowanych, zgłosiła sprawę właściwym organom i przygotowuje powiadomienia dla klientów. Co zrobić: uważaj na e-maile „od IKEA” o nagrodach, bonach, zwrotach czy dopłatach. Nie klikaj w linki, tylko wejdź na stronę lub do aplikacji IKEA samodzielnie.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "email",
+      "login"
+    ]
+  },
+  {
     "company": "Trivago Deals",
     "date": "2026-12-21",
     "type": "wyciek_danych",
