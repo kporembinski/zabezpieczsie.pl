@@ -157,6 +157,19 @@
     ]
   },
   {
+    "company": "Ivanti (chmurowa platforma ITSM)",
+    "date": "2026-12-17",
+    "type": "wyciek_danych",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/przejeto-dane-uwierzytelniajace-ivanti-zawiesza-usluge",
+    "verified": true,
+    "sector": "Technologie",
+    "description": "Ivanti, dostawca oprogramowania dla firm, zawiesił swoją chmurową platformę ITSM do obsługi zgłoszeń pracowników i wsparcia technicznego. Podejrzaną aktywność zauważono 17 grudnia 2026 r., a trzy dni później wykryto ją w kolejnych środowiskach. Atakujący dostali się do bazy danych uwierzytelniających, w tym należących do aplikacji połączonych z platformą, i wykorzystali je, żeby wejść do środowisk Microsoft 365 części klientów. Działali jako zaufane aplikacje, więc omijali zwykłe logowanie pracowników. Ivanti skontaktowało się bezpośrednio z niewielką grupą klientów, których dane mogły być zagrożone. Nie wiadomo, jak doszło do włamania, czy skopiowano dane z systemów klientów ani czy są wśród nich polskie firmy. Co zrobić, jeśli Twoja firma korzysta z tej usługi: wymień wszystkie hasła, klucze i tokeny przekazane platformie i sprawdź aktywność w systemach od 17 grudnia, zwłaszcza nietypowe operacje na firmowej poczcie.",
+    "dataTypes": [
+      "inne"
+    ]
+  },
+  {
     "company": "Edenred",
     "date": "2026-12-17",
     "type": "wyciek_danych",
@@ -317,6 +330,23 @@
     "dataTypes": [
       "imie_nazwisko",
       "email"
+    ]
+  },
+  {
+    "company": "Krajowa Izba Rozliczeniowa (KIR, elektronicznypodpis.pl)",
+    "date": "2026-12-15",
+    "type": "wyciek_danych",
+    "source": "elektronicznypodpis.pl",
+    "sourceUrl": "https://www.elektronicznypodpis.pl/pomoc/komunikat-o-incydencie",
+    "verified": true,
+    "sector": "Finanse",
+    "description": "KIR poinformowała, że 15 grudnia 2026 r. zaatakowano fragment jej serwisu sprzedażowego, w którym składa się wnioski o odnowienie online certyfikatów na karcie. Naruszono poufność danych części klientów. Mogły wyciec: imię i nazwisko, e-mail, PESEL, rodzaj, seria i numer dokumentu tożsamości, numer karty certyfikatu, numer i nazwa certyfikatu oraz informacja o korzystaniu z usług zaufania. Same certyfikaty są bezpieczne: nie zostały przejęte i nie trzeba ich unieważniać. Wnioski o podpis mobilny i inne usługi KIR nie są objęte incydentem. KIR nie podała liczby poszkodowanych, zawiadomiła UODO i współpracuje z CERT Polska oraz KNF. Dotąd nie stwierdziła ujawnienia ani wykorzystania danych. Co zrobić: zastrzeż PESEL w mObywatelu, na gov.pl lub w urzędzie gminy i rozważ alerty BIK. W zakładce „Zamówienia” na elektronicznypodpis.pl sprawdzisz, czy sprawa dotyczy Ciebie. Uważaj na telefony i wiadomości „z KIR” lub „z banku”, nie podawaj haseł ani kodów. Zmień hasła, które zawierają Twój PESEL.",
+    "dataTypes": [
+      "pesel",
+      "dowod",
+      "imie_nazwisko",
+      "email",
+      "inne"
     ]
   },
   {
