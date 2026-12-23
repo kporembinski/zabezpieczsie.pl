@@ -1,5 +1,21 @@
 [
   {
+    "company": "Formeds",
+    "date": "2026-12-23",
+    "type": "wyciek_danych",
+    "source": "formeds.pl",
+    "sourceUrl": "https://cdn.shopify.com/s/files/1/0713/8125/4438/files/Formeds_Yotpo_Zawiadomienie_o_naruszeniu.pdf",
+    "verified": true,
+    "sector": "Handel i e-commerce",
+    "description": "Formeds, sklep internetowy z suplementami diety, zawiadomił klientów o wycieku danych u swojego dostawcy – firmy Yotpo, która obsługuje opinie o produktach i program lojalnościowy. Ktoś nieuprawniony wykorzystał konta dwóch pracowników Yotpo, dostał się do wewnętrznego systemu i pobrał dane klientów wielu sklepów. Do włamania na pierwsze konto doszło 9 października 2026 r., a dostęp odcięto ostatecznie 10 grudnia. Formeds dowiedział się o sprawie 13 grudnia i zgłosił ją do UODO. Wyciekły: imię i nazwisko, e-mail, numer telefonu oraz numer i data zamówienia z nazwami produktów. Sklep ostrzega, że z listy zakupów można wyciągać wnioski o stanie zdrowia i wykorzystać je w oszustwach. Liczby poszkodowanych nie podano. Co zrobić: uważaj na e-maile, SMS-y i telefony o zamówieniu, dopłacie, zwrocie, punktach lub nagrodach, nawet jeśli rozmówca zna szczegóły Twoich zakupów. Formeds nie prosi o hasło, kod z SMS ani dane karty w wiadomości ani przez telefon. Na stronę sklepu wchodź, wpisując adres samodzielnie, i włącz weryfikację dwuetapową na skrzynce e-mail. Podejrzane SMS-y przesyłaj na 8080.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "telefon",
+      "email",
+      "dane_zamowien"
+    ]
+  },
+  {
     "company": "IKEA Family",
     "date": "2026-12-21",
     "type": "wyciek_danych",
