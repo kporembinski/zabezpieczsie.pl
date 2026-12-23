@@ -1,5 +1,16 @@
 [
   {
+    "company": "Ekovoltis",
+    "date": "2026-12-23",
+    "type": "wyciek_danych",
+    "source": "ekovoltis.pl",
+    "sourceUrl": "https://ekovoltis.pl/",
+    "verified": true,
+    "sector": "Energetyka",
+    "description": "Ekovoltis, sprzedawca energii dla firm (ponad 10 tys. klientów biznesowych), poinformował o incydencie bezpieczeństwa dotyczącym systemu IRIS, który dostarcza mu zewnętrzna firma. Trwa analiza prowadzona razem z dostawcą systemu. Na razie spółka nie potwierdza, czy incydent objął dane osobowe klientów, a jeśli tak, to jakie. Nie podała też, kiedy i jak do niego doszło. Co zrobić: jeśli Twoja firma kupuje prąd od Ekovoltis, uważaj na fałszywe faktury, wezwania do zapłaty i wiadomości o niedopłacie lub zmianie umowy. Płać wyłącznie na numer rachunku z umowy lub wcześniejszych faktur, a każdą prośbę o jego zmianę potwierdź telefonicznie pod znanym numerem i sprawdź na białej liście podatników VAT. Uprzedź o tym dział księgowości.",
+    "dataTypes": []
+  },
+  {
     "company": "Formeds",
     "date": "2026-12-23",
     "type": "wyciek_danych",
