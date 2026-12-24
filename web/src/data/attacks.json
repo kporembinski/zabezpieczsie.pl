@@ -1,5 +1,33 @@
 [
   {
+    "company": "Flexispot.pl",
+    "date": "2026-12-24",
+    "type": "wyciek_danych",
+    "source": "sekurak.pl",
+    "sourceUrl": "https://sekurak.pl/wyciek-danych-%E2%9D%8C-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/",
+    "verified": true,
+    "sector": "Handel i e-commerce",
+    "description": "Sklep internetowy flexispot.pl poinformował klientów, że wykrył nieautoryzowaną zmianę na stronie realizacji zamówienia. Według Sekuraka ktoś włamał się do sklepu i podłożył złośliwe oprogramowanie, które kradło dane kart podczas płatności. Mogły wyciec: numer karty, data ważności i kod CVV/CVC, a także imię i nazwisko, e-mail, telefon oraz adres dostawy i rozliczeniowy. To komplet danych potrzebny do płacenia cudzą kartą w internecie. W opublikowanym fragmencie komunikatu nie ma informacji, jak długo złośliwy kod działał ani ilu klientów to dotyczy. Co zrobić: jeśli płaciłeś kartą w tym sklepie, od razu zablokuj ją czasowo w aplikacji banku, zadzwoń do banku i zapytaj o zastrzeżenie karty i wydanie nowej. Sprawdź ostatnie transakcje, także te na małe kwoty, a nieautoryzowane zgłoś w banku jako reklamację. Włącz powiadomienia o każdej płatności. Do zakupów w sieci używaj karty przedpłaconej lub wirtualnej z niskim limitem. Uważaj też na telefony „z banku” w sprawie tej karty – rozłącz się i zadzwoń sam na numer z jej odwrotu.",
+    "dataTypes": [
+      "karta",
+      "adres",
+      "imie_nazwisko",
+      "telefon",
+      "email"
+    ]
+  },
+  {
+    "company": "Urząd Miasta Krakowa",
+    "date": "2026-12-24",
+    "type": "wyciek_danych",
+    "source": "sekurak.pl",
+    "sourceUrl": "https://sekurak.pl/zhackowali-systemy-it-w-urzedzie-miasta-krakowa/",
+    "verified": true,
+    "sector": "Administracja publiczna",
+    "description": "24 grudnia 2026 r. Urząd Miasta Krakowa wykrył incydent cyberbezpieczeństwa w swojej infrastrukturze informatycznej. Wyciek danych osobowych nie jest potwierdzony – urząd dopiero sprawdza, czy do niego doszło. Nie podał też, jak doszło do incydentu ani kto za nim stoi. W ramach zabezpieczania systemów czasowo wyłączono portal Open Data i część usług aplikacji mKraków: Kartę Krakowską, KKR3+, rozkłady jazdy oraz bilety okresowe, czyli zarówno ich zakup, jak i okazywanie już opłaconych przy kontroli. Powiadomiono służby i CSIRT NASK. Terminu przywrócenia usług nie podano. Co zrobić: śledź komunikaty na krakow.pl. Uważaj na SMS-y i e-maile „z urzędu” lub „z mKraków” o ponownej aktywacji karty, zwrocie za bilet czy dopłacie – nie klikaj w linki i nie podawaj danych karty. Jeśli hasła do mKraków używasz też gdzie indziej, na wszelki wypadek ustaw tam inne.",
+    "dataTypes": []
+  },
+  {
     "company": "Mazowiecki Szpital Wojewódzki w Siedlcach",
     "date": "2026-12-24",
     "type": "wyciek_danych",
