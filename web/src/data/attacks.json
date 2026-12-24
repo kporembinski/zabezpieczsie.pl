@@ -107,6 +107,21 @@
     "discovered": "2026-12-20T18:58:21.436625+00:00"
   },
   {
+    "company": "Zintegrowany Rejestr Kwalifikacji (ZRK)",
+    "date": "2026-12-18",
+    "type": "wyciek_danych",
+    "source": "kwalifikacje.gov.pl",
+    "sourceUrl": "https://rejestr.kwalifikacje.gov.pl/",
+    "verified": true,
+    "sector": "Administracja publiczna",
+    "description": "18 grudnia 2026 r. nieuprawniona osoba pobrała kopię bazy danych systemu CAS, który służy do logowania do narzędzi Zintegrowanego Rejestru Kwalifikacji – państwowego rejestru kwalifikacji. Osoby, których dane są w tej bazie, dostają zawiadomienia. Wyciekły: imię, nazwisko, adres e-mail oraz hasło do systemu CAS zapisane jako skrót kryptograficzny (hash). Zawiadomienie ostrzega, że istnieje realne ryzyko odgadnięcia haseł, i nie wiadomo, czy sprawca już tego nie zrobił. Co zrobić: jeśli masz konto w narzędziach ZRK, zmień hasło, a jeśli używasz takiego samego lub podobnego gdzie indziej, zmień je także tam, zaczynając od poczty e-mail. Wszędzie ustaw inne hasło, najlepiej z menedżera haseł, i włącz weryfikację dwuetapową. Uważaj na e-maile o „resecie hasła” lub „weryfikacji konta” – nie klikaj w linki, tylko wejdź na stronę, wpisując adres samodzielnie.",
+    "dataTypes": [
+      "haslo_hash",
+      "imie_nazwisko",
+      "email"
+    ]
+  },
+  {
     "company": "Carlsberg Polska",
     "date": "2026-12-18",
     "type": "wyciek_danych",
