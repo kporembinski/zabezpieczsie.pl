@@ -1,5 +1,24 @@
 [
   {
+    "company": "Pyszne.pl (dostawy Stuart Polska)",
+    "date": "2026-12-23",
+    "type": "wyciek_danych",
+    "source": "sekurak.pl",
+    "sourceUrl": "https://sekurak.pl/pyszne-pl-informuje-o-incydencie-bezpieczenstwa-wycieku/",
+    "verified": true,
+    "sector": "Hotelarstwo i gastronomia",
+    "description": "Pyszne.pl poinformowało klientów o wycieku danych u swojego dostawcy – firmy kurierskiej Stuart Polska, tej samej, przez którą wyciekły dane klientów KFC i Pizza Hut. 7 grudnia 2026 r. ktoś nieuprawniony dostał się do systemów Stuarta i skopiował informacje o dostawach. Dotyczy zamówień złożonych przez Pyszne.pl od 5 grudnia 2025 r. do 19 października 2026 r. Mogły wyciec: imię i nazwisko, adres dostawy i lokalizacja, uwagi dla kuriera oraz szczegóły zamówienia, a przy części zamówień także e-mail, telefon, data urodzenia (gdy sprawdzano wiek), SMS-y oraz godziny i czas połączeń z kurierem, bez treści rozmów. Dane płatnicze nie wyciekły. Sprawę zgłoszono do organu ochrony danych. Co zrobić: jeśli w uwagach dla kuriera podałeś kod do domofonu lub bramy, zmień go. Uważaj na e-maile, SMS-y i telefony „od Pyszne.pl”, kuriera lub restauracji, zwłaszcza o dopłacie czy zwrocie – znajomość Twojego adresu i zamówienia niczego nie dowodzi. Nie klikaj w linki, a zamówienia sprawdzaj w aplikacji. Podejrzane SMS-y przesyłaj na 8080.",
+    "dataTypes": [
+      "data_urodzenia",
+      "adres",
+      "imie_nazwisko",
+      "telefon",
+      "email",
+      "dane_zamowien",
+      "inne"
+    ]
+  },
+  {
     "company": "Ekovoltis",
     "date": "2026-12-23",
     "type": "wyciek_danych",
