@@ -130,8 +130,8 @@
     "company": "cyberFolks",
     "date": "2026-12-20",
     "type": "wyciek_danych",
-    "source": "cyberfolks.pl",
-    "sourceUrl": "https://cyberfolks.pl/kontakt/",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberfolks-informuje-o-kolejnym-ataku-z-uzyciem-ai-zagrozone-dane-klientow",
     "verified": true,
     "sector": "Technologie",
     "description": "Drugi w grudniu incydent u hostingodawcy cyberFolks. 20 grudnia 2026 r. o 11:54 firma wykryła nieuprawniony dostęp do swojej infrastruktury, a atakujący miał go co najmniej od 00:42 tej nocy. Według cyberFolks była to celowa akcja z użyciem ofensywnych narzędzi AI, a jej prawdopodobnym celem było przejęcie stron www klientów, czemu zapobiegnięto. Atakujący mógł przejrzeć i pobrać dane klientów: identyfikator konta, login do hostingu, rodzaj usługi, imię i nazwisko, e-mail, telefon i adres, a przy kontach firmowych także nazwę firmy, NIP i REGON. Nie ma dowodów, że dane skopiowano. PESEL, dane dowodu osobistego i dane kart nie wyciekły. Firma zgłasza sprawę do UODO i zgłosiła ją do CSIRT NASK. Jeśli masz usługi w cyberFolks, uważaj na maile, SMS-y i telefony „od cyberFolks”, np. o odnowieniu domeny lub zaległej płatności, sprawdzaj dokładnie domenę nadawcy i loguj się do panelu, wpisując adres samodzielnie. Płatności sprawdzaj w Panelu Klienta i włącz tam kod antyphishingowy, którym firma podpisuje swoje maile. Każdą prośbę o zmianę numeru konta lub nietypową fakturę potwierdź pod znanym numerem.",
@@ -508,6 +508,22 @@
       "dowod",
       "telefon",
       "email"
+    ]
+  },
+  {
+    "company": "Renault Retail Group",
+    "date": "2026-12-14",
+    "type": "wyciek_danych",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-klientow-renault",
+    "verified": true,
+    "sector": "Handel i e-commerce",
+    "description": "Renault Retail Group, spółka zależna francuskiego Renault, poinformowała klientów o wycieku danych. 14 grudnia 2026 r. ktoś nieuprawniony dostał się do plików u jej zewnętrznego usługodawcy, który obsługuje połączenia telefoniczne i kontakt z klientami. Nazwy tej firmy nie podano. Wyciekły imiona i nazwiska, numery telefonów, adresy e-mail, numery rejestracyjne aut oraz informacje o wnioskach składanych do spółki, przy czym zakres różni się w zależności od osoby. Skali wycieku nie ujawniono. Nie wiadomo też, czy dotyczy klientów z Polski – CyberDefence24 zapytał o to firmę. Co zrobić: jeśli masz auto Renault lub Dacia, uważaj na telefony, SMS-y i e-maile „z serwisu” lub „z salonu”, np. o akcji serwisowej, dopłacie, mandacie czy ubezpieczeniu. Znajomość Twojego numeru rejestracyjnego niczego nie dowodzi. Nie klikaj w linki, tylko zadzwoń do salonu pod znany Ci numer.",
+    "dataTypes": [
+      "imie_nazwisko",
+      "telefon",
+      "email",
+      "inne"
     ]
   },
   {
