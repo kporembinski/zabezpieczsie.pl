@@ -90,6 +90,25 @@
     ]
   },
   {
+    "company": "BTO (bto.pl)",
+    "date": "2026-12-22",
+    "type": "wyciek_danych",
+    "source": "bto.pl",
+    "sourceUrl": "https://bto.pl/",
+    "verified": true,
+    "sector": "Handel i e-commerce",
+    "description": "Firma BTO, która sprzedaje w internecie, zawiadomiła klientów o incydencie u zewnętrznego dostawcy obsługującego jej system zamówień. W dniach 21–22 grudnia 2026 r. ktoś nieuprawniony dostał się do serwerów, na których działa to oprogramowanie. Firma nie wyklucza, że uzyskał też dostęp do części danych, ale nie potwierdziła pobrania całej bazy. Zakres wciąż ustala. Mogły wyciec: imię i nazwisko lub nazwa firmy, e-mail, telefon, adres, NIP (jeśli był podany), informacje o zamówieniach i dane z dokumentów sprzedaży. U osób z kontem założonym bezpośrednio w systemie BTO także hasła zapisane jako hashe bcrypt. Haseł do Allegro i innych platform w systemie nie było. Co zrobić: jeśli masz konto w BTO, zmień hasło, gdy tylko firma uruchomi bezpieczny reset, a w innych serwisach, gdzie używasz takiego samego, zmień je od razu. Uważaj na e-maile i SMS-y o zamówieniach, płatnościach, fakturach i zwrotach pieniędzy. Prośby o przelew lub zmianę numeru konta potwierdzaj telefonicznie pod znanym numerem. BTO nie prosi o hasło w e-mailach.",
+    "dataTypes": [
+      "haslo_hash",
+      "adres",
+      "imie_nazwisko",
+      "telefon",
+      "email",
+      "nip",
+      "dane_zamowien"
+    ]
+  },
+  {
     "company": "Krajowa Izba Gospodarcza (KIG)",
     "date": "2026-12-22",
     "type": "wyciek_danych",
