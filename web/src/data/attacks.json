@@ -1,5 +1,21 @@
 [
   {
+    "company": "Mazowiecki Szpital Wojewódzki w Siedlcach",
+    "date": "2026-12-24",
+    "type": "wyciek_danych",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-dane-pacjentow-mazowieckiego-szpitala-wojewodzkiego-wykradziono-zapisy-rozmow",
+    "verified": true,
+    "sector": "Ochrona zdrowia",
+    "description": "Mazowiecki Szpital Wojewódzki im. św. Jana Pawła II w Siedlcach poinformował o wycieku danych osób, które kontaktowały się z nim telefonicznie. W dniach 23–24 listopada 2026 r. ktoś nieuprawniony dostał się do systemów zewnętrznego dostawcy usługi komunikacji z pacjentami i pobrał bazę z tekstowymi zapisami rozmów. Wyciekły imiona i nazwiska oraz numery telefonów, a w części przypadków także numery PESEL i informacje o zdrowiu. Dokumentacja medyczna w systemie szpitala i nagrania głosowe nie wyciekły. Według stanu na 1 grudnia nie stwierdzono publikacji ani wykorzystania danych. Dostawca miał usunąć podatność, a szpital zawiadomił UODO. Liczby poszkodowanych artykuł nie podaje. Co zrobić: jeśli dzwoniłeś do szpitala, zastrzeż PESEL w aplikacji mObywatel lub w urzędzie gminy. Uważaj na telefony i SMS-y „ze szpitala” lub „z NFZ”, np. o dopłacie, wynikach badań czy zmianie terminu wizyty, nawet jeśli rozmówca zna Twoje problemy zdrowotne. Rozłącz się i zadzwoń na oficjalny numer placówki.",
+    "dataTypes": [
+      "pesel",
+      "dane_medyczne",
+      "imie_nazwisko",
+      "telefon"
+    ]
+  },
+  {
     "company": "Pyszne.pl (dostawy Stuart Polska)",
     "date": "2026-12-23",
     "type": "wyciek_danych",
@@ -43,6 +59,22 @@
       "telefon",
       "email",
       "dane_zamowien"
+    ]
+  },
+  {
+    "company": "Rolex",
+    "date": "2026-12-21",
+    "type": "wyciek_danych",
+    "source": "cyberdefence24.pl",
+    "sourceUrl": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/rolex-zhakowany-wyciekly-dane-klientow",
+    "verified": true,
+    "sector": "Handel i e-commerce",
+    "description": "Szwajcarski producent zegarków Rolex potwierdził wyciek danych klientów. Na początku grudnia 2026 r. ktoś nieuprawniony dostał się do niektórych systemów firmy. Wyciekły m.in. imiona i nazwiska, numery telefonów, adresy pocztowe i adresy e-mail. Według Rolexa dane bankowe nie wyciekły. Firma wysłała e-maile do osób, których dotyczy sprawa, ale nie podała ich liczby. Nie wiadomo, czy są wśród nich klienci z Polski. Rolex odizolował systemy, zaangażował zewnętrznych ekspertów i powiadomił szwajcarski organ ochrony danych. Co zrobić: uważaj na e-maile, SMS-y i telefony „od Rolexa” lub salonu, np. o serwisie, gwarancji, odbiorze zegarka czy dopłacie, i potwierdzaj je pod znanym numerem salonu. Przestępcy mogą znać adresy właścicieli drogich zegarków, więc nie zdradzaj obcym, co i gdzie przechowujesz.",
+    "dataTypes": [
+      "adres",
+      "imie_nazwisko",
+      "telefon",
+      "email"
     ]
   },
   {
@@ -316,12 +348,17 @@
     "company": "Axpo Polska",
     "date": "2026-12-17",
     "type": "wyciek_danych",
-    "source": "axpo.com",
-    "sourceUrl": "https://www.axpo.com/pl/pl.html",
+    "source": "wnp.pl",
+    "sourceUrl": "https://www.wnp.pl/rynki/grupa-energetyczna-axpo-wykradziono-dane-polskich-kontrahentow-i-pracownikow-aktl,1132942.html",
     "verified": true,
     "sector": "Energetyka",
-    "description": "Kolejna w grudniu 2026 r. spółka energetyczna z incydentem: Axpo Polska – od 25 lat na polskim rynku, jeden z największych niezależnych odbiorców zielonej energii i sprzedawca prądu i gazu dla biznesu – potwierdziła, że padła ofiarą cyberataku, który dotknął kilka spółek grupy Axpo w różnych krajach. Firma powiadomiła właściwe organy i wyjaśnia okoliczności; dostawy energii elektrycznej i gazu odbywają się bez zakłóceń. Nie podano, czy wyciekły dane klientów. Prewencyjnie Axpo Polska usunęła linki do płatności z wysyłanych e-maili z rozliczeniami, które dotąd były ich standardowym elementem. Jeśli Twoja firma jest klientem Axpo, każdy e-mail „od Axpo” z linkiem do zapłaty traktuj jako oszustwo. Nie klikaj, płać wyłącznie na numer rachunku z faktury lub umowy, a każdą prośbę o zmianę numeru konta czy pilną dopłatę potwierdzaj telefonicznie u swojego opiekuna, na numer, który już znasz. Uprzedź o tym dział księgowości.",
-    "dataTypes": []
+    "description": "Szwajcarska grupa energetyczna Axpo, w Polsce sprzedawca prądu i gazu dla firm, padła ofiarą cyberataku, o którym poinformowała 16 grudnia 2026 r. 23 grudnia potwierdziła, że skradziono dane kontrahentów Axpo Polska i ich przedstawicieli oraz polskich pracowników. W przypadku pracowników wyciekły imiona, nazwiska i adresy e-mail, a u niewielkiej grupy także numery PESEL i dowodów tożsamości. Jakie dokładnie dane kontrahentów skradziono i ilu osób to dotyczy, firma nie podała. Axpo zawiadamia poszkodowanych i powiadomiło właściwe organy. Dostawy prądu i gazu odbywają się bez zakłóceń. Prewencyjnie Axpo Polska usunęła linki do płatności z e-maili z rozliczeniami. Co zrobić: jeśli Twoja firma jest klientem Axpo, każdy e-mail „od Axpo” z linkiem do zapłaty traktuj jako oszustwo. Płać wyłącznie na numer rachunku z faktury lub umowy, a każdą prośbę o jego zmianę czy pilną dopłatę potwierdź telefonicznie pod znanym numerem. Uprzedź o tym dział księgowości. Pracownicy Axpo powinni zastrzec PESEL i rozważyć alerty BIK.",
+    "dataTypes": [
+      "pesel",
+      "dowod",
+      "imie_nazwisko",
+      "email"
+    ]
   },
   {
     "company": "TAURON Sprzedaż / TAURON Sprzedaż GZE",
@@ -331,8 +368,16 @@
     "sourceUrl": "https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze",
     "verified": true,
     "sector": "Energetyka",
-    "description": "17 grudnia 2026 r. TAURON Sprzedaż i TAURON Sprzedaż GZE poinformowały o incydencie cyberbezpieczeństwa, który może dotyczyć danych, w tym danych osobowych klientów. Według dotychczasowych ustaleń mogło dojść do nieuprawnionego pozyskania danych osobowych znacznej części bazy klientów – spółka nie podała jeszcze, jakie dokładnie dane wyciekły ani ilu osób to dotyczy. Wprowadzono dodatkowe zabezpieczenia i ograniczono dostęp do części funkcji systemów (niektóre serwisy obsługi klienta mogą być czasowo niedostępne), a incydent zgłoszono do CSIRT i UODO. Klienci, których dane faktycznie wyciekły, mają zostać o tym powiadomieni. Jeśli jesteś klientem Taurona, spodziewaj się wiarygodnych SMS-ów i maili „od Taurona” – o niedopłacie, „groźbie odcięcia prądu”, zwrocie nadpłaty czy konieczności „aktualizacji danych” w eBOK – a także telefonów od fałszywych konsultantów. Nie klikaj w linki i nie podawaj danych logowania ani karty; płać wyłącznie na numer konta z faktury i sprawdzaj informacje na oficjalnej stronie tauron.pl. Zmień hasło do eBOK (i wszędzie tam, gdzie używałeś tego samego), rozważ zastrzeżenie numeru PESEL w aplikacji mObywatel, a podejrzane SMS-y przesyłaj na 8080.",
-    "dataTypes": []
+    "description": "17 grudnia 2026 r. TAURON Sprzedaż i TAURON Sprzedaż GZE poinformowały o cyberataku i możliwym pozyskaniu danych znacznej części bazy klientów. 23 grudnia spółka zaczęła wysyłać zawiadomienia do osób, których dane wyciekły. Naruszenie obejmuje imię i nazwisko, numer PESEL (jeśli był podany), numer klienta, nazwę użytkownika Mój TAURON, adres, w tym adres punktu poboru energii, telefon (jeśli był podany) i e-mail. Do tego dane rozliczeniowe: indywidualny numer rachunku do wpłat, kwoty i terminy zapłaty, odczyty liczników, a także treść korespondencji z firmą. Nie wyciekły hasła do Mój TAURON ani numery kont, z których klienci płacą. Liczby poszkodowanych nie podano. Sprawę zgłoszono do UODO, CSIRT NASK i organów ścigania. Co zrobić: zastrzeż PESEL w aplikacji mObywatel lub w urzędzie gminy, nawet jeśli zawiadomienie jeszcze nie przyszło. Uważaj na SMS-y, e-maile i telefony „od Taurona” o niedopłacie, odcięciu prądu, zwrocie nadpłaty lub zmianie numeru konta – oszuści mogą znać Twój adres i kwotę rachunku. Przed zapłatą porównaj numer konta ze starszą fakturą, a na tauron.pl wchodź, wpisując adres samodzielnie. Podejrzane SMS-y przesyłaj na 8080.",
+    "dataTypes": [
+      "pesel",
+      "adres",
+      "imie_nazwisko",
+      "telefon",
+      "email",
+      "login",
+      "inne"
+    ]
   },
   {
     "company": "ORLEN",
