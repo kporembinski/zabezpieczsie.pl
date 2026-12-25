@@ -1,5 +1,275 @@
 [
   {
+    "company": "Bazylika św. Antoniego w Rybniku (bazylikarybnik.wiara.org.pl)",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": true,
+    "sector": "Inne",
+    "description": "Strona bazylikarybnik.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atak na stronę bazyliki potwierdził jej proboszcz. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "bebelno.wiara.org.pl",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona bebelno.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "bierun-bartlomiej.wiara.org.pl",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona bierun-bartlomiej.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "bierun.wiara.org.pl",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona bierun.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "bor-biskupi.wiara.org.pl",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona bor-biskupi.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "Parafia Bożego Ciała w Zabrzu-Kończycach (boze-cialo.zabrze.pl)",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona boze-cialo.zabrze.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "Parafia NSPJ w Bronowie (bronow.wiara.org.pl)",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona bronow.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "brynow-wujek.wiara.org.pl",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona brynow-wujek.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "Parafia Świętych Apostołów Piotra i Pawła w Brzozowicach (brzozowice.wiara.org.pl)",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona brzozowice.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "Parafia w Bulowicach (bulowice.wiara.org.pl)",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona bulowice.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "cyrhla.wiara.org.pl",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona cyrhla.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "Parafia w Koniakowie (emauskoniakow.pl)",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona emauskoniakow.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "Fundacja Rozbark (fundacjarozbark.pl)",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona fundacjarozbark.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: jeśli kontaktowałeś się przez tę stronę lub zostawiałeś na niej swoje dane, zapytaj jej właściciela, co było w bazie. Uważaj na telefony, SMS-y i e-maile z prośbą o wpłatę, darowiznę lub dopłatę i potwierdzaj je pod znanym numerem."
+  },
+  {
+    "company": "jadwiga.wiara.org.pl",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona jadwiga.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "jadwizanki.com",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona jadwizanki.com jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: jeśli kontaktowałeś się przez tę stronę lub zostawiałeś na niej swoje dane, zapytaj jej właściciela, co było w bazie. Uważaj na telefony, SMS-y i e-maile z prośbą o wpłatę, darowiznę lub dopłatę i potwierdzaj je pod znanym numerem."
+  },
+  {
+    "company": "Parafia w Kolonii Lisowice (kolonia-lisowice.wiara.org.pl)",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona kolonia-lisowice.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "Parafia Krzyża Świętego w Siemianowicach (krzyzsiemianowice.pl)",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona krzyzsiemianowice.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "mb-fatimska.wiara.org.pl",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona mb-fatimska.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "miedzna.wiara.org.pl",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona miedzna.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "Parafia w Ornontowicach (ornontowice.wiara.org.pl)",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona ornontowice.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "Otech Serwis (otech-serwis.pl)",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona otech-serwis.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: jeśli kontaktowałeś się przez tę stronę lub zostawiałeś na niej swoje dane, zapytaj jej właściciela, co było w bazie. Uważaj na telefony, SMS-y i e-maile z prośbą o wpłatę, darowiznę lub dopłatę i potwierdzaj je pod znanym numerem."
+  },
+  {
+    "company": "Parafia św. Wojciecha w Rogowie (parafia-rogow.pl)",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona parafia-rogow.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "parafiazawiscjozef.pl",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona parafiazawiscjozef.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "ruah.duch-tychy.pl",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona ruah.duch-tychy.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: jeśli kontaktowałeś się przez tę stronę lub zostawiałeś na niej swoje dane, zapytaj jej właściciela, co było w bazie. Uważaj na telefony, SMS-y i e-maile z prośbą o wpłatę, darowiznę lub dopłatę i potwierdzaj je pod znanym numerem."
+  },
+  {
+    "company": "Parafia św. Stanisława w Żorach (stanislaw-zory.pl)",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona stanislaw-zory.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "turze.wiara.org.pl",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona turze.wiara.org.pl jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: zapytaj w parafii, jakie Twoje dane były w bazie. Skargi dotyczące parafii rozpatruje Kościelny Inspektor Ochrony Danych (KIOD), a nie UODO. Uważaj na telefony, SMS-y i e-maile „od księdza” lub „z parafii” z prośbą o wpłatę, ofiarę czy dopłatę do intencji i potwierdzaj je osobiście albo pod znanym numerem."
+  },
+  {
+    "company": "wjednosci.org",
+    "date": "2026-12-24",
+    "type": "ransomware",
+    "source": "x.com/niebezpiecznik",
+    "sourceUrl": "https://x.com/niebezpiecznik/status/2136404023590666492",
+    "verified": false,
+    "sector": "Inne",
+    "description": "Strona wjednosci.org jest jedną z 27 stron, głównie parafialnych, zhakowanych w Wigilię 24 grudnia 2026 r. Według Niebezpiecznika wszystkie stoją na jednym serwerze. Zamiast treści pojawił się na nich komunikat o zaszyfrowaniu danych, a sprawca żąda jednego okupu, 0,5 bitcoina, za odszyfrowanie wszystkich. Atakujący twierdzi, że zdobył dane osobowe i kontaktowe wiernych, korespondencję, numery telefonów księży i pracowników oraz bazy eParafia z informacjami o sakramentach i intencjach. Kradzież danych nie jest potwierdzona i nie wiadomo, czego dotyczy w przypadku tej konkretnej strony. Co zrobić: jeśli kontaktowałeś się przez tę stronę lub zostawiałeś na niej swoje dane, zapytaj jej właściciela, co było w bazie. Uważaj na telefony, SMS-y i e-maile z prośbą o wpłatę, darowiznę lub dopłatę i potwierdzaj je pod znanym numerem."
+  },
+  {
     "company": "Flexispot.pl",
     "date": "2026-12-24",
     "type": "wyciek_danych",
